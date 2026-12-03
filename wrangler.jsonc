@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // The help centre as a Worker with static assets (no script): the build
+  // lands in dist/about/, so a request for /about/x finds dist/about/x.
+  "name": "unicou-about",
+  "compatibility_date": "2026-10-01",
+  // Workers Builds only runs `wrangler deploy`, so the site is built here.
+  "build": { "command": "npm run docs:build" },
+  "assets": {
+    "directory": "docs/.vitepress/dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+  // UniCou has no domain yet. Once it does, add a Workers Route so
+  // <domain>/about and below come here (the app's Worker keeps the rest),
+  // the same way UniBooks-About does:
+  //   "routes": [
+  //     { "pattern": "<domain>/about", "zone_name": "<domain>" },
+  //     { "pattern": "<domain>/about/*", "zone_name": "<domain>" }
+  //   ]
+}

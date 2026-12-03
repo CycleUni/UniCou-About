@@ -1,0 +1,14 @@
+# UniCou-About
+
+UniCou 說明中心（VitePress）：使用指南、常見問題、服務條款與隱私權聲明。樣式沿用 App 的「Handout」設計：暖紙色底、墨色文字、1px 細線取代陰影、墨藍主色，色票取自 UniCou `app/lib/core/theme/tokens.dart`。
+
+架構同 UniBooks-About：一個只有 Static Assets 的 Worker，建置到 `docs/.vitepress/dist/about/`，以 `/about/` 為 base，之後由 Workers Route 把 `<網域>/about*` 導到這裡。
+
+```bash
+npm ci
+npm run docs:dev      # 本機預覽
+npm run docs:build    # 建置
+npm run deploy        # 建置並 wrangler deploy
+```
+
+上線前：UniCou 目前沒有網域。確定後改 `docs/.vitepress/config.mts` 的 `APP_ORIGIN`（以及 `docs/index.md` 首頁按鈕連結），並在 `wrangler.jsonc` 加上 `routes`。
