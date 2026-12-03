@@ -31,7 +31,7 @@ hero:
 features:
   - icon: 📍
     title: 點名簽到
-    details: 學生按「我到了」就完成簽到，準時與遲到依伺服器時間自動判定；需要時開啟 GPS 點名，疑似場外由教師確認。
+    details: 學生按「簽到」就完成點名，準時與遲到依伺服器時間自動判定；需要時開啟 GPS 點名，疑似場外由教師確認。
     link: /guide/attendance
   - icon: ✋
     title: 課堂即時作答

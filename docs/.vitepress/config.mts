@@ -28,6 +28,15 @@ const guideItems = [
   { text: '教師開課', link: '/guide/teachers' }
 ]
 
+const guideItemsEn = [
+  { text: 'Getting Started', link: '/en/guide/getting-started' },
+  { text: 'Joining a Course', link: '/en/guide/courses' },
+  { text: 'Attendance', link: '/en/guide/attendance' },
+  { text: 'Live Questions', link: '/en/guide/live' },
+  { text: 'Timetable & Friends', link: '/en/guide/timetable' },
+  { text: 'For Teachers', link: '/en/guide/teachers' }
+]
+
 const aboutItems = [
   { text: '關於我們', link: '/us' },
   { text: '團隊成員', link: '/team' },
@@ -36,14 +45,22 @@ const aboutItems = [
   { text: '隱私權聲明', link: '/privacy' }
 ]
 
-// The pages beside the guides sit at the top, so each one needs its own
-// sidebar key.
-const aboutSidebar = Object.fromEntries(
-  ['us', 'team', 'faq', 'terms', 'privacy'].map((page) => [`/${page}`, [{ text: '關於', items: aboutItems }]])
-)
+const aboutItemsEn = [
+  { text: 'About Us', link: '/en/us' },
+  { text: 'The Team', link: '/en/team' },
+  { text: 'FAQ', link: '/en/faq' },
+  { text: 'Terms of Service', link: '/en/terms' },
+  { text: 'Privacy Policy', link: '/en/privacy' }
+]
+
+// The pages beside the guides sit at the top of each language, so each one
+// needs its own sidebar key.
+const aboutPages = ['us', 'team', 'faq', 'terms', 'privacy']
+function sidebarFor<T>(items: T, prefix: string): Record<string, T> {
+  return Object.fromEntries(aboutPages.map((page) => [`${prefix}/${page}`, items]))
+}
 
 export default defineConfig({
-  lang: 'zh-TW',
   title: 'UniCou 說明中心',
   titleTemplate: ':title | UniCou 說明中心',
   description: 'UniCou 使用指南、常見問題、服務條款與隱私權聲明',
@@ -87,8 +104,8 @@ export default defineConfig({
 
   sitemap: {
     hostname: `${SITE_ORIGIN}/`,
-    // The home page is noindex; listing it would contradict that.
-    transformItems: (items) => items.filter((item) => item.url !== '')
+    // The home pages are noindex; listing them would contradict that.
+    transformItems: (items) => items.filter((item) => item.url !== '' && item.url !== 'en/')
   },
 
   transformHead({ pageData, title, description }) {
@@ -112,56 +129,99 @@ export default defineConfig({
   themeConfig: {
     logo: { light: '/mark.svg', dark: '/mark-dark.svg', alt: '' },
     siteTitle: 'UniCou',
-
-    nav: [
-      { text: '首頁', link: '/' },
-      { text: '使用指南', items: guideItems },
-      { text: '關於', items: aboutItems },
-      { text: '前往 UniCou', link: `${APP_ORIGIN}/`, target: '_self' }
-    ],
-
-    sidebar: {
-      '/guide/': [{ text: '使用指南', items: guideItems }],
-      ...aboutSidebar
-    },
-
-    outline: { level: [2, 3], label: '本頁內容' },
-    docFooter: { prev: '上一頁', next: '下一頁' },
-
+    socialLinks: [{ icon: 'github', link: 'https://github.com/CycleUni' }],
+    outline: { level: [2, 3] },
     search: {
       provider: 'local',
       options: {
-        translations: {
-          button: { buttonText: '搜尋文件', buttonAriaLabel: '搜尋文件' },
-          modal: {
-            displayDetails: '顯示詳細列表',
-            resetButtonTitle: '清除搜尋',
-            backButtonTitle: '關閉搜尋',
-            noResultsText: '無相關結果',
-            footer: { selectText: '選擇', navigateText: '切換', closeText: '關閉' }
+        locales: {
+          root: {
+            translations: {
+              button: { buttonText: '搜尋文件', buttonAriaLabel: '搜尋文件' },
+              modal: {
+                displayDetails: '顯示詳細列表',
+                resetButtonTitle: '清除搜尋',
+                backButtonTitle: '關閉搜尋',
+                noResultsText: '無相關結果',
+                footer: { selectText: '選擇', navigateText: '切換', closeText: '關閉' }
+              }
+            }
           }
         }
       }
+    }
+  },
+
+  locales: {
+    root: {
+      label: '繁體中文',
+      lang: 'zh-TW',
+      themeConfig: {
+        nav: [
+          { text: '首頁', link: '/' },
+          { text: '使用指南', items: guideItems },
+          { text: '關於', items: aboutItems },
+          { text: '前往 UniCou', link: `${APP_ORIGIN}/`, target: '_self' }
+        ],
+
+        sidebar: {
+          '/guide/': [{ text: '使用指南', items: guideItems }],
+          ...sidebarFor([{ text: '關於', items: aboutItems }], '')
+        },
+
+        outline: { level: [2, 3], label: '本頁內容' },
+        docFooter: { prev: '上一頁', next: '下一頁' },
+
+        footer: {
+          message: '© 2026 CycleUni. All rights reserved.<br><a href="/about/privacy">隱私權聲明</a> · <a href="/about/terms">服務條款</a>'
+        },
+
+        notFound: {
+          title: '找不到這一頁',
+          quote: '這張講義可能已經收回，或網址打錯了。',
+          linkLabel: '回到首頁',
+          linkText: '回到說明中心首頁'
+        },
+
+        returnToTopLabel: '回到頂部',
+        sidebarMenuLabel: '目錄',
+        darkModeSwitchLabel: '外觀',
+        lightModeSwitchTitle: '切換至亮色模式',
+        darkModeSwitchTitle: '切換至暗色模式',
+        langMenuLabel: '語言'
+      }
     },
+    en: {
+      label: 'English',
+      lang: 'en-US',
+      link: '/en/',
+      title: 'UniCou Help Center',
+      titleTemplate: ':title | UniCou Help Center',
+      description: 'UniCou user guide, FAQ, terms of service and privacy policy',
+      themeConfig: {
+        nav: [
+          { text: 'Home', link: '/en/' },
+          { text: 'User Guide', items: guideItemsEn },
+          { text: 'About', items: aboutItemsEn },
+          { text: 'Open UniCou', link: `${APP_ORIGIN}/`, target: '_self' }
+        ],
 
-    socialLinks: [{ icon: 'github', link: 'https://github.com/CycleUni' }],
+        sidebar: {
+          '/en/guide/': [{ text: 'User Guide', items: guideItemsEn }],
+          ...sidebarFor([{ text: 'About', items: aboutItemsEn }], '/en')
+        },
 
-    footer: {
-      message: '© 2026 CycleUni. All rights reserved.<br><a href="/about/privacy">隱私權聲明</a> · <a href="/about/terms">服務條款</a>'
-    },
+        footer: {
+          message: '© 2026 CycleUni. All rights reserved.<br><a href="/about/en/privacy">Privacy Policy</a> · <a href="/about/en/terms">Terms of Service</a>'
+        },
 
-    notFound: {
-      title: '找不到這一頁',
-      quote: '這張講義可能已經收回，或網址打錯了。',
-      linkLabel: '回到首頁',
-      linkText: '回到說明中心首頁'
-    },
-
-    returnToTopLabel: '回到頂部',
-    sidebarMenuLabel: '目錄',
-    darkModeSwitchLabel: '外觀',
-    lightModeSwitchTitle: '切換至亮色模式',
-    darkModeSwitchTitle: '切換至暗色模式',
-    langMenuLabel: '語言'
+        notFound: {
+          title: 'Page not found',
+          quote: 'This handout may have been collected, or the address is mistyped.',
+          linkLabel: 'Go home',
+          linkText: 'Back to the Help Center'
+        }
+      }
+    }
   }
 })

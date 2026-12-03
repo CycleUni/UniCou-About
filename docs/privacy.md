@@ -8,35 +8,6 @@ UniCou（以下簡稱「本平台」）重視你的隱私。本聲明說明我�
 
 ---
 
-## English Summary
-
-**UniCou** is a classroom interaction platform for universities in Taiwan (attendance, live questions, results and grade export), available on iOS, Android and the web. This page is the privacy policy of the UniCou app; the full Traditional Chinese policy follows below.
-
-**Data we collect**
-- *Account data*: email address, display name, student number (if your teacher's roster includes it), school, role, language and notification preferences, username, friends and personal timetable.
-- *Google user data* (only if you choose "Sign in with Google", scopes `openid`, `email`, `profile`): Google account ID (`sub`), email address and whether Google verified it, and name. We do not access Gmail, Google Drive, contacts, calendar or any other Google data.
-- *Apple user data* (only if you choose "Sign in with Apple"): Apple's user identifier and the email address Apple shares (which may be a private relay address).
-- *Course data*: courses you join, answers, attendance records, uploaded images, assignments and grades.
-- *Location* (only for GPS attendance): read once when you tap check-in; latitude, longitude and accuracy are deleted after 30 days.
-- *Device data*: push notification tokens (native apps only), IP address, device and browser type.
-- *Analytics* (web app only): Google Analytics and Microsoft Clarity, tied to your user ID only, never your email or name. No advertising signals.
-- *Bot protection*: password sign-in is checked with Cloudflare Turnstile.
-- *Error reports*: server errors are reported to Sentry by user ID only.
-
-**How we use it**: to sign you in, run your courses (attendance, answers, grades, exports), send push notifications you can turn off, prevent abuse, and improve the service. Google user data is used only for sign-in and your account profile. It is never used for advertising, never sold, never sent to Google Analytics, and never used to train AI/ML models.
-
-**How we share it**: we do not sell, rent or transfer personal data. Teachers and teaching assistants of a course see the course data of its students, except who answered an anonymous question, which nobody can see. Other users see only what your timetable visibility setting allows. We share data with the service providers needed to operate the service (Cloudflare, Google Firebase Cloud Messaging, Google Analytics, Microsoft Clarity, Sentry), where required by law, or with your consent.
-
-**Retention and deletion**: data is kept while your account exists. Deleting your account in Account Settings clears your email, name, sign-in methods, friends and personal timetable and signs out every device; answers and attendance stay with the course, shown as "deleted user".
-
-**Google API Services User Data Policy (Limited Use)**: UniCou's use and transfer of information received from Google APIs will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
-
-**Your rights**: under Taiwan's Personal Data Protection Act you may request access, copies, correction, deletion, or that we stop processing your data; we respond within 15 days.
-
-**Contact**: [github.com/CycleUni](https://github.com/CycleUni)
-
----
-
 ## 一、資料控制者與聯絡方式
 
 本平台由 **CycleUni 團隊**開發與營運。關於個人資料的任何問題或請求，請透過 [GitHub](https://github.com/CycleUni) 與我們聯繫。
@@ -127,7 +98,7 @@ Google 使用者資料**僅**用於登入與帳號資料，不會用於廣告、
 
 ## 七、刪除帳號
 
-你可以在「帳號設定」→「刪除帳號」隨時刪除帳號。刪除後：
+你可以在「個人設定」→「刪除帳號」隨時刪除帳號。刪除後：
 
 - 你的電子郵件、姓名、登入方式、好友與自訂課表立即清除
 - 所有裝置登出
