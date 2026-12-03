@@ -63,6 +63,28 @@ export default defineConfig({
     ['link', { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700&display=swap', media: '(min-width: 901px)' }]
   ],
 
+  // The dev server answers /about (no trailing slash) with Vite's base-URL
+  // 404; the Worker redirects it in production (auto-trailing-slash), so do
+  // the same here.
+  vite: {
+    plugins: [
+      {
+        name: 'about-trailing-slash',
+        configureServer(server) {
+          server.middlewares.use((req, res, next) => {
+            if (req.url === '/about' || req.url?.startsWith('/about?')) {
+              res.statusCode = 307
+              res.setHeader('Location', req.url.replace('/about', '/about/'))
+              res.end()
+              return
+            }
+            next()
+          })
+        }
+      }
+    ]
+  },
+
   sitemap: {
     hostname: `${SITE_ORIGIN}/`,
     // The home page is noindex; listing it would contradict that.
