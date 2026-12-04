@@ -17,7 +17,24 @@ const SITE_ORIGIN = `${APP_ORIGIN}/about`
 const EMBED_SCRIPT = `try {
   const query = new URLSearchParams(location.search)
   if (query.has('embed')) sessionStorage.setItem('uc-embed', '1')
-  if (sessionStorage.getItem('uc-embed')) document.documentElement.classList.add('embed')
+  if (sessionStorage.getItem('uc-embed')) {
+    document.documentElement.classList.add('embed')
+    // A link to another page is a real navigation, not the router's in-page
+    // swap, so the app sees it and opens it in a page (or browser) of its own.
+    // Anchors within this page still scroll here. The router also listens on
+    // window in capture and may run first (the dev server adds this script
+    // late) and push the new path, so compare with the path this page loaded at.
+    const here = location.pathname
+    window.addEventListener('click', (e) => {
+      const a = e.target instanceof Element && e.target.closest('a[href]')
+      if (!a || e.button !== 0) return
+      const to = new URL(a.href, location.href)
+      if (to.origin === location.origin && to.pathname === here) return
+      e.preventDefault()
+      e.stopImmediatePropagation()
+      location.href = to.href
+    }, true)
+  }
   const theme = query.get('theme')
   if (theme === 'light' || theme === 'dark') {
     localStorage.setItem('vitepress-theme-appearance', theme)
@@ -94,7 +111,8 @@ export default defineConfig({
     ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }],
     ['link', { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700&display=swap', media: '(min-width: 901px)' }],
     // Embed mode: the app opens a page with ?embed in its own web view, whose
-    // title bar and back button stand in for the site's navigation and pager. The flag
+    // title bar and back button stand in for the site's navigation and pager,
+    // and which opens every link elsewhere. The flag
     // is kept for the tab (sessionStorage), so links followed inside the web
     // view stay embedded; it runs before first paint so the nav never flashes.
     ['script', {}, EMBED_SCRIPT]
