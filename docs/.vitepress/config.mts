@@ -10,6 +10,11 @@ import { defineConfig } from 'vitepress'
 const APP_ORIGIN = 'https://unicou.tw'
 const SITE_ORIGIN = `${APP_ORIGIN}/about`
 
+const EMBED_SCRIPT = `try {
+  if (new URLSearchParams(location.search).has('embed')) sessionStorage.setItem('uc-embed', '1')
+  if (sessionStorage.getItem('uc-embed')) document.documentElement.classList.add('embed')
+} catch {}`
+
 // This site is the help centre for the app, not the product. Its titles say
 // so, its home page stays out of the index (see its frontmatter) and every
 // page names the app's Organization as publisher, so a search for the brand
@@ -77,7 +82,12 @@ export default defineConfig({
     // Same families as the app (Noto Serif TC headings over Noto Sans TC),
     // only above 901px so phones keep their system fonts.
     ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }],
-    ['link', { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700&display=swap', media: '(min-width: 901px)' }]
+    ['link', { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700&display=swap', media: '(min-width: 901px)' }],
+    // Embed mode: the app opens a page with ?embed in its own web view, whose
+    // title bar and back button stand in for the site's navigation. The flag
+    // is kept for the tab (sessionStorage), so links followed inside the web
+    // view stay embedded; it runs before first paint so the nav never flashes.
+    ['script', {}, EMBED_SCRIPT]
   ],
 
   // The dev server answers /about (no trailing slash) with Vite's base-URL

@@ -580,6 +580,27 @@ a.VPFeature:hover,
 }
 
 /* ==========================================================================
+   Embed mode (html.embed, set from ?embed in config.mts): inside the app's
+   web view the app's own title bar and back button do the navigating, so the
+   page is the document alone.
+   ========================================================================== */
+
+html.embed {
+  --vp-nav-height: 0px;
+}
+
+html.embed .VPNav,
+html.embed .VPLocalNav,
+html.embed .VPSidebar,
+html.embed .VPSkipLink {
+  display: none !important;
+}
+
+html.embed .VPContent.has-sidebar {
+  padding-inline: 0;
+}
+
+/* ==========================================================================
    Focus & motion
    ========================================================================== */
 
