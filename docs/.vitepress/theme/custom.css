@@ -592,7 +592,8 @@ html.embed {
 html.embed .VPNav,
 html.embed .VPLocalNav,
 html.embed .VPSidebar,
-html.embed .VPSkipLink {
+html.embed .VPSkipLink,
+html.embed .VPDocFooter {
   display: none !important;
 }
 

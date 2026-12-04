@@ -10,9 +10,19 @@ import { defineConfig } from 'vitepress'
 const APP_ORIGIN = 'https://unicou.tw'
 const SITE_ORIGIN = `${APP_ORIGIN}/about`
 
+// ?theme=light|dark is the app's own appearance: stored where VitePress keeps
+// the reader's choice (its dark-mode check reads it in a build) and applied at
+// once, since the dev server adds head scripts only after the theme has read
+// the old value.
 const EMBED_SCRIPT = `try {
-  if (new URLSearchParams(location.search).has('embed')) sessionStorage.setItem('uc-embed', '1')
+  const query = new URLSearchParams(location.search)
+  if (query.has('embed')) sessionStorage.setItem('uc-embed', '1')
   if (sessionStorage.getItem('uc-embed')) document.documentElement.classList.add('embed')
+  const theme = query.get('theme')
+  if (theme === 'light' || theme === 'dark') {
+    localStorage.setItem('vitepress-theme-appearance', theme)
+    document.documentElement.classList.toggle('dark', theme === 'dark')
+  }
 } catch {}`
 
 // This site is the help centre for the app, not the product. Its titles say
@@ -84,7 +94,7 @@ export default defineConfig({
     ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }],
     ['link', { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700&display=swap', media: '(min-width: 901px)' }],
     // Embed mode: the app opens a page with ?embed in its own web view, whose
-    // title bar and back button stand in for the site's navigation. The flag
+    // title bar and back button stand in for the site's navigation and pager. The flag
     // is kept for the tab (sessionStorage), so links followed inside the web
     // view stay embedded; it runs before first paint so the nav never flashes.
     ['script', {}, EMBED_SCRIPT]
