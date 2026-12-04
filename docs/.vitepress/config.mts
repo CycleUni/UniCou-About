@@ -21,7 +21,8 @@ const EMBED_SCRIPT = `try {
     document.documentElement.classList.add('embed')
     // A link to another page is a real navigation, not the router's in-page
     // swap, so the app sees it and opens it in a page (or browser) of its own.
-    // Anchors within this page still scroll here. The router also listens on
+    // In the web app's iframe it is posted to the app instead, which does the
+    // same. Anchors within this page still scroll here. The router also listens on
     // window in capture and may run first (the dev server adds this script
     // late) and push the new path, so compare with the path this page loaded at.
     const here = location.pathname
@@ -32,8 +33,17 @@ const EMBED_SCRIPT = `try {
       if (to.origin === location.origin && to.pathname === here) return
       e.preventDefault()
       e.stopImmediatePropagation()
-      location.href = to.href
+      // The router got there first and swapped this page: swap it back.
+      if (location.pathname !== here) history.back()
+      if (window.parent !== window) window.parent.postMessage({ type: 'uc-link', href: to.href }, '*')
+      else location.href = to.href
     }, true)
+    // The web app cannot read a framed page's title ("Page | Site"): send it.
+    if (window.parent !== window) {
+      window.addEventListener('load', () => {
+        window.parent.postMessage({ type: 'uc-title', title: document.title.split(' | ')[0].trim() }, '*')
+      })
+    }
   }
   const theme = query.get('theme')
   if (theme === 'light' || theme === 'dark') {
