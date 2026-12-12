@@ -49,6 +49,7 @@ To see who is behind it, visit [The Team](/en/team).
 
 ## Contact us
 
+- Email: [support@unicou.app](mailto:support@unicou.app)
 - GitHub: [github.com/CycleUni](https://github.com/CycleUni)
 
 If you have used UniCou in class, as a teacher or a student, we'd love to hear your ideas, criticism or encouragement.

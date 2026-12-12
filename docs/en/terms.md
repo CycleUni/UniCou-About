@@ -95,4 +95,4 @@ These Terms are governed by the laws of the Republic of China (Taiwan). The Taiw
 
 ## 10. Contact
 
-For any questions about these Terms, contact us on [GitHub](https://github.com/CycleUni).
+For any questions about these Terms, email [support@unicou.app](mailto:support@unicou.app) or contact us on [GitHub](https://github.com/CycleUni).

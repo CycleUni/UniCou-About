@@ -49,6 +49,7 @@ UniCou 由 **CycleUni 團隊**開發與營運，也是二手教科書平台 [Uni
 
 ## 聯絡我們
 
+- Email：[support@unicou.app](mailto:support@unicou.app)
 - GitHub：[github.com/CycleUni](https://github.com/CycleUni)
 
 如果你在課堂上用過 UniCou，不論是教師還是學生，有想法、有批評、有鼓勵，都歡迎告訴我們。

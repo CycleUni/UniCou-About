@@ -1,6 +1,6 @@
 # 常見問題 FAQ
 
-我們彙整了最常被問到的問題。如果沒有找到你的疑問，歡迎透過 [GitHub](https://github.com/CycleUni) 聯繫我們。
+我們彙整了最常被問到的問題。如果沒有找到你的疑問，歡迎來信 [support@unicou.app](mailto:support@unicou.app)，或透過 [GitHub](https://github.com/CycleUni) 聯繫我們。
 
 ---
 

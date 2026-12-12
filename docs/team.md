@@ -36,7 +36,8 @@ const members = [
   <VPTeamPageSection>
     <template #title>聯絡我們</template>
     <template #lead>
-      帳號、課程或個人資料相關問題，請透過
+      帳號、課程或個人資料相關問題，請來信
+      <a href="mailto:support@unicou.app">support@unicou.app</a>，或透過
       <a href="https://github.com/CycleUni">GitHub</a> 與我們聯繫。
     </template>
   </VPTeamPageSection>

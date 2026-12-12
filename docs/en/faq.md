@@ -1,6 +1,6 @@
 # FAQ
 
-Here are the questions we're asked most often. If yours isn't here, contact us on [GitHub](https://github.com/CycleUni).
+Here are the questions we're asked most often. If yours isn't here, email [support@unicou.app](mailto:support@unicou.app) or contact us on [GitHub](https://github.com/CycleUni).
 
 ---
 

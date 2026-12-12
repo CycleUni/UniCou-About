@@ -12,7 +12,7 @@ This English version is provided for convenience. If it differs from the [Tradit
 
 ## 1. Data controller and contact
 
-The Platform is built and run by the **CycleUni team**. For any question or request about personal data, contact us on [GitHub](https://github.com/CycleUni).
+The Platform is built and run by the **CycleUni team**. For any question or request about personal data, email [support@unicou.app](mailto:support@unicou.app) or contact us on [GitHub](https://github.com/CycleUni).
 
 ---
 
