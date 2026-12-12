@@ -19,7 +19,7 @@ hero:
   actions:
     - theme: brand
       text: Open UniCou
-      link: https://unicou.tw/
+      link: https://unicou.app/
     - theme: alt
       text: Getting Started
       link: /en/guide/getting-started
@@ -56,7 +56,7 @@ features:
 
 ## What is UniCou
 
-UniCou is a classroom interaction platform for **universities and colleges**, available on iOS, Android and the web. This site is UniCou's help centre; for the platform itself, go to **[UniCou](https://unicou.tw/)**.
+UniCou is a classroom interaction platform for **universities and colleges**, available on iOS, Android and the web. This site is UniCou's help centre; for the platform itself, go to **[UniCou](https://unicou.app/)**.
 
 - **What it does**: teachers take attendance, ask questions, watch the class answer live and export attendance and grades after class; students check in, answer, see the correct answers and their own records on their phones.
 - **Accounts**: sign in with Google, Apple or a linked school SSO account. When a teacher imports a roster, students who sign in with the email on it join the course automatically.
