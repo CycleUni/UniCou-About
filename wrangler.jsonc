@@ -10,12 +10,10 @@
     "directory": "docs/.vitepress/dist",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
-  }
-  // UniCou has no domain yet. Once it does, add a Workers Route so
-  // <domain>/about and below come here (the app's Worker keeps the rest),
-  // the same way UniBooks-About does:
-  //   "routes": [
-  //     { "pattern": "<domain>/about", "zone_name": "<domain>" },
-  //     { "pattern": "<domain>/about/*", "zone_name": "<domain>" }
-  //   ]
+  },
+  // Send unicou.app/about and below here (the app's Worker keeps the rest).
+  "routes": [
+    { "pattern": "unicou.app/about", "zone_name": "unicou.app" },
+    { "pattern": "unicou.app/about/*", "zone_name": "unicou.app" }
+  ]
 }
