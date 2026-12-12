@@ -7,7 +7,7 @@ import { defineConfig } from 'vitepress'
 //
 // TODO: UniCou has no domain yet (api/wrangler.jsonc `routes` is empty).
 // Replace APP_ORIGIN once it does; every link to the app goes through it.
-const APP_ORIGIN = 'https://unicou.tw'
+const APP_ORIGIN = 'https://unicou.app'
 const SITE_ORIGIN = `${APP_ORIGIN}/about`
 
 // ?theme=light|dark is the app's own appearance: stored where VitePress keeps

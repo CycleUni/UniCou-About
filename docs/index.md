@@ -20,7 +20,7 @@ hero:
   actions:
     - theme: brand
       text: 前往 UniCou
-      link: https://unicou.tw/
+      link: https://unicou.app/
     - theme: alt
       text: 新手上路
       link: /guide/getting-started
@@ -57,7 +57,7 @@ features:
 
 ## UniCou 是什麼
 
-UniCou 是給**大專院校課堂**使用的互動教學平台，提供 iOS、Android 與網頁版。本站是 UniCou 的說明中心；平台本身請前往 **[UniCou](https://unicou.tw/)**。
+UniCou 是給**大專院校課堂**使用的互動教學平台，提供 iOS、Android 與網頁版。本站是 UniCou 的說明中心；平台本身請前往 **[UniCou](https://unicou.app/)**。
 
 - **用途**：教師在課堂上點名、出題、即時看全班作答與統計，課後匯出出缺席與成績；學生用手機簽到、作答、查看正解與自己的紀錄。
 - **帳號**：以 Google、Apple 或已綁定的校園 SSO 登入。教師匯入名單時，學生用名單上的 Email 登入就會自動進入課程。
