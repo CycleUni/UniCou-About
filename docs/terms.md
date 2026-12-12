@@ -93,4 +93,4 @@
 
 ## 第十條 聯絡方式
 
-對本條款有任何疑問，請透過 [GitHub](https://github.com/CycleUni) 與我們聯繫。
+對本條款有任何疑問，請來信 [support@unicou.app](mailto:support@unicou.app)，或透過 [GitHub](https://github.com/CycleUni) 與我們聯繫。

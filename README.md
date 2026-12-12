@@ -11,4 +11,4 @@ npm run docs:build    # 建置
 npm run deploy        # 建置並 wrangler deploy
 ```
 
-上線前：UniCou 目前沒有網域。確定後改 `docs/.vitepress/config.mts` 的 `APP_ORIGIN`（以及 `docs/index.md` 首頁按鈕連結），並在 `wrangler.jsonc` 加上 `routes`。
+上線前：網域是 unicou.app（`docs/.vitepress/config.mts` 的 `APP_ORIGIN` 與 `docs/index.md` 首頁按鈕連結已指向它）；上線時在 `wrangler.jsonc` 加上 `routes`。

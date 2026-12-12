@@ -36,7 +36,8 @@ const members = [
   <VPTeamPageSection>
     <template #title>Contact us</template>
     <template #lead>
-      For questions about your account, courses or personal data, contact us on
+      For questions about your account, courses or personal data, email
+      <a href="mailto:support@unicou.app">support@unicou.app</a> or contact us on
       <a href="https://github.com/CycleUni">GitHub</a>.
     </template>
   </VPTeamPageSection>

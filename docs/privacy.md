@@ -10,7 +10,7 @@ UniCou（以下簡稱「本平台」）重視你的隱私。本聲明說明我�
 
 ## 一、資料控制者與聯絡方式
 
-本平台由 **CycleUni 團隊**開發與營運。關於個人資料的任何問題或請求，請透過 [GitHub](https://github.com/CycleUni) 與我們聯繫。
+本平台由 **CycleUni 團隊**開發與營運。關於個人資料的任何問題或請求，請來信 [support@unicou.app](mailto:support@unicou.app)，或透過 [GitHub](https://github.com/CycleUni) 與我們聯繫。
 
 ---
 

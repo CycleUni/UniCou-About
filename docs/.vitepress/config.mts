@@ -5,8 +5,7 @@ import { defineConfig } from 'vitepress'
 // asset and link, and outDir puts the files under about/ so the Worker finds
 // them at the same path.
 //
-// TODO: UniCou has no domain yet (api/wrangler.jsonc `routes` is empty).
-// Replace APP_ORIGIN once it does; every link to the app goes through it.
+// The domain is unicou.app; every link to the app goes through APP_ORIGIN.
 const APP_ORIGIN = 'https://unicou.app'
 const SITE_ORIGIN = `${APP_ORIGIN}/about`
 
