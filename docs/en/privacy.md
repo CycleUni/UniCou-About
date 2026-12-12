@@ -16,6 +16,28 @@ The Platform is built and run by the **CycleUni team**. For any question or requ
 
 ---
 
+## 1A. Notice Under Article 8 of the PDPA
+
+Under Article 8 of the PDPA, we give you the following information when we collect your personal data. Details are in the other sections. The account data used to sign in (email, name, language preference, school verification and so on) is collected and kept by the CycleUni Account; see the CycleUni Account Privacy Policy.
+
+| Item | Content |
+| --- | --- |
+| **Collecting party** | The CycleUni team (who builds and runs UniCou) [TO BE CONFIRMED: official name or registered entity] |
+| **Purposes** | (1) Account sign-in and identification; (2) school verification; (3) handling sanctions (locks, suspensions, bans) and appeals; (4) audit and security; (5) providing course features (attendance, live answers, grades and exports) |
+| **Categories of personal data** | Email, name (display name), school, language preference, sanction records (whether your account is currently restricted, and the type and reason category), audit records (carrying your internal account id), course-related data (including a student number you or a teacher enters); the full list is in section 2 |
+| **Period of use** | While the account exists, plus the retention periods in this policy. Audit records: 365 days; sanction-record retention is below. [TO BE CONFIRMED: lawyer to confirm retention periods] |
+| **Area of use** | Data is held on systems of service providers such as Cloudflare, which may be located inside or outside the Republic of China (Taiwan) |
+| **Recipients** | Course teachers and TAs (only their own course's students, see section 4), the CycleUni Account (which provides sign-in, school verification and sanction state; UniCou receives only the account's sanction or restriction state and basic profile data, and does **not** receive your student number or email through sanction-state sync; your student number and campus email are not provided to UniCou through standing sync or event notices), this Platform's staff, service providers, and authorities entitled by law |
+| **Method of use** | Stored electronically in databases, and searched, compared and displayed within the purposes above |
+| **Your rights and how to use them** | Under Article 3 of the PDPA you may ask to inquire about or review your data, ask for a copy, ask to add to or correct it, ask us to stop collecting, processing or using it, and ask to delete it. Email [support@unicou.app](mailto:support@unicou.app) (for requests about the CycleUni Account, support@cycleuni.com). We reply to access and copy requests within 15 days, and to correction, stop and deletion requests within 30 days. Where needed, each period may be extended by the same length, and we will tell you the reason in writing |
+| **Effect of not providing data** | You may decline, but without the data needed to sign in, such as your email, we cannot create your UniCou account and you cannot sign in with a CycleUni Account; without data a course needs (for example what a teacher's attendance requires) you may be unable to use the matching course features |
+
+**Retention of sanction records**: the full record of a sanction (lock, suspension, ban) is kept by the CycleUni Account; UniCou keeps your account's current restriction state, handled together with your account data on this Platform. In the CycleUni Account, while the account exists a sanction record is kept for 2 years after the sanction ends, and a permanent ban with no end date is reviewed by staff at least every 2 years; after the account is deleted, only the sanction skeleton (type, reason category, dates) is kept and is erased 1 year after the later of account deletion and the end of the sanction, and free text such as the note shown to you and the internal note is cleared at deletion. Purpose: handling appeals and judging repeated breaches. [TO BE CONFIRMED: lawyer to confirm retention periods]
+
+The sanction and audit records we keep are **still personal data**, not anonymous data, even when they no longer carry your email and name, because they still carry your internal account id. This policy and the PDPA continue to apply to them.
+
+---
+
 ## 2. Data we collect
 
 ### 2.1 Account data
@@ -130,7 +152,7 @@ Under Article 3 of the PDPA, you may:
 4. Ask us to stop collecting, processing or using it
 5. Ask for it to be deleted
 
-Make a request through the [contact](#_1-data-controller-and-contact) above and we will reply within **15 days**.
+Email [support@unicou.app](mailto:support@unicou.app) with your registered email so we can check your identity. We reply to access and copy requests within **15 days**, and to correction, stop-processing and deletion requests within **30 days**. Where needed, each period may be extended by the same length, and we will tell you the reason in writing.
 
 ---
 
