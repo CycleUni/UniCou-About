@@ -96,7 +96,7 @@ Yes. The grade summary, attendance and activity results can all be exported as C
 
 ### 18. How do I delete my account?
 
-Go to "Account" → "Delete account". Your email, name, sign-in methods, friends and custom timetable are cleared, every device is signed out, and this can't be undone. Your answers and attendance stay with the course for the teacher, shown as "Deleted user".
+Go to "Account" → "Delete account". Your email, name, sign-in methods, friends and custom timetable are cleared, every device is signed out, and this can't be undone. Your answers and attendance stay with the course for the teacher, shown as "Deleted user". If you can't sign in, you can ask by email; see [Delete Your Account](/en/delete-account).
 
 ### 19. What is my data used for?
 

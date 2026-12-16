@@ -1,0 +1,9 @@
+# Copied to the root of the built assets by `npm run docs:build` (Workers Static Assets reads _headers there).
+# No script-src: VitePress inlines its own scripts; frame-ancestors keeps the pages out of other sites' frames while the
+# web app (same origin) can still show them.
+/*
+  Content-Security-Policy: frame-ancestors 'self'; object-src 'none'; base-uri 'self'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Strict-Transport-Security: max-age=31536000
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
