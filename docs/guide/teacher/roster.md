@@ -114,5 +114,3 @@ CSV 請存成 UTF-8，第一列是欄位名稱：`name`（或 `姓名`）、`ema
 ::: info 數量上限
 每門課最多 1,000 位學生。
 :::
-
-下一步：[題庫與出題](/guide/teacher/questions)

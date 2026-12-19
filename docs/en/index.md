@@ -43,7 +43,7 @@ features:
   - icon: 📊
     title: Grades and exports
     details: Export attendance, activity results and the grade summary as CSV or Excel, in the same order as your roster.
-    link: /en/guide/teachers
+    link: /en/guide/teacher/grades
   - icon: 🗓️
     title: Timetable and friends
     details: Courses you join land in your weekly timetable. Add friends by link or friend pass and see each other's timetables as your privacy settings allow.

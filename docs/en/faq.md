@@ -80,7 +80,7 @@ The app reconnects on its own and returns to the current question. Answers you'v
 
 ### 15. How do I start teaching a course?
 
-Go to "Account" → "Switch to a teacher account" and you can create courses. See [For Teachers](/en/guide/teachers).
+Go to "Account" → "Profile", tap "Become a teacher", choose your school and send a teacher application; once it's approved you can create courses. See the [Teacher guide](/en/guide/teachers#becoming-a-teacher).
 
 ### 16. Do my students need to sign up first?
 

@@ -1,41 +1,69 @@
 # Joining a Course
 
-There are two ways into a course: your teacher adds you to the roster, or you enter a join code yourself.
+There are two ways for a student to get into a course: the teacher adds you to the roster, or you enter a join code yourself.
 
 ---
 
 ## Your teacher adds you to the roster
 
-When a teacher imports a roster or adds a student, they use your email. Just **sign in with that same email** and the course is already there; there's nothing else to do.
+When the teacher imports the class roster by student ID or email, just **sign in with that same school email** and the course is already there. There's nothing else to do.
 
-If you don't see the course after signing in, check that:
+If the course doesn't show up after you sign in, check that:
 
-1. The email you signed in with matches the one on the roster (your school email and personal email are two different addresses)
-2. The invitation is no more than 14 days old
-3. Your teacher hasn't hidden the course from students
+1. The email you signed in with is the one on the roster (a school email and a personal email are two different accounts)
+2. The invitation is less than 14 days old
+3. The teacher hasn't set the course to "Hidden from students"
 
 ---
 
 ## Entering a join code
 
-1. Open UniCou and tap "Join course"
-2. Enter the 6-character join code from your teacher
-3. The course appears in your course list and in your weekly timetable
+<div class="phone-shots">
+<figure><img src="../../guide/images/s02-join.webp" alt="Join course screen with the 6-character join code and student ID"><figcaption>Enter the 6-character join code and check your student ID</figcaption></figure>
+<figure><img src="../../guide/images/s03-joined.webp" alt="The course page after joining"><figcaption>After joining you land in the course</figcaption></figure>
+</div>
+
+1. Go to "Courses" and tap **+** at the top right (or "Join course")
+2. Enter the **6-character join code** from your teacher. If the teacher sent an invite link instead, opening the link fills it in for you
+3. Check your **student ID**: teachers match the roster by student ID, so use the one your school gave you. If your account has a default student ID, it's filled in automatically
+4. Tap "Join". The course appears in your course list and in your weekly timetable
 
 ::: info Join code not working?
-Teachers can reset or disable the join code. Resetting it invalidates the old code immediately, so ask your teacher for the new one.
+Teachers can reset or disable the join code. A reset code stops working immediately, so ask your teacher for the new one.
+:::
+
+::: tip Typed the wrong student ID?
+Your teacher sees the student ID you typed on the roster and confirms it. If it doesn't match the roster, your teacher can correct it; it doesn't affect your answers.
 :::
 
 ---
 
-## Your course list
+## Course list and course page
 
-The course list shows every course you have joined. Each course has its own "spine" colour, used on the timetable, the home screen and the course page so you can recognise it at a glance.
+<div class="phone-shots">
+<figure><img src="../../guide/images/s55-course-list.webp" alt="My course list"><figcaption>My courses: semester, teacher and meeting times</figcaption></figure>
+</div>
 
-Courses a teacher has hidden from students don't appear in the list. Teachers usually do this at the end of term so old questions don't circulate.
+The course list shows every course you've joined. Each course has its own spine colour, used on the timetable, Home and the course page, so you can tell courses apart at a glance.
+
+Inside a course, these tabs run along the top:
+
+| Tab | What's there |
+| --- | --- |
+| **Live** | The question, peer review, class feedback and Q&A the teacher is running |
+| **Attendance** | Check in, and "My attendance" |
+| **Assignments** | Assignment details, hand-in and grades |
+| **Exam** | Exams, and your score and explanations afterwards |
+| **Notices** | Announcements and attachments from the teacher |
+| **Discussion** | The class discussion board, and messaging the teacher (when allowed) |
+| **Records** | Your attendance rate, answer rate, correct rate and per-chapter statistics |
+
+The clock icon at the top right shows the **meeting times**; the person icon shows **my group**.
+
+Courses the teacher has hidden don't appear in the list. After the semester ends, courses the teacher archives move to "Archived courses".
 
 ---
 
-## Leaving a course
+## Dropping a course
 
-Students can't leave a course on their own; ask your teacher to remove you from the roster. This only removes you from that course; your account and other courses are untouched.
+Students can't leave a course themselves. Ask your teacher to remove you from the roster. That only removes you from this course; your account and your other courses are untouched.

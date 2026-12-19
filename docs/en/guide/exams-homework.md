@@ -1,0 +1,79 @@
+# Exams, Assignments & Records
+
+How students take exams, hand in assignments, and find their own grades and records.
+
+---
+
+## Exams
+
+<div class="phone-shots">
+<figure><img src="../../guide/images/s30-exam-list.webp" alt="The Exam tab listing an exam in progress"><figcaption>The "Exam" tab: an exam in progress</figcaption></figure>
+<figure><img src="../../guide/images/s31-exam-intro.webp" alt="Exam monitoring notice"><figcaption>With exam monitoring on, you're told first what is recorded</figcaption></figure>
+<figure><img src="../../guide/images/s32-exam-answering.webp" alt="Answering, with time left and progress at the top"><figcaption>Answering: time left and progress</figcaption></figure>
+</div>
+
+1. When the teacher opens an exam, go to the course's "**Exam**" tab and open it
+2. If the teacher turned on **exam monitoring**, you first see what's recorded: when and how often you leave the exam screen, whether the exam is open on more than one device, the type of device, and so on. These records are for the teacher's information only; nothing is handed in or marked down automatically. Tap "I understand, start"
+3. Answer the questions. The top shows the **time left** and your **progress**; the order of questions and options may differ from student to student
+4. Your answers are saved on your device as you go, so a brief loss of connection doesn't lose them
+5. When you're finished, tap "**Hand in**". You're told how many questions are still unanswered before you confirm. **You can't change anything after handing in**
+6. When time runs out, the exam is **handed in automatically**
+
+<div class="phone-shots">
+<figure><img src="../../guide/images/s34-exam-submit-confirm.webp" alt="Hand-in confirmation"><figcaption>Before handing in, you see how many are unanswered</figcaption></figure>
+<figure><img src="../../guide/images/s36-exam-result.webp" alt="Exam score and each question's result"><figcaption>After the teacher reveals: score, each answer and the key</figcaption></figure>
+</div>
+
+::: tip When do I see my score?
+Class results aren't shown during the exam. Once the teacher reveals them, open the exam from the "Exam" tab to see your total (automatic and hand-graded parts listed separately), whether each answer was right, and the correct answers, plus explanations if the teacher added them.
+:::
+
+::: warning Safe Exam Browser (SEB)
+Some exams must be taken in Safe Exam Browser. For those, the screen explains how to download and open it; follow your teacher's instructions.
+:::
+
+---
+
+## Handing in assignments
+
+<div class="phone-shots">
+<figure><img src="../../guide/images/s40-hw-list.webp" alt="Assignment list"><figcaption>The "Assignments" tab: deadlines and hand-in status</figcaption></figure>
+<figure><img src="../../guide/images/s41-hw-detail.webp" alt="Assignment details and adding files"><figcaption>Assignment details, adding files, submitting</figcaption></figure>
+</div>
+
+1. In the course's "**Assignments**" tab, open the assignment and read the description and deadline
+2. Tap "**Add file**" to choose files: up to 10 files of 95 MB each. Once you've chosen them all, tap "**Submit**" to send them together
+3. You can **hand in again** before the deadline; only the latest one is kept
+4. **You can't hand in after the deadline**, so upload early
+
+Once the teacher grades it and releases the grades, your score and feedback appear on the same page.
+
+---
+
+## My records
+
+<div class="phone-shots">
+<figure><img src="../../guide/images/s52-records.webp" alt="Records tab: attendance, answer and correct rates"><figcaption>The "Records" tab: attendance, answer rate, correct rate and chapters</figcaption></figure>
+</div>
+
+The course's "**Records**" tab shows your:
+
+- **Attendance rate**: how many times you were on time, late, absent or on leave
+- **Answer rate**: how many of the questions the teacher played you answered
+- **Correct rate**: how many of the questions with a correct answer you got right
+- **By chapter**: answer and correct rates for each chapter
+
+Only finished activities and attendance count; activities still running are added once they end. Teachers can also turn off "Students can view their history".
+
+---
+
+## Announcements and discussions
+
+<div class="phone-shots">
+<figure><img src="../../guide/images/s53-announcements.webp" alt="Announcement list with unread markers"><figcaption>Announcements: unread ones are marked</figcaption></figure>
+<figure><img src="../../guide/images/s54-discussions.webp" alt="Discussions and messaging the teacher"><figcaption>Discussion: class topics and messaging the teacher</figcaption></figure>
+</div>
+
+- **Notices**: course announcements and attachments from the teacher; "Latest announcements" on Home lists them too
+- **Discussion**: reply under topics the teacher started; the whole class can see them
+- **Message teacher**: when the teacher allows it, send messages only the teacher and TAs can read
