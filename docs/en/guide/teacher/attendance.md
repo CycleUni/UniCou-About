@@ -60,7 +60,19 @@ You can change any student's status by hand: on time, late, absent, or **Leave**
 
 ### Checking GPS
 
-With GPS attendance, students marked "Possibly off-site" or "Low accuracy" stand out. Open the map to see where each one checked in, and mark them as checked once you've looked. UniCou **never marks anyone absent on its own**; the decision is yours. Check-in locations are deleted after 30 days.
+![GPS attendance: choose GPS and set the radius](../../../guide/images/t52-attendance-gps-new.webp)
+
+When you start attendance, choose "**GPS**". The centre is where you are now; use the slider to set the **radius** (100 m by default, 50–500 m). Your browser or the app asks for permission to use your location first.
+
+![Attendance record: students who may be off-site are highlighted with their distance](../../../guide/images/t55-attendance-gps-records.webp)
+
+Students outside the radius are marked "**Possibly off-site**" with their distance, and those with poor accuracy "**Low accuracy**", but their check-in still counts. UniCou **never marks anyone absent on its own**; the decision is yours.
+
+![GPS map check: the centre is your position, north is up](../../../guide/images/t56-attendance-gps-map.webp)
+
+Tap "**GPS map check**" to see where each student checked in. The centre is where you were when attendance opened, north is up, and the blue circle is the radius. Green dots are inside, orange may be off-site and light blue have low accuracy; tap a dot or use the list below to see who it is, how far from the centre and how accurate. The map only shows relative positions, not streets.
+
+Mark a student's location as **confirmed** once you've looked, or change their status directly. Check-in locations are deleted after 30 days.
 
 ### Ending attendance
 

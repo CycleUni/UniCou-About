@@ -28,9 +28,18 @@ How students take exams, hand in assignments, and find their own grades and reco
 Class results aren't shown during the exam. Once the teacher reveals them, open the exam from the "Exam" tab to see your total (automatic and hand-graded parts listed separately), whether each answer was right, and the correct answers, plus explanations if the teacher added them.
 :::
 
-::: warning Safe Exam Browser (SEB)
-Some exams must be taken in Safe Exam Browser. For those, the screen explains how to download and open it; follow your teacher's instructions.
-:::
+### Exams that need Safe Exam Browser
+
+![An exam that needs Safe Exam Browser: open in SEB, download the configuration file, download SEB, get an exam sign-in code](../../guide/images/s32-exam-seb-required.webp)
+
+Some exams must be taken in **Safe Exam Browser (SEB)**. When you open one, you see "This exam needs Safe Exam Browser":
+
+1. If SEB isn't installed yet, tap "**Download SEB**" and install it (Windows or Mac)
+2. Tap "**Open in SEB**". SEB opens this exam and signs you in, so you don't sign in again inside SEB
+3. If that doesn't open it, tap "**Download configuration file**" and open the downloaded file with SEB
+4. If SEB asks for an **exam sign-in code**, open this exam on your phone or another device where you're signed in to UniCou, tap "**Get exam sign-in code**", and type the 8 characters into SEB within 5 minutes
+
+Phones and tablets can't open these exams; the screen asks you to use a Windows or Mac computer instead. Try it once on your own computer before the exam, and ask your teacher if anything goes wrong.
 
 ---
 

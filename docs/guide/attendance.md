@@ -49,6 +49,10 @@
 
 ## GPS 點名
 
+<div class="phone-shots">
+<figure><img src="./images/s25-attendance-gps.webp" alt="GPS 點名的簽到畫面：簽到時會讀取一次位置"><figcaption>GPS 點名：簽到時讀取一次位置</figcaption></figure>
+</div>
+
 教師開啟 GPS 點名時，會以教師開放點名當下的位置為中心，預設半徑 100 公尺（教師可在 50～500 公尺間調整）。
 
 - **只讀一次**：App 只在你按下簽到時讀取一次位置，平常不會追蹤

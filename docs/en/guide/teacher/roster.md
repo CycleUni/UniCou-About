@@ -101,7 +101,13 @@ Switch to "**Teachers & TAs**" and tap "**Manage teachers and TAs**":
 - **Co-teacher**: enter the email of their teacher account. Co-teachers have the same permissions as you, except deleting the course or removing other teachers
 - **TA**: enter their email. TAs can manage the roster, attendance, questions, playing, grading and exports
 
-You can add a TA whose account has never signed in; they see the course once they sign in with that email.
+![Add a teacher or TA: choose TA or teacher, then enter an email and name](../../../guide/images/t19-roster-ta-add.webp)
+
+On the Teachers & TAs page, tap "**Add teacher or TA**" at the top right, choose **TA** or **Teacher**, enter their email (the name is optional) and confirm.
+
+![TA invitation created: the TA is listed, with a remove button](../../../guide/images/t19b-roster-ta-list.webp)
+
+You can add someone who doesn't have a UniCou account yet: UniCou creates a **TA invitation**, and they join the course when they sign in with the same email. The invitation lasts **90 days** and can be renewed from the list before it runs out. To remove a TA, use the remove button on their row.
 
 ---
 

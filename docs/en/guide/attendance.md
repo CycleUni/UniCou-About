@@ -49,6 +49,10 @@ Teachers can change anyone's status at any time, for example to check someone in
 
 ## GPS attendance
 
+<div class="phone-shots">
+<figure><img src="../../guide/images/s25-attendance-gps.webp" alt="GPS check-in: your location is read once when you check in"><figcaption>GPS attendance: your location is read once at check-in</figcaption></figure>
+</div>
+
 When the teacher turns on GPS attendance, the centre is where the teacher was when attendance opened, with a default radius of 100 m (adjustable from 50 to 500 m).
 
 - **Read once**: the app reads your location only when you tap Check in, and never tracks you otherwise
