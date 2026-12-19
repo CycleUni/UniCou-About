@@ -52,6 +52,16 @@ If the app loses its connection, it says so and reconnects by itself, then bring
 | **Hotspot** | Tap a spot on the picture |
 | **Quick** | The teacher asks out loud; the choices are A–D or a free answer |
 
+<div class="phone-shots">
+<figure><img src="../../guide/images/s17-live-hotspot.webp" alt="Hotspot question: tap a spot on the positioning map"><figcaption>Hotspot: tap a spot on the picture, then Submit</figcaption></figure>
+<figure><img src="../../guide/images/s18-live-ordering.webp" alt="Ordering question: drag or use the arrows to order the cards"><figcaption>Ordering: drag or use ↑ ↓; you can mark one step "Least sure"</figcaption></figure>
+<figure><img src="../../guide/images/s19-live-image.webp" alt="Image question: upload a photo with a note"><figcaption>Image answer: upload a photo, with an optional note</figcaption></figure>
+</div>
+
+- **Hotspot**: tap where you think the answer is and a ⊕ marker appears. Tap somewhere else to move it, then tap "Submit"
+- **Ordering**: the cards start shuffled. Drag a card by the ⠿ on its left or use the ↑ ↓ buttons; you need to move at least one card before you can submit. You can mark one step "**Least sure**" so your teacher knows where you were unsure
+- **Image answer**: tap "**Upload an image**", choose "From photos" or "Choose file", add a short note if you like, then submit
+
 For a group question, one member answers for the whole group, and everyone in the group sees the group's answer.
 
 ---

@@ -52,6 +52,16 @@ App 斷線時會顯示提示並自動重連，重連後畫面會恢復到目前�
 | **熱點** | 在圖片上點一個位置 |
 | **快問快答** | 教師口頭出題，選項固定為 A–D 或問答 |
 
+<div class="phone-shots">
+<figure><img src="./images/s17-live-hotspot.webp" alt="熱點題：在定位圖上點一個位置"><figcaption>熱點：點圖片上的位置，再按送出</figcaption></figure>
+<figure><img src="./images/s18-live-ordering.webp" alt="排序題：用上下按鈕或拖曳排出順序"><figcaption>排序：拖曳或用 ↑ ↓ 排好，可標記一個「最不確定」</figcaption></figure>
+<figure><img src="./images/s19-live-image.webp" alt="圖片題：上傳照片並附上文字說明"><figcaption>圖片：上傳照片，可附文字說明</figcaption></figure>
+</div>
+
+- **熱點**：點圖片上你認為正確的位置，會出現一個 ⊕ 標記；點錯了就再點一次別的地方，確定後按「送出」
+- **排序**：卡片一開始是打亂的。拖曳卡片左側的 ⠿，或用右邊的 ↑ ↓ 移動，至少移動過一次才能送出。可以替一個步驟按「**最不確定**」，讓老師知道你哪裡沒把握
+- **圖片**：按「**上傳圖片作答**」，選「從相簿選擇」或「選擇檔案」，可以在下方補一句文字說明再送出
+
 分組作答的題目，一組只要一位組員送出，同組的人都看得到組內答案。
 
 ---

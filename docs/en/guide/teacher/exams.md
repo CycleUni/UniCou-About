@@ -100,7 +100,11 @@ For high-stakes exams you can require **Safe Exam Browser (SEB)** or **Windows T
 | **Full** | Students must use Safe Exam Browser or Windows Take a Test; connections without a matching key are blocked and recorded |
 | **Strict** | Full, plus no quitting, back, forward or reload, and full screen required. Safe Exam Browser only |
 
-You can still adjust the details after choosing a level, and download a configuration file to give students. Blocked connections are listed under "**Blocked attempts**".
+![Exam environment security: Full level with Safe Exam Browser](../../../guide/images/t77-exam-seb-settings.webp)
+
+You can still adjust the details after choosing a level: the **mechanism** (Safe Exam Browser or Windows Take a Test), the **verification** (a configuration key by default, generated from your settings), **SEB features** such as letting students quit SEB or spell checking, and an uploaded configuration template. Blocked connections are listed under "**Blocked attempts**".
+
+When students open the exam they see "**Open in SEB**", "**Download configuration file**", "**Download SEB**" and "**Get exam sign-in code**". Opening from UniCou with "Open in SEB" signs them in, so they don't sign in again inside SEB. Phones and tablets can't open these exams; the screen asks students to use a Windows or Mac computer. See what students see in [Exams, assignments & records](/en/guide/exams-homework#exams-that-need-safe-exam-browser). It's worth having students try it once on their own computer before the exam.
 
 ::: warning These checks don't replace invigilation
 They make cheating harder and leave a record, but they can't guarantee nobody cheats. High-stakes exams still need someone in the room.

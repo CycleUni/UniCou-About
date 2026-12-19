@@ -18,11 +18,17 @@ UniCou runs on **iOS**, **Android** and **the web** ([unicou.app](https://unicou
 
 ## Signing in
 
-UniCou uses a **CycleUni account**, the account shared by all CycleUni services.
+<div class="phone-shots">
+<figure><img src="../../guide/images/s00-login.webp" alt="UniCou sign-in screen: Apple, Google and CycleUni account"><figcaption>UniCou's sign-in screen</figcaption></figure>
+<figure><img src="../../guide/images/s00b-login-cycleuni.webp" alt="CycleUni account sign-in page: email, password, Google, Apple, passkey"><figcaption>The page that opens from "CycleUni account sign-in"</figcaption></figure>
+</div>
 
-1. Open UniCou and tap "Sign in"
-2. If you already have an account, sign in; if this is your first time, tap "Create a CycleUni account"
-3. The first time you sign in, you'll be asked to read and accept the Terms of Service and the Privacy Policy
+UniCou uses a **CycleUni account**, the account shared by UniBooks and UniCou. The screenshots show the Chinese interface.
+
+1. Open UniCou and pick a way to sign in: **Sign in with Apple**, **Sign in with Google**, or **CycleUni account sign-in**
+2. CycleUni account sign-in opens CycleUni's sign-in page, where you can use your email and password, Google, Apple or a **passkey**. Forgot your password? Use "Forgot password" there
+3. If this is your first time, tap "**Create a CycleUni account**"
+4. The first time you sign in, you'll be asked to read and accept the Terms of Service and the Privacy Policy
 
 Your password, email, sign-in methods and signed-in devices are managed under "Account" → "CycleUni account center".
 

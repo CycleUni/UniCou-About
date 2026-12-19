@@ -95,6 +95,21 @@ Projector mode switches between "**Answer cards**" and "**Word cloud**". Named q
 
 ---
 
+## Hotspot, ordering and image results
+
+![Hotspot console: each dot is where a student tapped; the green box is the correct area](../../../guide/images/t38-live-hotspot.webp)
+
+- **Hotspot**: each dot on the picture is one student's tap, and the correct areas are outlined in green. The list on the right shows where each student tapped (as a percentage of the picture's width and height) and whether it was correct
+- **Ordering**: while answering is open, you only see how many have answered. When it ends, the console lists the "**neighbouring steps most often swapped**" and "**how often each step was in the right place**", with each student's order on the right
+
+![Ordering after answering ends: the steps most often swapped and each student's order](../../../guide/images/t39-live-ordering.webp)
+
+- **Image answers**: the list on the right shows a thumbnail of each answer with its note
+
+![Image question console: a thumbnail and note for each answer](../../../guide/images/t40-live-image.webp)
+
+---
+
 ## Class feedback
 
 ![Class feedback: shares and trend for Got it, Lost, Too fast, Too slow](../../../guide/images/t41-live-qa-feedback.webp)
@@ -141,7 +156,17 @@ For a question on the spur of the moment, tap "**Quick**" and choose **single ch
 
 ## Phone remote
 
-With your account's projector view open on the classroom computer, tap "**Phone remote**" on your phone and walk around the room while you pick the next question to project, open answering and reveal answers. If your phone can't find a projector screen, it asks you to open the projector on the classroom computer first. Exams and peer reviews are run from the console on the computer.
+<div class="phone-shots">
+<figure><img src="../../../guide/images/t47-remote-phone.webp" alt="Projector remote: connected, questions to play, open answering, stop, reveal, next"><figcaption>The projector remote on your phone</figcaption></figure>
+</div>
+
+With your account's projector view open on the classroom computer, tap "**Phone remote**" in the Live tab on your phone and walk around the room:
+
+1. The top shows "**Projector connected**", with the current question's status and how many have answered
+2. Tap a question under "**Questions to play**" to project it. This **doesn't open answering yet**; the projector shows "Next question is ready"
+3. Tap "**Open answering**" to start, and students see the question right away. Then use "**Stop answering**", "**Reveal answer**" and "**Next question**"
+
+If your phone can't find a projector screen, it asks you to open the projector on the classroom computer first. Exams and peer reviews are run from the console on the computer.
 
 ---
 

@@ -64,6 +64,30 @@ A **question set** is several questions answered in one go (not scored, can be a
 
 In a numeric question, put variables in the text with `{{name}}`, for example "A product costs `{{c}}` dollars. To make a 40% gross margin, what should the price be?". Then set each variable's range, the answer formula (for example `c / 0.6`) and the tolerance. Each student gets different numbers, and their answer is checked against their own numbers.
 
+### Hotspot questions
+
+![Hotspot question: upload a positioning map, then mark the correct area on it](../../../guide/images/t23-question-hotspot.webp)
+
+1. Choose "**Hotspot**", type the question and upload a picture with "**Question image**", for example a positioning map, a map, a chart or a diagram
+2. **Tap the picture to add a correct area**: pick a **circle** or **rectangle** and a size (**S / M / L**), then tap the spot. You can add several areas; a tap inside any of them is correct. "**Remove last**" deletes the area you added last
+3. Optionally set a **tolerance** (0%, 2% or 5% of the picture's width), so taps just outside an area still count
+
+In class, a hotspot question can have no areas at all and work as a "where do you think it is?" poll. A hotspot question in an exam needs at least one area.
+
+### Ordering questions
+
+![Ordering question: enter the steps in the correct order](../../../guide/images/t24-question-ordering.webp)
+
+Enter 4–6 steps **in the correct order**; students see the cards shuffled. If two or more neighbouring steps can go either way, mark them "**Order doesn't matter**" (one group only, and not all the steps).
+
+Ordering questions are **for checking understanding in class and are never scored**, so they can't go in an exam. When answering ends, the console shows the neighbouring steps most often swapped and how often each step was put in the right place (see [Live class](/en/guide/teacher/live#hotspot-ordering-and-image-results)).
+
+### Image questions
+
+![Image question: students upload one picture, with an optional note](../../../guide/images/t25-question-image.webp)
+
+Students answer with one picture and an optional note. It suits handwritten working, drawings or "take a photo of an example you saw". Image questions have no answer key; the answers appear as thumbnails in the console.
+
 ---
 
 ## After saving
