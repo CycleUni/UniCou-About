@@ -83,7 +83,8 @@ const aboutItems = [
   { text: '團隊成員', link: '/team' },
   { text: '常見問題', link: '/faq' },
   { text: '服務條款', link: '/terms' },
-  { text: '隱私權聲明', link: '/privacy' }
+  { text: '隱私權聲明', link: '/privacy' },
+  { text: '刪除帳號', link: '/delete-account' }
 ]
 
 const aboutItemsEn = [
@@ -91,12 +92,13 @@ const aboutItemsEn = [
   { text: 'The Team', link: '/en/team' },
   { text: 'FAQ', link: '/en/faq' },
   { text: 'Terms of Service', link: '/en/terms' },
-  { text: 'Privacy Policy', link: '/en/privacy' }
+  { text: 'Privacy Policy', link: '/en/privacy' },
+  { text: 'Delete Your Account', link: '/en/delete-account' }
 ]
 
 // The pages beside the guides sit at the top of each language, so each one
 // needs its own sidebar key.
-const aboutPages = ['us', 'team', 'faq', 'terms', 'privacy']
+const aboutPages = ['us', 'team', 'faq', 'terms', 'privacy', 'delete-account']
 function sidebarFor<T>(items: T, prefix: string): Record<string, T> {
   return Object.fromEntries(aboutPages.map((page) => [`${prefix}/${page}`, items]))
 }
