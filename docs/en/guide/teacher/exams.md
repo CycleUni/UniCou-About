@@ -133,7 +133,11 @@ There are two views, switched at the top:
 
 ### One question for the whole class
 
+<TryDemo path="/courses/01a28bda-6bdf-7366-b486-75cb911f5b38/activities/01a28bef-33bb-759e-929c-4b9f9fd7b804/grading?item=01a28bef-33bc-7099-9c65-c5adf0b14468">
+
 ![One question: the whole class's answers together](../../../guide/images/t74-exam-grading.webp)
+
+</TryDemo>
 
 The whole class's answers to one question in a column, ideal for open answers:
 
