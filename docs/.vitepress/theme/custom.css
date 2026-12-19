@@ -602,6 +602,53 @@ html.embed .VPContent.has-sidebar {
 }
 
 /* ==========================================================================
+   Guide screenshots: a sheet laid on the page, drawn with a 1px line (no
+   shadow). Phone screens sit side by side, at most three to a row.
+   ========================================================================== */
+
+.vp-doc img.shot,
+.vp-doc p > img {
+  display: block;
+  margin: 16px 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  background-color: var(--card);
+}
+
+.vp-doc .phone-shots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 16px 0;
+}
+
+.vp-doc .phone-shots figure {
+  flex: 0 1 220px;
+  margin: 0;
+}
+
+.vp-doc .phone-shots img {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  background-color: var(--card);
+}
+
+.vp-doc .phone-shots figcaption {
+  margin-top: 6px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+@media (max-width: 480px) {
+  .vp-doc .phone-shots figure {
+    flex-basis: calc(50% - 8px);
+  }
+}
+
+/* ==========================================================================
    Focus & motion
    ========================================================================== */
 

@@ -61,12 +61,33 @@ function pageUrl(relativePath: string): string {
 }
 
 const guideItems = [
-  { text: '新手上路', link: '/guide/getting-started' },
-  { text: '加入課程', link: '/guide/courses' },
-  { text: '點名簽到', link: '/guide/attendance' },
-  { text: '課堂即時作答', link: '/guide/live' },
-  { text: '課表與好友', link: '/guide/timetable' },
-  { text: '教師開課', link: '/guide/teachers' }
+  {
+    text: '學生',
+    items: [
+      { text: '新手上路', link: '/guide/getting-started' },
+      { text: '加入課程', link: '/guide/courses' },
+      { text: '點名簽到', link: '/guide/attendance' },
+      { text: '課堂即時作答', link: '/guide/live' },
+      { text: '測驗、作業與紀錄', link: '/guide/exams-homework' },
+      { text: '課表與好友', link: '/guide/timetable' }
+    ]
+  },
+  {
+    text: '教師',
+    items: [
+      { text: '教師指南', link: '/guide/teachers' },
+      { text: '建立課程', link: '/guide/teacher/course' },
+      { text: '名單與分組', link: '/guide/teacher/roster' },
+      { text: '題庫與出題', link: '/guide/teacher/questions' },
+      { text: '上課互動', link: '/guide/teacher/live' },
+      { text: '點名', link: '/guide/teacher/attendance' },
+      { text: '考卷與批改', link: '/guide/teacher/exams' },
+      { text: '作業', link: '/guide/teacher/assignments' },
+      { text: '同儕互評', link: '/guide/teacher/peer' },
+      { text: '公告與討論', link: '/guide/teacher/communication' },
+      { text: '成績、預警與匯出', link: '/guide/teacher/grades' }
+    ]
+  }
 ]
 
 const guideItemsEn = [
@@ -212,7 +233,7 @@ export default defineConfig({
         ],
 
         sidebar: {
-          '/guide/': [{ text: '使用指南', items: guideItems }],
+          '/guide/': guideItems,
           ...sidebarFor([{ text: '關於', items: aboutItems }], '')
         },
 

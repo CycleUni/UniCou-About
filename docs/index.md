@@ -44,7 +44,7 @@ features:
   - icon: 📊
     title: 成績統計與匯出
     details: 出缺席、作答結果與成績總表匯出為 CSV 或 Excel，名單順序與你的修課名單一致。
-    link: /guide/teachers
+    link: /guide/teacher/grades
   - icon: 🗓️
     title: 課表與好友
     details: 加入的課程自動排進週課表。以個人連結或好友條碼加好友，依隱私設定互看課表。
