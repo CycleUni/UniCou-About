@@ -1,0 +1,105 @@
+# Question Bank
+
+The questions you play in class, exams and peer reviews are all created on the "**Questions**" tab. Write them ahead of time, keep them in the bank, and play them from the "Live" tab with one tap in class.
+
+---
+
+## The question bank
+
+![Question bank: question list on the left, editor on the right](../../../guide/images/t24-question-bank.webp)
+
+The list on the left shows each question's type, status (draft, saved, ended) and how many people answered; filter by **chapter** at the top. The editor is on the right.
+
+The toolbar at the top:
+
+| Button | What it does |
+| --- | --- |
+| **All chapters** | Show one chapter's questions |
+| **Download** icon | Export the bank (QTI format) to use on other platforms |
+| **Upload** icon | Import questions (Excel, CSV or QTI) |
+| **New question** | Create a question |
+
+---
+
+## Writing a question
+
+![Question editor: single choice](../../../guide/images/t20-question-editor.webp)
+
+1. Tap "**New question**"
+2. Choose the kind in the top row: **Question**, **Question set**, **Exam** or **Peer review**
+3. For a single question, choose its type (see the table below)
+4. Type the question. Maths and chemistry notation work, for example `\( x^2 \)`, `$$ \frac{a}{b} $$`, `\ce{H2O}`; you can add a question image
+5. Type the options and tap the circle to the left of an option to **mark it correct** (you can leave the key out, for a poll). Each option can have an image too
+6. Further down, set how it's answered (see the next section) and pick a **chapter**
+7. Tap "**Save**"; if you're not finished, tap "**Save draft**". Drafts don't appear in the "Live" tab's list of questions to play
+
+### Question types
+
+| Type | How students answer | Good for |
+| --- | --- | --- |
+| **Single choice** | Pick one; you can offer "Other" with their own text | Concept checks, class polls |
+| **Multiple choice** | Pick several | "Which of these…" |
+| **Open answer** | Type text | One-line reflections, open questions; results can show as a word cloud |
+| **Image answer** | Take or upload a photo, with optional text | Handwritten working, drawings |
+| **Hotspot** | Tap a spot on an image | Reading charts, maps, diagrams |
+| **Numeric** | Type a number; variables can give each student different numbers | Calculations, without copied answers |
+| **Ordering** | Drag steps into order | Processes and steps; results show the steps most often swapped |
+
+A **question set** is several questions answered in one go (not scored, can be anonymous), handy for a short survey after class. For **exams**, see [Exams & grading](/en/guide/teacher/exams); for **peer review**, see [Peer review](/en/guide/teacher/peer).
+
+### Answer settings
+
+![Answer settings: misconceptions, Other, groups, anonymous](../../../guide/images/t21-question-options.webp)
+
+| Setting | Notes |
+| --- | --- |
+| **Misconception for a wrong option** | Note what a student choosing this answer probably misunderstood; item analysis counts them. Only teachers and TAs see it |
+| **Offer "Other"** | On single choice, students can pick "Other" and write their own (up to 200 characters). "Other" never counts as correct |
+| **Answer as groups** | One answer per group, using the groups as they are when the question is played; group members see the group's answer |
+| **Anonymous answers** | Neither teachers nor TAs can see who answered; **once played, it can't be made named again** |
+| **Allow changing answers** | Students can submit again before it closes; the new answer replaces the old one |
+| **Time limit** | The default countdown, which you can extend while it's playing |
+
+### Numeric questions
+
+In a numeric question, put variables in the text with `{{name}}`, for example "A product costs `{{c}}` dollars. To make a 40% gross margin, what should the price be?". Then set each variable's range, the answer formula (for example `c / 0.6`) and the tolerance. Each student gets different numbers, and their answer is checked against their own numbers.
+
+---
+
+## After saving
+
+![After saving: Play and Schedule play](../../../guide/images/t22-question-saved.webp)
+
+Once saved, the top of the editor shows:
+
+- **Play**: start answering now (in class you usually play from the "Live" tab; see [Live class](/en/guide/teacher/live))
+- **Schedule play**: set start and end times and the question opens and closes by itself, for preparation before class or practice afterwards
+
+To let students answer again after a question has ended, tap "**Clear records**" in the live console and play it again.
+
+---
+
+## Importing questions
+
+![Import questions: templates and file formats](../../../guide/images/t23-question-import.webp)
+
+If you already have a question bank, importing is quicker than typing:
+
+1. Tap the **Upload** icon above the bank to open "Import questions"
+2. Download the **Excel template** or **CSV template** and fill in the columns: type (`single`, `multi`, `text`), question, option 1, option 2…, correct answer, allow Other, chapter, tags and so on
+3. Tap "**Choose a file**" and upload it (`.xlsx`, `.csv`, or a QTI bank)
+4. Each row is checked and previewed, and **nothing is imported unless every row is valid**; sending the same file again doesn't create duplicates
+
+::: tip Import rules
+- Up to 200 questions per file, files up to 1 MB; save CSV files as UTF-8
+- Chapters that don't exist yet are created
+- The correct answer can be an option number (1, 2…) or a letter (A, B…). When the options are themselves numbers, use letters to avoid confusion
+- Excel turns entries like `1/2` or `3-4` into dates. The template's columns are already set to text; in your own file, set the columns to "Text" first
+- QTI 3.0 / 2.x banks can bring in single choice, multiple choice, true/false, fill-in and short answer; other types are listed in the preview
+:::
+
+---
+
+## Copying questions from another course
+
+Under "**Settings**" → "**Copy questions from another course**", filter your other courses at the same school (archived ones included) by chapter or keyword and tick the questions to copy. Images and explanation files come along, and later edits or deletions in the original course don't affect the copies. Up to 100 questions at a time.

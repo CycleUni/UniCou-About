@@ -91,12 +91,33 @@ const guideItems = [
 ]
 
 const guideItemsEn = [
-  { text: 'Getting Started', link: '/en/guide/getting-started' },
-  { text: 'Joining a Course', link: '/en/guide/courses' },
-  { text: 'Attendance', link: '/en/guide/attendance' },
-  { text: 'Live Questions', link: '/en/guide/live' },
-  { text: 'Timetable & Friends', link: '/en/guide/timetable' },
-  { text: 'For Teachers', link: '/en/guide/teachers' }
+  {
+    text: 'Students',
+    items: [
+      { text: 'Getting Started', link: '/en/guide/getting-started' },
+      { text: 'Joining a Course', link: '/en/guide/courses' },
+      { text: 'Attendance', link: '/en/guide/attendance' },
+      { text: 'Live Questions', link: '/en/guide/live' },
+      { text: 'Exams, Assignments & Records', link: '/en/guide/exams-homework' },
+      { text: 'Timetable & Friends', link: '/en/guide/timetable' }
+    ]
+  },
+  {
+    text: 'Teachers',
+    items: [
+      { text: 'Teacher Guide', link: '/en/guide/teachers' },
+      { text: 'Creating a Course', link: '/en/guide/teacher/course' },
+      { text: 'Roster & Groups', link: '/en/guide/teacher/roster' },
+      { text: 'Question Bank', link: '/en/guide/teacher/questions' },
+      { text: 'Live Class', link: '/en/guide/teacher/live' },
+      { text: 'Attendance', link: '/en/guide/teacher/attendance' },
+      { text: 'Exams & Grading', link: '/en/guide/teacher/exams' },
+      { text: 'Assignments', link: '/en/guide/teacher/assignments' },
+      { text: 'Peer Review', link: '/en/guide/teacher/peer' },
+      { text: 'Announcements & Discussions', link: '/en/guide/teacher/communication' },
+      { text: 'Grades, Alerts & Exports', link: '/en/guide/teacher/grades' }
+    ]
+  }
 ]
 
 const aboutItems = [
@@ -275,7 +296,7 @@ export default defineConfig({
         ],
 
         sidebar: {
-          '/en/guide/': [{ text: 'User Guide', items: guideItemsEn }],
+          '/en/guide/': guideItemsEn,
           ...sidebarFor([{ text: 'About', items: aboutItemsEn }], '/en')
         },
 
