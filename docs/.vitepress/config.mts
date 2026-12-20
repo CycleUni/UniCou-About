@@ -150,6 +150,8 @@ export default defineConfig({
   cleanUrls: true,
   base: '/about/',
   outDir: '.vitepress/dist/about',
+  // docs/public is copied as is; its README (the demo build's notes) is not a page.
+  srcExclude: ['public/**'],
 
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/about/mark.svg' }],
@@ -205,7 +207,11 @@ export default defineConfig({
       name: title,
       description,
       url,
-      isPartOf: { '@type': 'WebSite', name: 'UniCou 說明中心', url: `${SITE_ORIGIN}/` },
+      isPartOf: {
+        '@type': 'WebSite',
+        name: pageData.relativePath.startsWith('en/') ? 'UniCou Help Center' : 'UniCou 說明中心',
+        url: `${SITE_ORIGIN}/`
+      },
       publisher: { '@type': 'Organization', '@id': `${APP_ORIGIN}/#organization`, name: 'UniCou', url: `${APP_ORIGIN}/` },
       about: { '@id': `${APP_ORIGIN}/#organization` }
     }
@@ -262,7 +268,7 @@ export default defineConfig({
         docFooter: { prev: '上一頁', next: '下一頁' },
 
         footer: {
-          message: '© 2026 CycleUni. All rights reserved.<br><a href="/about/privacy">隱私權聲明</a> · <a href="/about/terms">服務條款</a>'
+          message: '© 2026 CycleUni. All rights reserved.<br><a href="/about/privacy">隱私權聲明</a> · <a href="/about/terms">服務條款</a> · <a href="https://cycleuni.com/about/">CycleUni 帳號條款</a>'
         },
 
         notFound: {
@@ -301,7 +307,7 @@ export default defineConfig({
         },
 
         footer: {
-          message: '© 2026 CycleUni. All rights reserved.<br><a href="/about/en/privacy">Privacy Policy</a> · <a href="/about/en/terms">Terms of Service</a>'
+          message: '© 2026 CycleUni. All rights reserved.<br><a href="/about/en/privacy">Privacy Policy</a> · <a href="/about/en/terms">Terms of Service</a> · <a href="https://cycleuni.com/about/en/">CycleUni Account terms</a>'
         },
 
         notFound: {
