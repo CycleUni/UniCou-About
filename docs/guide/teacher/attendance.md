@@ -6,11 +6,7 @@ UniCou 的點名以伺服器時間判定準時與遲到，並用**每 10 秒更�
 
 ## 開始點名
 
-<TryDemo path="/courses/01a28bda-6bdf-7366-b486-75cb911f5b38/attendance">
-
 ![開始點名：快速點名、準時與遲到時間、點名碼](../images/t51-attendance-new.webp)
-
-</TryDemo>
 
 在「**點名**」分頁（或「即時」分頁右上角）按「**開始點名**」：
 

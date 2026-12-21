@@ -24,11 +24,7 @@
 
 ## 播放一題
 
-<TryDemo path="/courses/01a28bda-6bdf-7366-b486-75cb911f5b38/live">
-
 ![播放中：倒數、作答人數與票數](../images/t31-live-console-start.webp)
-
-</TryDemo>
 
 按題目右側的 **▶**，題目立刻出現在全班的手機上（不需要重新整理），控制台顯示：
 

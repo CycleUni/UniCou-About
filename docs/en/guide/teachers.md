@@ -2,10 +2,6 @@
 
 This guide takes you from applying for a teacher account and opening your first course all the way to exporting grades at the end of the semester. Every page shows the real screens. Reading in order works best; on a class day you only need [Live class](/en/guide/teacher/live) and [Attendance](/en/guide/teacher/attendance).
 
-::: tip Try it now
-The screenshots for [attendance](/en/guide/teacher/attendance#starting-attendance), [playing a question](/en/guide/teacher/live#playing-a-question) and [grading](/en/guide/teacher/exams#one-question-for-the-whole-class) have a **Try it now** button: it runs a sample course in your browser, so you can open attendance and watch students check in, play a question and watch answers arrive, or score written answers. No sign-in, the data is made up, and reloading starts over.
-:::
-
 ---
 
 ## A semester at a glance

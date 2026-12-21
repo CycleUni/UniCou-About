@@ -6,11 +6,7 @@ UniCou decides on time and late by the server's clock, and an **attendance code 
 
 ## Starting attendance
 
-<TryDemo path="/courses/01a28bda-6bdf-7366-b486-75cb911f5b38/attendance">
-
 ![Start attendance: quick, on-time and late windows, code](../../../guide/images/t51-attendance-new.webp)
-
-</TryDemo>
 
 On the "**Attendance**" tab (or at the top right of the "Live" tab), tap "**Start attendance**":
 

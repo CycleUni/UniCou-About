@@ -24,11 +24,7 @@ From top to bottom:
 
 ## Playing a question
 
-<TryDemo path="/courses/01a28bda-6bdf-7366-b486-75cb911f5b38/live">
-
 ![Playing: countdown, number answered and votes](../../../guide/images/t31-live-console-start.webp)
-
-</TryDemo>
 
 Tap **▶** next to a question and it appears on every student's phone at once (no refresh needed). The console shows:
 

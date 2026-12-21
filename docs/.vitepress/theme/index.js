@@ -2,12 +2,8 @@
 // (Noto Sans TC / Noto Serif TC, as in the app), so Inter would be a
 // preload no text uses.
 import DefaultTheme from 'vitepress/theme-without-fonts'
-import TryDemo from './components/TryDemo.vue'
 import './custom.css'
 
 export default {
   extends: DefaultTheme,
-  enhanceApp({ app }) {
-    app.component('TryDemo', TryDemo)
-  },
 }
