@@ -1,6 +1,6 @@
 # Privacy Policy
 
-> Last updated: December 3, 2026
+> Last updated: December 22, 2026
 
 UniCou (the "Platform") values your privacy. This policy explains what data we collect, why, how we use and protect it, and the rights you have. It follows Taiwan's Personal Data Protection Act (the "PDPA") and related regulations.
 
@@ -70,6 +70,7 @@ Data you create in courses: the courses you join, your answers, uploaded images,
 - Push notification tokens (iOS and Android apps only, for announcements and question notifications)
 - IP address, device and browser type
 - Web app usage analytics: Google Analytics and Microsoft Clarity, linked by user ID only, never your email or name, with advertising signals off
+- Traffic statistics in the help centre: Cloudflare Web Analytics, see section 5A
 - Error reports: server errors are reported to Sentry by user ID only, without your email or name
 - Bot protection: signing in with email and password goes through Cloudflare Turnstile, for which Cloudflare may process your IP address and browser signals
 
@@ -102,9 +103,26 @@ Google user data is used **only** for sign-in and your account profile. It is ne
 
 We **do not sell, rent or transfer** your personal data. We share it only:
 
-1. **With service providers** needed to run the Platform: Cloudflare (hosting, database, file storage, bot protection), Google Firebase Cloud Messaging (push notifications), Google Analytics and Microsoft Clarity (web app analytics), and Sentry (error monitoring)
+1. **With service providers** needed to run the Platform: Cloudflare (hosting, database, file storage, bot protection, traffic statistics in the help centre), Google Firebase Cloud Messaging (push notifications), Google Analytics and Microsoft Clarity (web app analytics), and Sentry (error monitoring)
 2. **When required by law** or by judicial authorities
 3. **With your consent**
+
+---
+
+## 5A. Traffic statistics in the help centre (Cloudflare Web Analytics)
+
+This section covers the UniCou help centre: the pages of unicou.app whose address starts with `/about`, including this policy. When you read the terms, this policy or the guides inside the app, or in a sign-in or consent screen, what you see is also a help centre page. The UniCou apps and web app themselves (courses, answering, attendance and so on) do not use Cloudflare Web Analytics.
+
+We use **Cloudflare Web Analytics**, provided by Cloudflare, to count page views and measure how fast pages load, so that we know which guides are read and whether they open smoothly, and can improve the help centre.
+
+| Item | Details |
+| --- | --- |
+| **What is collected** | The pages you view and when, the referring address, your country or region, your device type, browser and operating system, how fast the page loads and appears, your browser's memory use, and an ID generated each time a page loads. Cloudflare receives your IP address when this data is sent; according to Cloudflare, it discards the IP address at the nearest data centre and does not store it in its core databases or logs |
+| **Cookies** | Cloudflare Web Analytics does not use cookies, does not store data in your browser and does not read data stored there |
+| **Link to your account** | This data is not linked to your UniCou account, your CycleUni Account or your course data |
+| **Processor** | Cloudflare, Inc. processes this data for us, and it may be stored outside Taiwan. For how Cloudflare handles it, see the [Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/) and [Cloudflare's description of this measurement](https://developers.cloudflare.com/speed/observatory/rum-beacon/) |
+| **Retention** | According to Cloudflare, full data is kept for 7 days and then reduced to a sample of about 10%; we can view data for the past 6 months |
+| **How to opt out** | Block `static.cloudflareinsights.com` with a content blocker in your browser. The help centre still works if you do |
 
 ---
 
