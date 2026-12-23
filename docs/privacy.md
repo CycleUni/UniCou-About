@@ -1,6 +1,6 @@
 # 隱私權聲明
 
-> 最後更新日期：2026 年 12 月 3 日
+> 最後更新日期：2026 年 12 月 22 日
 
 UniCou（以下簡稱「本平台」）重視你的隱私。本聲明說明我們蒐集哪些資料、為何蒐集、如何使用與保護，以及你可以行使哪些權利。本聲明依中華民國《個人資料保護法》（以下簡稱「個資法」）及相關法規訂定。
 
@@ -68,6 +68,7 @@ UniCou（以下簡稱「本平台」）重視你的隱私。本聲明說明我�
 - 推播通知權杖（僅限 iOS、Android App，用於傳送公告與題目開放通知）
 - IP 位址、裝置與瀏覽器類型
 - 網頁版的使用統計：Google Analytics 與 Microsoft Clarity，僅以使用者 ID 關聯，不傳送電子郵件或姓名，不啟用廣告訊號
+- 說明中心的流量統計：Cloudflare Web Analytics，見第五之一節
 - 錯誤回報：伺服器錯誤以使用者 ID 回報至 Sentry，不含電子郵件或姓名
 - 人機驗證：以 Email 與密碼登入時經過 Cloudflare Turnstile，Cloudflare 可能為此處理你的 IP 位址與瀏覽器訊號
 
@@ -100,9 +101,26 @@ Google 使用者資料**僅**用於登入與帳號資料，不會用於廣告、
 
 我們**不販售、出租或轉讓**你的個人資料。僅在以下情況分享：
 
-1. **服務供應商**：為營運本平台所必需，包括 Cloudflare（主機、資料庫、檔案儲存、人機驗證）、Google Firebase Cloud Messaging（推播）、Google Analytics 與 Microsoft Clarity（網頁版使用統計）、Sentry（錯誤監控）
+1. **服務供應商**：為營運本平台所必需，包括 Cloudflare（主機、資料庫、檔案儲存、人機驗證、說明中心的流量統計）、Google Firebase Cloud Messaging（推播）、Google Analytics 與 Microsoft Clarity（網頁版使用統計）、Sentry（錯誤監控）
 2. **法律要求**：依法令或司法機關要求
 3. **經你同意**
+
+---
+
+## 五之一、說明中心的流量統計（Cloudflare Web Analytics）
+
+本節適用於 UniCou 說明中心，也就是 unicou.app 網址以 `/about` 開頭的頁面，包括本文件。你在 App 內、登入或同意畫面中閱讀服務條款、本聲明與使用說明時，顯示的也是說明中心的頁面。UniCou 的 App 與網頁版本身（課程、作答、點名等畫面）不使用 Cloudflare Web Analytics。
+
+我們使用 Cloudflare 提供的 **Cloudflare Web Analytics** 統計頁面的瀏覽次數與載入速度，以了解哪些說明有人看、開啟得順不順，並據此改善說明中心。
+
+| 項目 | 內容 |
+| --- | --- |
+| **蒐集的資料** | 你瀏覽的頁面與時間、來源網址、所在的國家或地區、裝置類型、瀏覽器與作業系統、頁面載入與顯示的速度、瀏覽器的記憶體用量，以及每次載入頁面時產生的編號。傳送這些資料時，Cloudflare 會收到你的 IP 位址；依 Cloudflare 的說明，IP 位址在最近的資料中心即捨棄，不存入其核心資料庫或紀錄 |
+| **Cookie** | Cloudflare Web Analytics 不使用 Cookie，不在你的瀏覽器儲存資料，也不讀取瀏覽器儲存的資料 |
+| **與帳號的關係** | 這些資料不會與你的 UniCou 帳號、CycleUni 帳號或課程資料連結 |
+| **處理者** | Cloudflare, Inc. 代我們處理這些資料，資料可能存放在中華民國境外。Cloudflare 如何處理，見 [Cloudflare 隱私權政策](https://www.cloudflare.com/privacypolicy/) 與 [Cloudflare 對這項統計的說明](https://developers.cloudflare.com/speed/observatory/rum-beacon/)（英文） |
+| **保存期間** | 依 Cloudflare 的說明，完整的資料保留 7 天，之後縮減為約一成的樣本；我們可以查看過去 6 個月的資料 |
+| **如何拒絕** | 你可以用瀏覽器的內容封鎖工具封鎖 `static.cloudflareinsights.com`。封鎖後說明中心仍可正常瀏覽 |
 
 ---
 
