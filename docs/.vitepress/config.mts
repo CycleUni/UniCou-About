@@ -150,7 +150,7 @@ export default defineConfig({
   cleanUrls: true,
   base: '/about/',
   outDir: '.vitepress/dist/about',
-  // docs/public is copied as is; its README (the demo build's notes) is not a page.
+  // docs/public is copied as is; nothing in it is a page.
   srcExclude: ['public/**'],
 
   head: [

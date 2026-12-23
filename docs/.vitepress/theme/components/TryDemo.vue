@@ -1,11 +1,11 @@
 <script setup>
 // A screenshot with a "try it now" button that swaps in the demo App
-// (/about/demo/app/, built by UniCou's tool/build_demo.sh) at the page the
-// screenshot shows. Nothing loads until the reader presses the button, and
+// (https://unicou.app/demo/, built and served by CycleUni/UniCou) at
+// the page the screenshot shows. Nothing loads until the reader presses the button, and
 // only one demo runs per page: opening another closes the first, so the
 // Flutter engine is downloaded and started once.
 import { computed } from 'vue'
-import { useData, withBase } from 'vitepress'
+import { useData } from 'vitepress'
 
 const props = defineProps({
   // The App's route, e.g. /courses/<id>/attendance.
@@ -16,7 +16,10 @@ const { lang } = useData()
 const en = computed(() => lang.value.startsWith('en'))
 const id = Symbol()
 const open = computed(() => active.value === id)
-const src = computed(() => withBase(`/demo/app/?lang=${en.value ? 'en' : 'zh'}#${props.path}`))
+// The demo App lives at unicou.app/demo/ (not under /about), so this is a
+// full address; ?lang= and the #route are read by the App as before.
+const DEMO = 'https://unicou.app/demo/'
+const src = computed(() => `${DEMO}?lang=${en.value ? 'en' : 'zh'}#${props.path}`)
 const t = computed(() =>
   en.value
     ? { try: 'Try it now', note: 'Runs a sample course in your browser. Nothing is saved.', newTab: 'Open in a new tab', close: 'Close' }
