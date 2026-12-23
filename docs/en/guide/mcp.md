@@ -6,17 +6,15 @@ UniCou has no AI model of its own and does not send data to any AI service by it
 
 ---
 
-## Choose an address
+## The address
 
-Pick the address for your role:
+Everyone uses the same address:
 
-| Role | Address | Who can connect |
-| --- | --- | --- |
-| Student | `https://mcp.unicou.app/student` | Everyone |
-| Teacher or TA | `https://mcp.unicou.app/teacher` | Teacher accounts, or anyone who teaches or assists at least one course |
-| Administrator | `https://mcp.unicou.app/admin` | UniCou administrators |
+```
+https://unicou.app/mcp
+```
 
-If you are both a TA and a student you can connect both; the AI app treats them as two connections.
+After you sign in, UniCou lists the permissions your account can give, so you do not choose a role. In each course, your role in that course decides. If you are a TA in course A and a student in course B, one connection can do what a TA can in course A and only what a student can in course B.
 
 ---
 
@@ -25,17 +23,17 @@ If you are both a TA and a student you can connect both; the AI app treats them 
 ### Claude (web and desktop)
 
 1. In Claude, open "Settings" → "Connectors" and add a custom connector
-2. Enter "UniCou" as the name and your address from the table above
-3. Choose "Connect"; your browser opens UniCou's consent page
+2. Enter "UniCou" as the name and `https://unicou.app/mcp` as the address
+3. Choose "Connect"; your browser asks you to sign in with your CycleUni account, then opens UniCou's consent page
 
 On a school or company plan, an administrator of that plan may have to add it.
 
 ### Claude Code
 
-Run this in a terminal (teacher shown):
+Run this in a terminal:
 
 ```bash
-claude mcp add --transport http unicou https://mcp.unicou.app/teacher
+claude mcp add --transport http unicou https://unicou.app/mcp
 ```
 
 Then type `/mcp` in Claude Code, choose `unicou` and sign in.
@@ -49,7 +47,7 @@ Add this to `.vscode/mcp.json` in your project:
   "servers": {
     "unicou": {
       "type": "http",
-      "url": "https://mcp.unicou.app/teacher"
+      "url": "https://unicou.app/mcp"
     }
   }
 }
@@ -65,13 +63,13 @@ The app must support remote MCP servers (Streamable HTTP) and identify itself wi
 
 ## The consent page
 
-The consent page shows which app wants to connect, where you go afterwards, and what the app may do:
+After you sign in, the consent page shows which app wants to connect, the account you signed in with, where you go afterwards, and what the app may do. It lists only permissions that fit your roles:
 
 1. **Check the app's name and domain.** You can trust the name only if it says "domain confirmed". If you did not just start this connection yourself, choose "Cancel"
-2. **Tick the permissions you want to give.** The first one is required. The others are usually **not ticked**, so tick them yourself if you need grades, the roster or drafts
-3. Choose "Agree and continue" and sign in with your CycleUni account
+2. **Tick the permissions you want to give.** Those marked "Required" are always given. The others are usually **not ticked**, so tick them yourself if you need grades, the roster or drafts
+3. Choose "Agree and continue". If you ticked any administrator permission, you sign in once more
 
-To change the permissions later, remove the connection in the AI app and connect again.
+To change the permissions later, or after your role changes (you become a TA, for example), remove the connection in the AI app and connect again.
 
 ---
 
@@ -121,24 +119,24 @@ An announcement notifies the whole class at once, and the notification cannot be
 
 ## What administrators can do
 
-An administrator connection is **read-only**. Every change is made in the admin console.
+Administrator permissions are **read-only**. Every change is made in the admin console. None of them is ticked for you, and without them the connection works like a teacher's or a student's. If your account is only an administrator, the first one is required.
 
 | Permission | What it covers |
 | --- | --- |
-| **Statistics, schools and courses** (required) | Usage statistics and the lists of schools and courses |
+| **Statistics, schools and courses** | Usage statistics and the lists of schools and courses |
 | **Users and teacher applications** | Search users and read their names and roles, without email addresses; read teacher applications, including the applicant's email address |
 | **Audit log** | Who did what and when (platform administrators only) |
 
-School administrators see only their own school, as in the admin console. You sign in again for every connection, and it ends after 8 hours at most.
+School administrators see only their own school, as in the admin console. If you tick any of these, you sign in once more when you connect, and the **whole connection**, including its student and teacher parts, ends after 8 hours at most.
 
 ---
 
 ## How long it lasts and how to end it
 
-- Student and teacher connections last up to **30 days**, then you connect again; administrator connections last up to 8 hours
+- A connection lasts up to **30 days**, then you connect again; one with administrator permissions lasts up to 8 hours
 - **To stop using it**: remove the connection in the AI app
 - **To end everything at once**: choose "Sign out of all devices" on the "Account" page in UniCou. Every AI app connection ends, and you also have to sign in again on your phone and computers
-- After you change your password at CycleUni, student and teacher connections end within 1 hour. An administrator connection can last until its 8 hours are up, so choose "Sign out of all devices" to end it at once
+- After you change your password at CycleUni, most connections end within 1 hour. One with administrator permissions can last until its 8 hours are up, so choose "Sign out of all devices" to end it at once
 
 Ending a connection does not take back what the AI app has already received. Delete the conversation or data in that app.
 
@@ -154,8 +152,11 @@ Ending a connection does not take back what the AI app has already received. Del
 
 ## Common problems
 
-**"This account cannot be used here"**
-The address does not match your role. If you do not teach any course, use the student address.
+**The consent page does not show the permission I want**
+It lists only what the account you signed in with can use. Check that you signed in with the right account.
+
+**"You signed in with another account"**
+Administrator permissions ask you to sign in a second time. Use the same account both times.
 
 **"Accept the UniCou terms first"**
 Sign in to [UniCou](https://unicou.app/), accept the terms, then connect again from the AI app.
