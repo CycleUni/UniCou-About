@@ -126,7 +126,7 @@ An administrator connection is **read-only**. Every change is made in the admin 
 | Permission | What it covers |
 | --- | --- |
 | **Statistics, schools and courses** (required) | Usage statistics and the lists of schools and courses |
-| **Users and teacher applications** | Search users, and read names, email addresses, roles and teacher applications |
+| **Users and teacher applications** | Search users and read their names and roles, without email addresses; read teacher applications, including the applicant's email address |
 | **Audit log** | Who did what and when (platform administrators only) |
 
 School administrators see only their own school, as in the admin console. You sign in again for every connection, and it ends after 8 hours at most.
