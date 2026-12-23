@@ -1,50 +1,94 @@
 # Live Questions
 
-A teacher plays a question in class, it reaches students' phones at once, and the teacher sees the statistics as answers come in.
+When the teacher plays a question in class, students' phones get it straight away, and the teacher sees the statistics as answers come in. This page is for students; teachers, see [Teacher: Live class](/en/guide/teacher/live).
 
 ---
 
-## Students: answering
+## Answering
 
-1. Once the teacher plays a question, open the course and it's there, **no refresh needed**
-2. Pick an option or type your answer and tap "Send"
-3. The screen shows that you've answered and when; with a countdown, you can't send once time is up
-4. After the teacher reveals the answer, you can see the correct answer next to yours
+<div class="phone-shots">
+<figure><img src="../../guide/images/s10-live-question.webp" alt="A question arrives with a countdown"><figcaption>The question appears with the time left at the top</figcaption></figure>
+<figure><img src="../../guide/images/s11-live-selected.webp" alt="An option selected, Submit turns blue"><figcaption>Choose your answer, then tap "Submit"</figcaption></figure>
+<figure><img src="../../guide/images/s12-live-answered.webp" alt="Answered, with the time"><figcaption>"Answered" and the time you sent it</figcaption></figure>
+</div>
+
+1. When the teacher plays a question, it appears in the course's "Live" tab (and under "Happening now" on Home). **There's no need to refresh**
+2. Choose an option or type your answer, then tap "Submit"
+3. The screen shows "Answered" and the time. If there's a countdown, you can't submit once it runs out
+
+### After the answer is revealed
+
+<div class="phone-shots">
+<figure><img src="../../guide/images/s13-live-revealed.webp" alt="After reveal: class distribution and the correct answer"><figcaption>The correct answer, the class's choices and "Your choice"</figcaption></figure>
+<figure><img src="../../guide/images/s14-live-text.webp" alt="Answering an open question"><figcaption>Open answer: type your text and submit</figcaption></figure>
+</div>
+
+Once the teacher taps "Reveal answer", you see the correct answer, the share of the class that chose each option, and whether you got it right.
 
 ### Changing your answer
 
-Only when the teacher turns on "Allow changing answers" can you send again before the question ends; the new answer replaces the old one. Otherwise each question takes one answer.
+Only when the teacher turns on "Allow changing answers" can you submit again before the question closes; the new answer replaces the old one. Otherwise each question takes one answer.
 
 ### Anonymous answers
 
-When a question is anonymous, the answer screen says "Anonymous: staff can't see your name". Nobody can see who gave an anonymous answer: not the teacher, not the TAs and not the platform's administrators.
+An anonymous question is marked "Anonymous answers". Nobody can see who gave an anonymous answer: not the teacher, the TAs or the platform's administrators.
 
-### Losing connection
+### Losing the connection
 
-If the app loses connection it shows a notice and reconnects on its own, returning to the current question. You can't send while offline, so send again once you're back online.
+If the app loses its connection, it says so and reconnects by itself, then brings back the current question. You can't submit while offline; send it again once you're back online.
 
 ---
 
 ## Question types
 
-| Type | Description |
+| Type | How to answer |
 | --- | --- |
-| **Single choice** | Pick one; a correct answer can be set |
-| **Multiple choice** | Pick several; several correct answers can be set |
+| **Single choice** | Pick one. When the teacher offers "Other", you can pick it and write your own answer (up to 200 characters) |
+| **Multiple choice** | Pick as many as apply |
 | **Open answer** | Answer in text |
-| **Quick** | No preparation needed: the teacher picks a type and starts right away, explains the question aloud, and the options are fixed at A–D |
+| **Image answer** | Take or choose a photo, with an optional note |
+| **Numeric** | Type a number. Each student may get different numbers, and the teacher sets how close counts as correct |
+| **Ordering** | Drag the items into the right order |
+| **Hotspot** | Tap a spot on the picture |
+| **Quick** | The teacher asks out loud; the choices are A–D or a free answer |
+
+<div class="phone-shots">
+<figure><img src="../../guide/images/s17-live-hotspot.webp" alt="Hotspot question: tap a spot on the positioning map"><figcaption>Hotspot: tap a spot on the picture, then Submit</figcaption></figure>
+<figure><img src="../../guide/images/s18-live-ordering.webp" alt="Ordering question: drag or use the arrows to order the cards"><figcaption>Ordering: drag or use ↑ ↓; you can mark one step "Least sure"</figcaption></figure>
+<figure><img src="../../guide/images/s19-live-image.webp" alt="Image question: upload a photo with a note"><figcaption>Image answer: upload a photo, with an optional note</figcaption></figure>
+</div>
+
+- **Hotspot**: tap where you think the answer is and a ⊕ marker appears. Tap somewhere else to move it, then tap "Submit"
+- **Ordering**: the cards start shuffled. Drag a card by the ⠿ on its left or use the ↑ ↓ buttons; you need to move at least one card before you can submit. You can mark one step "**Least sure**" so your teacher knows where you were unsure
+- **Image answer**: tap "**Upload an image**", choose "From photos" or "Choose file", add a short note if you like, then submit
+
+For a group question, one member answers for the whole group, and everyone in the group sees the group's answer.
 
 ---
 
-## Teachers: playing and reviewing
+## Class feedback and Q&A
 
-1. Create questions under "Questions"; save drafts and organise them by chapter
-2. In class, tap **Play**, optionally with a countdown
-3. While answers come in you see how many have answered, who they are, and a vote chart, all updating live
-4. **Extend** the time if needed, or tap **Stop**
-5. Tap **Reveal answer** and the correct options change colour
-6. Turn on **Projector** mode for full-screen large white type on black; for named questions you choose whether names appear on the projector
+<div class="phone-shots">
+<figure><img src="../../guide/images/s15-live-feedback-qa.webp" alt="Class feedback buttons and the Q&A entry at the bottom of Live"><figcaption>Class feedback buttons and the Q&A at the bottom</figcaption></figure>
+<figure><img src="../../guide/images/s16-qa-wall.webp" alt="Q&A: anonymous questions sorted by likes"><figcaption>Q&A: ask anonymously and like questions</figcaption></figure>
+</div>
 
-::: tip Avoid the last-second rush
-Remind students to send when about a minute is left, so the whole class doesn't send in the final few seconds.
-:::
+When the teacher turns them on, the bottom of the "Live" tab shows:
+
+- **Class feedback**: tap "Got it", "Lost", "Too fast" or "Too slow" at any time so the teacher knows how it's going. The teacher sees only the shares, never who tapped
+- **Q&A**: ask a question anonymously (up to 200 characters), or like someone else's. Neither the teacher nor classmates can see who asked, and you can withdraw your own question
+- **30s pulse**: when the teacher wants a quick read of the room, a 30-second anonymous check pops up
+
+---
+
+## Peer review
+
+<div class="phone-shots">
+<figure><img src="../../guide/images/s45-peer-form.webp" alt="Peer review: choose a group and drag to score"><figcaption>Choose the presenting group and drag each score</figcaption></figure>
+</div>
+
+In presentation classes, the teacher opens peer review and picks the group on stage:
+
+1. In the "Live" tab, choose the group to rate (only groups the teacher has opened, and never your own)
+2. Drag the slider for each criterion, and add a comment if you like
+3. After you submit, rankings and scores are shown only once the teacher ends the review

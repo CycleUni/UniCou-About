@@ -80,7 +80,7 @@ The app reconnects on its own and returns to the current question. Answers you'v
 
 ### 15. How do I start teaching a course?
 
-Go to "Account" → "Switch to a teacher account" and you can create courses. See [For Teachers](/en/guide/teachers).
+Go to "Account" → "Profile", tap "Become a teacher", choose your school and send a teacher application; once it's approved you can create courses. See the [Teacher guide](/en/guide/teachers#becoming-a-teacher).
 
 ### 16. Do my students need to sign up first?
 
@@ -96,7 +96,7 @@ Yes. The grade summary, attendance and activity results can all be exported as C
 
 ### 18. How do I delete my account?
 
-Go to "Account" → "Delete account". Your email, name, sign-in methods, friends and custom timetable are cleared, every device is signed out, and this can't be undone. Your answers and attendance stay with the course for the teacher, shown as "Deleted user". If you can't sign in, you can ask by email; see [Delete Your Account](/en/delete-account).
+Delete it in the CycleUni account centre ("Sign-in & security" in UniCou links to it); your personal data in every product is removed. In UniCou, your email, name, sign-in methods, friends and custom timetable are cleared, every device is signed out, and this can't be undone. Your answers and attendance stay with the course for the teacher, shown as "Deleted user". If you can't sign in, you can ask by email; see [Delete Your Account](/en/delete-account).
 
 ### 19. What is my data used for?
 

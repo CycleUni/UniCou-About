@@ -11,6 +11,10 @@
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
   },
+  // Pull-request builds run `wrangler preview`, which stops without this
+  // block. Empty is enough: this Worker has no bindings, and the assets above
+  // are used for previews too.
+  "previews": {},
   // Send unicou.app/about and below here (the app's Worker keeps the rest).
   "routes": [
     { "pattern": "unicou.app/about", "zone_name": "unicou.app" },

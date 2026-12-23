@@ -61,21 +61,63 @@ function pageUrl(relativePath: string): string {
 }
 
 const guideItems = [
-  { text: '新手上路', link: '/guide/getting-started' },
-  { text: '加入課程', link: '/guide/courses' },
-  { text: '點名簽到', link: '/guide/attendance' },
-  { text: '課堂即時作答', link: '/guide/live' },
-  { text: '課表與好友', link: '/guide/timetable' },
-  { text: '教師開課', link: '/guide/teachers' }
+  {
+    text: '學生',
+    items: [
+      { text: '新手上路', link: '/guide/getting-started' },
+      { text: '加入課程', link: '/guide/courses' },
+      { text: '點名簽到', link: '/guide/attendance' },
+      { text: '課堂即時作答', link: '/guide/live' },
+      { text: '測驗、作業與紀錄', link: '/guide/exams-homework' },
+      { text: '課表與好友', link: '/guide/timetable' }
+    ]
+  },
+  {
+    text: '教師',
+    items: [
+      { text: '教師指南', link: '/guide/teachers' },
+      { text: '建立課程', link: '/guide/teacher/course' },
+      { text: '名單與分組', link: '/guide/teacher/roster' },
+      { text: '題庫與出題', link: '/guide/teacher/questions' },
+      { text: '上課互動', link: '/guide/teacher/live' },
+      { text: '點名', link: '/guide/teacher/attendance' },
+      { text: '考卷與批改', link: '/guide/teacher/exams' },
+      { text: '作業', link: '/guide/teacher/assignments' },
+      { text: '同儕互評', link: '/guide/teacher/peer' },
+      { text: '公告與討論', link: '/guide/teacher/communication' },
+      { text: '成績、預警與匯出', link: '/guide/teacher/grades' }
+    ]
+  }
 ]
 
 const guideItemsEn = [
-  { text: 'Getting Started', link: '/en/guide/getting-started' },
-  { text: 'Joining a Course', link: '/en/guide/courses' },
-  { text: 'Attendance', link: '/en/guide/attendance' },
-  { text: 'Live Questions', link: '/en/guide/live' },
-  { text: 'Timetable & Friends', link: '/en/guide/timetable' },
-  { text: 'For Teachers', link: '/en/guide/teachers' }
+  {
+    text: 'Students',
+    items: [
+      { text: 'Getting Started', link: '/en/guide/getting-started' },
+      { text: 'Joining a Course', link: '/en/guide/courses' },
+      { text: 'Attendance', link: '/en/guide/attendance' },
+      { text: 'Live Questions', link: '/en/guide/live' },
+      { text: 'Exams, Assignments & Records', link: '/en/guide/exams-homework' },
+      { text: 'Timetable & Friends', link: '/en/guide/timetable' }
+    ]
+  },
+  {
+    text: 'Teachers',
+    items: [
+      { text: 'Teacher Guide', link: '/en/guide/teachers' },
+      { text: 'Creating a Course', link: '/en/guide/teacher/course' },
+      { text: 'Roster & Groups', link: '/en/guide/teacher/roster' },
+      { text: 'Question Bank', link: '/en/guide/teacher/questions' },
+      { text: 'Live Class', link: '/en/guide/teacher/live' },
+      { text: 'Attendance', link: '/en/guide/teacher/attendance' },
+      { text: 'Exams & Grading', link: '/en/guide/teacher/exams' },
+      { text: 'Assignments', link: '/en/guide/teacher/assignments' },
+      { text: 'Peer Review', link: '/en/guide/teacher/peer' },
+      { text: 'Announcements & Discussions', link: '/en/guide/teacher/communication' },
+      { text: 'Grades, Alerts & Exports', link: '/en/guide/teacher/grades' }
+    ]
+  }
 ]
 
 const aboutItems = [
@@ -110,6 +152,8 @@ export default defineConfig({
   cleanUrls: true,
   base: '/about/',
   outDir: '.vitepress/dist/about',
+  // docs/public is copied as is; nothing in it is a page.
+  srcExclude: ['public/**'],
 
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/about/mark.svg' }],
@@ -165,7 +209,11 @@ export default defineConfig({
       name: title,
       description,
       url,
-      isPartOf: { '@type': 'WebSite', name: 'UniCou 說明中心', url: `${SITE_ORIGIN}/` },
+      isPartOf: {
+        '@type': 'WebSite',
+        name: pageData.relativePath.startsWith('en/') ? 'UniCou Help Center' : 'UniCou 說明中心',
+        url: `${SITE_ORIGIN}/`
+      },
       publisher: { '@type': 'Organization', '@id': `${APP_ORIGIN}/#organization`, name: 'UniCou', url: `${APP_ORIGIN}/` },
       about: { '@id': `${APP_ORIGIN}/#organization` }
     }
@@ -214,7 +262,7 @@ export default defineConfig({
         ],
 
         sidebar: {
-          '/guide/': [{ text: '使用指南', items: guideItems }],
+          '/guide/': guideItems,
           ...sidebarFor([{ text: '關於', items: aboutItems }], '')
         },
 
@@ -222,7 +270,7 @@ export default defineConfig({
         docFooter: { prev: '上一頁', next: '下一頁' },
 
         footer: {
-          message: '© 2026 CycleUni. All rights reserved.<br><a href="/about/privacy">隱私權聲明</a> · <a href="/about/terms">服務條款</a>'
+          message: '© 2026 CycleUni. All rights reserved.<br><a href="/about/privacy">隱私權聲明</a> · <a href="/about/terms">服務條款</a> · <a href="https://cycleuni.com/about/">CycleUni 帳號條款</a>'
         },
 
         notFound: {
@@ -256,12 +304,12 @@ export default defineConfig({
         ],
 
         sidebar: {
-          '/en/guide/': [{ text: 'User Guide', items: guideItemsEn }],
+          '/en/guide/': guideItemsEn,
           ...sidebarFor([{ text: 'About', items: aboutItemsEn }], '/en')
         },
 
         footer: {
-          message: '© 2026 CycleUni. All rights reserved.<br><a href="/about/en/privacy">Privacy Policy</a> · <a href="/about/en/terms">Terms of Service</a>'
+          message: '© 2026 CycleUni. All rights reserved.<br><a href="/about/en/privacy">Privacy Policy</a> · <a href="/about/en/terms">Terms of Service</a> · <a href="https://cycleuni.com/about/en/">CycleUni Account terms</a>'
         },
 
         notFound: {
