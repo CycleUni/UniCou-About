@@ -138,7 +138,7 @@ School administrators see only their own school, as in the admin console. You si
 - Student and teacher connections last up to **30 days**, then you connect again; administrator connections last up to 8 hours
 - **To stop using it**: remove the connection in the AI app
 - **To end everything at once**: choose "Sign out of all devices" on the "Account" page in UniCou. Every AI app connection ends, and you also have to sign in again on your phone and computers
-- After you change your password at CycleUni, connections end within 1 hour
+- After you change your password at CycleUni, student and teacher connections end within 1 hour. An administrator connection can last until its 8 hours are up, so choose "Sign out of all devices" to end it at once
 
 Ending a connection does not take back what the AI app has already received. Delete the conversation or data in that app.
 
