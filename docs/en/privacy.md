@@ -1,6 +1,6 @@
 # Privacy Policy
 
-> Last updated: December 22, 2026
+> Last updated: December 23, 2026
 
 UniCou (the "Platform") values your privacy. This policy explains what data we collect, why, how we use and protect it, and the rights you have. It follows Taiwan's Personal Data Protection Act (the "PDPA") and related regulations.
 
@@ -73,6 +73,13 @@ Data you create in courses: the courses you join, your answers, uploaded images,
 - Traffic statistics in the help centre: Cloudflare Web Analytics, see section 5A
 - Error reports: server errors are reported to Sentry by user ID only, without your email or name
 - Bot protection: signing in with email and password goes through Cloudflare Turnstile, for which Cloudflare may process your IP address and browser signals
+- Help centre fonts: on wide screens this help centre loads its fonts from Google Fonts, so Google may receive your IP address and browser type
+
+### 2.6 Data you leave in other features
+
+- **What you write**: text and attachments in course discussions, class Q&A, direct messages, feedback and friend requests
+- **Passkeys** (if you turn them on): only the public key and the identifiers that go with it are stored; fingerprints and face scans are checked on your device and never sent to us
+- **Exam answer monitoring** (only when the teacher turns it on for that exam): the device identifier and number of devices that opened the paper, and when and for how long you left the answer screen. It is kept after the exam for the teacher to review next to the exam statistics, and nothing is ever acted on automatically
 
 ---
 
@@ -103,7 +110,7 @@ Google user data is used **only** for sign-in and your account profile. It is ne
 
 We **do not sell, rent or transfer** your personal data. We share it only:
 
-1. **With service providers** needed to run the Platform: Cloudflare (hosting, database, file storage, bot protection, traffic statistics in the help centre), Google Firebase Cloud Messaging (push notifications), Google Analytics and Microsoft Clarity (web app analytics), and Sentry (error monitoring)
+1. **With service providers** needed to run the Platform: Cloudflare (hosting, database, file storage, bot protection, traffic statistics in the help centre), Google Firebase Cloud Messaging (push notifications), Google Analytics and Microsoft Clarity (web app analytics), Sentry (error monitoring), and Google Fonts (help centre fonts)
 2. **When required by law** or by judicial authorities
 3. **With your consent**
 
@@ -140,11 +147,14 @@ We use **Cloudflare Web Analytics**, provided by Cloudflare, to count page views
 
 ## 7. Deleting your account
 
-You can delete your account at any time under "Account" → "Delete account". After deletion:
+You can delete your account at any time in the CycleUni account centre ("Sign-in & security" in UniCou links to it). UniCou, UniBooks and other products share the account, so your personal data in each of them is removed too. In UniCou, after deletion:
 
 - Your email, name, sign-in methods, friends and custom timetable are cleared immediately
 - Every device is signed out
 - Your answers and attendance in courses stay with the teacher as the basis for grades, but are shown as "Deleted user" and no longer linked to you
+- Courses you are the primary teacher of are archived; students can still see their grades
+
+For the steps, and how to ask by email if you can't sign in, see [Delete Your Account](/en/delete-account).
 
 If you signed in with Google, you can also revoke UniCou's access at [myaccount.google.com/permissions](https://myaccount.google.com/permissions).
 

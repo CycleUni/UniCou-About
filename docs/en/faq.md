@@ -96,7 +96,7 @@ Yes. The grade summary, attendance and activity results can all be exported as C
 
 ### 18. How do I delete my account?
 
-Go to "Account" → "Delete account". Your email, name, sign-in methods, friends and custom timetable are cleared, every device is signed out, and this can't be undone. Your answers and attendance stay with the course for the teacher, shown as "Deleted user".
+Delete it in the CycleUni account centre ("Sign-in & security" in UniCou links to it); your personal data in every product is removed. In UniCou, your email, name, sign-in methods, friends and custom timetable are cleared, every device is signed out, and this can't be undone. Your answers and attendance stay with the course for the teacher, shown as "Deleted user". If you can't sign in, you can ask by email; see [Delete Your Account](/en/delete-account).
 
 ### 19. What is my data used for?
 
