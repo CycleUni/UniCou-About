@@ -1,6 +1,6 @@
 <script setup>
 // A screenshot with a "try it now" button that swaps in the demo App
-// (https://unicou.app/demo/, its own Worker from CycleUni/UniCou-DemoApp) at
+// (https://unicou.app/demo/, built and served by CycleUni/UniCou) at
 // the page the screenshot shows. Nothing loads until the reader presses the button, and
 // only one demo runs per page: opening another closes the first, so the
 // Flutter engine is downloaded and started once.
