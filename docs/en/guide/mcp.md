@@ -164,7 +164,7 @@ As in the admin console, most changes are possible only **within 15 minutes of s
 
 ## What the AI app changed, and how to undo it
 
-**Before it acts**: for anything that affects other people or cannot be undone, UniCou makes the AI app list what it is about to do first; only a second call does it. Whether it stops to ask you is up to the AI app, because UniCou does not see your conversation. Keep the AI app's own "ask before running" setting on, and do not choose "always allow" for UniCou.
+**Before it acts**: for anything that affects other people or cannot be undone, UniCou asks for your confirmation first. AI apps that support it show a question from UniCou, and nothing happens until you agree yourself; the AI cannot answer for you. Other apps have to list what they are about to do, and only a second call does it. Whether they stop to ask you is then up to the AI app, and a weaker model may confirm by itself. Keep the AI app's own "ask before running" setting on, and do not choose "always allow" for UniCou.
 
 **Afterwards**: the page concerned shows a notice at the top saying it was changed through an AI app (MCP), with the time of the last change and the number of items. Open it to see each item before and after. There you can:
 
