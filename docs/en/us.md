@@ -32,9 +32,9 @@ Answers given in class are held on the live server first and written to the data
 
 ## Who we are
 
-UniCou is built and run by the **CycleUni team**, the team behind the second-hand textbook platform [UniBooks](https://unibooks.app/). We are university students with a computing background; we spend more time in classrooms than anyone, and know what a lesson looks like from both the student's and the teacher's side.
+UniCou is a **CycleUni** product, currently built and run by one university student. The second-hand textbook platform [UniBooks](https://unibooks.app/) is also made by CycleUni.
 
-The app is built with **Flutter** (one codebase for iOS, Android and the web), the backend runs on **Cloudflare Workers**, and live classroom interaction runs on Durable Objects.
+The app is built with **Flutter** (one codebase for the web and the upcoming iOS and Android apps), the backend runs on **Cloudflare Workers**, and live classroom interaction runs on Durable Objects.
 
 To see who is behind it, visit [The Team](/en/team).
 
@@ -42,7 +42,7 @@ To see who is behind it, visit [The Team](/en/team).
 
 1. **Set up** — the teacher creates the course and imports the roster or hands out a join code
 2. **Attendance** — open check-in and students tap Check in; add GPS when needed
-3. **Ask** — play a prepared question, or start a quick question on the spot
+3. **Ask** — open a prepared question, or start a quick question on the spot
 4. **Answer** — questions reach students' phones instantly; the teacher watches votes and the list of who answered update live
 5. **Review** — reveal the correct answer and project the class's answers
 6. **Export** — after class, export attendance, activity results and the grade summary

@@ -44,8 +44,8 @@ Tap "**Weights**":
 1. Set each part's weight (whole numbers from 0 to 100, **adding up to 100%**):
    - **Attendance**: on time counts fully; set how much late and leave count, or make leave "Not counted"
    - **Answer rate**, **Correct rate**: how much of the class's questions a student answered and got right
-   - **Exam**: exams that have ended and been revealed; not handing in counts as 0
-   - **Assignments**: graded assignments count once their grades are released, and not handing in or not graded counts as 0; ungraded assignments count whether it was handed in
+   - **Exam**: exams that have ended and been revealed; not submitting counts as 0
+   - **Assignments**: graded assignments count once their grades are released, and not submitting or not graded counts as 0; ungraded assignments count whether it was submitted
    - **Peer review**: scores from finished peer reviews
 2. Choose whether it's "**Visible to students**" (off by default)
 3. Save
@@ -54,7 +54,7 @@ How it's calculated:
 
 > Course grade = Σ (weight × score in that part) ÷ sum of the weights of the parts that have data × 100
 
-A part the course has no data for yet (no exams so far, say) is **left out**, and the other weights are scaled up, so early in the semester nobody gets a low grade just because there hasn't been an exam. When a part has data but a student has none (didn't hand in), it counts as 0.
+A part the course has no data for yet (no exams so far, say) is **left out**, and the other weights are scaled up, so early in the semester nobody gets a low grade just because there hasn't been an exam. When a part has data but a student has none (didn't submit), it counts as 0.
 
 With "Visible to students" on, students see their own course grade in the course, and can use "**What-if grade**" to type in hypothetical scores and see the weighted result (a what-if only; nothing changes).
 

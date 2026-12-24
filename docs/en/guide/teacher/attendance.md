@@ -1,6 +1,6 @@
 # Attendance
 
-UniCou decides on time and late by the server's clock, and an **attendance code that changes every 10 seconds** stops students checking in for absent friends. This page covers opening attendance, watching check-ins live, changing statuses, scheduled attendance and the attendance summary. For what students do, see [Attendance](/en/guide/attendance).
+UniCou decides on time and late by the server's clock, and an **attendance code that changes every 10 seconds** makes it harder to check in for someone who isn't there. This page covers opening attendance, watching check-ins live, changing statuses, scheduled attendance and the attendance summary. For what students do, see [Attendance](/en/guide/attendance).
 
 ---
 
@@ -23,7 +23,7 @@ On the "**Attendance**" tab (or at the top right of the "Live" tab), tap "**Star
    | **Manual** | Students don't check in; you set each student's status yourself |
 
 2. Set the **on-time window** and **late window** in minutes. For example, 3 minutes on time and 5 late: checking in within 3 minutes of the start is on time, within the next 5 is late, and after that is absent
-3. **Record late arrivals**: when off, everyone who checks in is on time; there's only present and absent
+3. **Record lateness**: when off, everyone who checks in is on time; there's only present and absent
 4. **Require a code** (recommended): students must type the 6-digit code on the projector to check in. It changes every 10 seconds, so an old code passed to someone outside the room is useless
 5. **Show on students' Home page**: when off, students only see this attendance inside the course
 6. Tap "**Start**"
@@ -68,9 +68,9 @@ When you start attendance, choose "**GPS**". The centre is where you are now; us
 
 Students outside the radius are marked "**Possibly off-site**" with their distance, and those with poor accuracy "**Low accuracy**", but their check-in still counts. UniCou **never marks anyone absent on its own**; the decision is yours.
 
-![GPS map check: the centre is your position, north is up](../../../guide/images/t56-attendance-gps-map.webp)
+![GPS map review: the centre is your position, north is up](../../../guide/images/t56-attendance-gps-map.webp)
 
-Tap "**GPS map check**" to see where each student checked in. The centre is where you were when attendance opened, north is up, and the blue circle is the radius. Green dots are inside, orange may be off-site and light blue have low accuracy; tap a dot or use the list below to see who it is, how far from the centre and how accurate. The map only shows relative positions, not streets.
+Tap "**GPS map review**" to see where each student checked in. The centre is where you were when attendance opened, north is up, and the blue circle is the radius. Green dots are inside, orange may be off-site and light blue have low accuracy; tap a dot or use the list below to see who it is, how far from the centre and how accurate. The map only shows relative positions, not streets.
 
 Mark a student's location as **confirmed** once you've looked, or change their status directly. Check-in locations are deleted after 30 days.
 
@@ -107,9 +107,9 @@ Tap "**Attendance summary**" for one row per student with their on-time, late, a
 For attendance at the same time every week, tap "**Scheduled attendance**" → "**New schedule**":
 
 1. Choose the method (Quick or GPS; a GPS schedule needs the classroom's location set first)
-2. Set the **start date**, **end date**, **which weekdays** and the **opening time** (Taiwan time; times already past aren't created)
+2. Set the **start date**, **end date**, the weekdays to **repeat on** and the **opening time** (Taiwan time; times already past aren't created)
 3. Set the on-time and late windows, whether a code is required, and whether it shows on students' Home page
-4. **Open automatically**: off by default. Each session is set up when you create the schedule. With it off, you tap Start in class, and a session that's never started is cancelled once its whole window has passed; with it on, each session opens by itself at its time
+4. **Open automatically on schedule**: off by default. Each session is set up when you create the schedule. With it off, you tap Start in class, and a session that's never started is cancelled once its whole window has passed; with it on, each session opens by itself at its time
 5. Tap "**Create schedule**"
 
 Deleting a schedule removes only sessions that haven't started; sessions with records are kept.

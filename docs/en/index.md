@@ -34,7 +34,7 @@ features:
     link: /en/guide/attendance
   - icon: ✋
     title: Live questions
-    details: Play a question and it appears on every student's phone with no refresh. Single choice, multiple choice, open answer and quick questions, with vote charts updating live.
+    details: Open a question and it appears on every student's phone with no refresh. Single choice, multiple choice, open answer and quick questions, with vote charts updating live.
     link: /en/guide/live
   - icon: 📽️
     title: Projector mode
@@ -49,17 +49,17 @@ features:
     details: Courses you join land in your weekly timetable. Add friends by link or friend pass and see each other's timetables as your privacy settings allow.
     link: /en/guide/timetable
   - icon: 🔐
-    title: One account, several sign-ins
-    details: Sign in with Google, Apple or school SSO; every method leads to the same account. Sensitive actions ask you to confirm it's you first.
+    title: Sign in with a CycleUni account
+    details: Use Apple, Google, an email and password or a passkey. UniBooks and UniCou share the same CycleUni account. Sensitive actions ask you to confirm your identity first.
     link: /en/guide/getting-started
 ---
 
 ## What is UniCou
 
-UniCou is a classroom interaction platform for **universities and colleges**, available on iOS, Android and the web. This site is UniCou's help centre; for the platform itself, go to **[UniCou](https://unicou.app/)**.
+UniCou is a classroom interaction platform for **universities and colleges**. It currently runs on the web; the iOS and Android apps are being prepared for release. This site is UniCou's help centre; for the platform itself, go to **[UniCou](https://unicou.app/)**.
 
 - **What it does**: teachers take attendance, ask questions, watch the class answer live and export attendance and grades after class; students check in, answer, see the correct answers and their own records on their phones.
-- **Accounts**: sign in with Google, Apple or a linked school SSO account. When a teacher imports a roster, students who sign in with the email on it join the course automatically.
+- **Accounts**: UniCou uses a CycleUni account. Sign in with Apple, Google, an email and password or a passkey. When a teacher imports a roster, students who sign in with the email on it join the course automatically.
 - **Google sign-in**: if you choose to sign in with Google, UniCou receives only your Google account ID, email address and name, to create and identify your account. It does not access any other Google data. See the [Privacy Policy](/en/privacy).
 
 [Privacy Policy](/en/privacy) | [Terms of Service](/en/terms) | [GitHub](https://github.com/CycleUni)

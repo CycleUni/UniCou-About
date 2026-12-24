@@ -8,7 +8,7 @@ There are three places to talk with students in a course: **announcements** for 
 
 ![Announcement list](../../../guide/images/t90-announcements.webp)
 
-The "**Notices**" tab lists every announcement, newest first. Students' list marks the ones they haven't read.
+The "**Announcements**" tab lists every announcement, newest first. Students' list marks the ones they haven't read.
 
 ### Posting an announcement
 
@@ -24,7 +24,7 @@ Students who have course announcement notifications on get a push notification o
 You can **edit** or **delete** an announcement afterwards. An edited one shows when it was edited; a deleted one disappears for students, attachments included.
 
 ::: tip Announcements and assignment descriptions
-Put what to hand in in the [assignment](/en/guide/teacher/assignments) description, and use announcements for reminders and extra notes, so students are less likely to miss them.
+Put what to submit in the [assignment](/en/guide/teacher/assignments) description, and use announcements for reminders and extra notes, so students are less likely to miss them.
 :::
 
 ---

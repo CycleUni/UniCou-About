@@ -1,6 +1,6 @@
 # Live Questions
 
-When the teacher plays a question in class, students' phones get it straight away, and the teacher sees the statistics as answers come in. This page is for students; teachers, see [Teacher: Live class](/en/guide/teacher/live).
+When the teacher opens a question in class, students' phones get it straight away, and the teacher sees the statistics as answers come in. This page is for students; teachers, see [Teacher: Live class](/en/guide/teacher/live).
 
 ---
 
@@ -12,7 +12,7 @@ When the teacher plays a question in class, students' phones get it straight awa
 <figure><img src="../../guide/images/s12-live-answered.webp" alt="Answered, with the time"><figcaption>"Answered" and the time you sent it</figcaption></figure>
 </div>
 
-1. When the teacher plays a question, it appears in the course's "Live" tab (and under "Happening now" on Home). **There's no need to refresh**
+1. When the teacher opens a question, it appears in the course's "Live" tab (and under "Happening now" on Home). **There's no need to refresh**
 2. Choose an option or type your answer, then tap "Submit"
 3. The screen shows "Answered" and the time. If there's a countdown, you can't submit once it runs out
 
@@ -23,7 +23,7 @@ When the teacher plays a question in class, students' phones get it straight awa
 <figure><img src="../../guide/images/s14-live-text.webp" alt="Answering an open question"><figcaption>Open answer: type your text and submit</figcaption></figure>
 </div>
 
-Once the teacher taps "Reveal answer", you see the correct answer, the share of the class that chose each option, and whether you got it right.
+Once the teacher reveals the answer, you see the correct answer, the share of the class that chose each option, and whether you got it right.
 
 ### Changing your answer
 
@@ -35,7 +35,7 @@ An anonymous question is marked "Anonymous answers". Nobody can see who gave an 
 
 ### Losing the connection
 
-If the app loses its connection, it says so and reconnects by itself, then brings back the current question. You can't submit while offline; send it again once you're back online.
+If the app loses its connection, it says so and reconnects by itself, then brings back the current question. An answer you submit while offline is saved on your device and sent automatically when you're back online. If it arrives after answering has ended, it may not count.
 
 ---
 
@@ -75,7 +75,7 @@ For a group question, one member answers for the whole group, and everyone in th
 
 When the teacher turns them on, the bottom of the "Live" tab shows:
 
-- **Class feedback**: tap "Got it", "Lost", "Too fast" or "Too slow" at any time so the teacher knows how it's going. The teacher sees only the shares, never who tapped
+- **Class feedback**: tap "Got it", "I do not understand", "Too fast" or "Too slow" at any time so the teacher knows how it's going. The teacher sees only the shares, never who tapped
 - **Q&A**: ask a question anonymously (up to 200 characters), or like someone else's. Neither the teacher nor classmates can see who asked, and you can withdraw your own question
 - **30s pulse**: when the teacher wants a quick read of the room, a 30-second anonymous check pops up
 
@@ -91,4 +91,6 @@ In presentation classes, the teacher opens peer review and picks the group on st
 
 1. In the "Live" tab, choose the group to rate (only groups the teacher has opened, and never your own)
 2. Drag the slider for each criterion, and add a comment if you like
-3. After you submit, rankings and scores are shown only once the teacher ends the review
+3. Tap "Submit rating". Rankings and scores aren't shown while rating is in progress
+
+Only teachers and TAs can see the results; the teacher can project the ranking once the review has ended.

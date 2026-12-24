@@ -24,8 +24,8 @@ An exam **must have a title**. Students see the title in their list before the e
 | **Full screen on the Web** | Students enter full screen when they tap "Start", and leaving full screen is recorded. Safari on iPhone doesn't support full screen |
 | **Draw groups** | Each student gets a random few questions from a group: different questions, same total. Questions in a group must carry the same points; this can't change once the exam opens |
 | **Exam environment security** | Require Safe Exam Browser or a similar locked-down browser; see [Exam environment security](#exam-environment-security) below |
-| **Allow changing answers** | Students can go back and change answers before handing in |
-| **Time limit** | In minutes or seconds; the exam is handed in automatically when time runs out |
+| **Allow changing answers** | Students can go back and change answers before submitting |
+| **Time limit** | In minutes or seconds; the exam is submitted automatically when time runs out |
 
 Scored exams are always **named** and answered **individually**.
 
@@ -41,8 +41,8 @@ Once the exam is ready, there are three ways to let students answer:
 
 | Way | Where | Good for |
 | --- | --- | --- |
-| **Play** | Top of the exam editor, or the list of questions ready to play on the "Live" tab | An exam in class, now |
-| **Schedule play** | Top of the exam editor | Opening by itself at a set time, such as an online quiz after class |
+| **Open for responses** | Top of the exam editor, or the list of questions ready to open on the "Live" tab | An exam in class, now |
+| **Schedule opening** | Top of the exam editor | Opening by itself at a set time, such as an online quiz after class |
 | **Individual time** | Top of the exam editor | Extra time or a make-up for particular students; see [Individual time](#individual-time-extensions-and-make-ups) below |
 
 Once it's open, the "Live" tab shows the exam console:
@@ -53,11 +53,11 @@ The top shows the exam's title, number of questions, **time left** and **how man
 
 | Button | What it does |
 | --- | --- |
-| **Stop** | End early; everyone's exam is handed in |
+| **Stop** | End early; everyone's exam is submitted |
 | **+30 s**, **+60 s** | Add time for the whole class |
 | **Draw** | Pick a random student from the roster |
 | **Projector** | Project progress and results; the arrow keys move between questions |
-| **Reveal answer** | Students who've handed in see their score, which answers were right, and explanations |
+| **Reveal correct answer** | Students who've submitted see their score, which answers were right, and explanations |
 | **Allow changing answers** | Let students go back and change answers for now |
 | **Names on projector** | Show names on the projector |
 | **Exam environment security** | View or change the locked-down browser settings |
@@ -76,11 +76,11 @@ With exam monitoring on, students are told what's recorded before they start. Un
 - The type of device (platform and browser only, for example Web · Linux · Chrome)
 - Copying and pasting on the web, and split screen, screenshots and screen recording in the apps
 
-Leaving the exam screen for **more than 5 seconds** counts as "Suspicious". **These records are for your information only. UniCou never hands in an exam or takes off points automatically**; what to do about them is your call.
+Leaving the exam screen for **more than 5 seconds** counts as "Suspicious". **These records are for your information only. UniCou never submits an exam or takes off points automatically**; what to do about them is your call.
 
 ![Exam monitoring: summary cards and each student's status](../../../guide/images/t73-exam-monitor.webp)
 
-The cards at the top show **students taking it, not started yet, viewed the questions, suspicious events and handed in**. Below are two views:
+The cards at the top show **Students, Not started, Opened the paper, Suspicious events and Submitted**. Below are two views:
 
 - **Class**: each student's status, device type, times left, suspicious count and total time away. Sort by any column; tap "**Suspicious only**" to filter
 - **Alerts**: every event in time order, for example "林語彤 opened the exam on a second device"
@@ -104,7 +104,7 @@ For high-stakes exams you can require **Safe Exam Browser (SEB)** or **Windows T
 
 You can still adjust the details after choosing a level: the **mechanism** (Safe Exam Browser or Windows Take a Test), the **verification** (a configuration key by default, generated from your settings), **SEB features** such as letting students quit SEB or spell checking, and an uploaded configuration template. Blocked connections are listed under "**Blocked attempts**".
 
-When students open the exam they see "**Open in SEB**", "**Download configuration file**", "**Download SEB**" and "**Get exam sign-in code**". Opening from UniCou with "Open in SEB" signs them in, so they don't sign in again inside SEB. Phones and tablets can't open these exams; the screen asks students to use a Windows or Mac computer. See what students see in [Exams, assignments & records](/en/guide/exams-homework#exams-that-need-safe-exam-browser). It's worth having students try it once on their own computer before the exam.
+When students open the exam they see "**Open in SEB**", "**Download the settings file**", "**Get SEB**" and "**Get an exam sign-in code**". Opening from UniCou with "Open in SEB" signs them in, so they don't sign in again inside SEB. Phones and tablets can't open these exams; the screen asks students to use a Windows or Mac computer. See what students see in [Exams, assignments & records](/en/guide/exams-homework#exams-that-need-safe-exam-browser). It's worth having students try it once on their own computer before the exam.
 
 ::: warning These checks don't replace invigilation
 They make cheating harder and leave a record, but they can't guarantee nobody cheats. High-stakes exams still need someone in the room.
@@ -135,26 +135,26 @@ Once the exam has ended, the questions are locked; only the title, chapter and m
 
 There are two views, switched at the top:
 
-### One question for the whole class
+### By item
 
 <TryDemo path="/courses/01a28bda-6bdf-7366-b486-75cb911f5b38/activities/01a28bef-33bb-759e-929c-4b9f9fd7b804/grading?item=01a28bef-33bc-7099-9c65-c5adf0b14468">
 
-![One question: the whole class's answers together](../../../guide/images/t74-exam-grading.webp)
+![By item: the whole class's answers together](../../../guide/images/t74-exam-grading.webp)
 
 </TryDemo>
 
 The whole class's answers to one question in a column, ideal for open answers:
 
-- Type a score next to each answer, or tap "**Full marks**"
-- Progress shows at the top, for example "0 / 27 graded"
-- "**Answer key**": add a key and matching answers are graded automatically
+- Type a score next to each answer, or tap "**Set to full marks**"
+- Progress shows at the top, for example "0 of 27 graded"
+- "**Set answer key**": add a key and matching answers are graded automatically
 - "**Grade similar answers together**": puts answers using similar words in one group so you can give them the same score. Grouping looks only at shared words, not meaning, so check each group yourself
 
 When you're done, tap "**Save**" at the bottom right.
 
-### One student at a time
+### By student
 
-![One student's whole exam](../../../guide/images/t74b-exam-grading-student.webp)
+![By student: one student's whole exam](../../../guide/images/t74b-exam-grading-student.webp)
 
 See one student's whole exam, moving between students with the arrows or the menu. Automatically scored questions are marked as such; for hand-graded ones you can type a score, or tap "**Auto**" to go back to the automatic score.
 
@@ -162,7 +162,7 @@ See one student's whole exam, moving between students with the arrows or the men
 
 ## Releasing results
 
-When grading is done, tap "**Reveal answer**" in the console. Students then see their total, which answers were right and the key (plus explanations if any) in the "Exam" tab. Until then they only see "Handed in. Your score and explanations appear once the teacher reveals them".
+When grading is done, tap "**Reveal correct answer**" in the console. Students then see their total, which answers were right and the key (plus explanations if any) in the "Exams" tab. Until then they only see "Submitted. Your score and explanations appear once the teacher reveals them".
 
 ---
 
@@ -172,16 +172,16 @@ On the exam editor, tap "**Exam statistics**":
 
 ![Exam statistics: mean, median, score distribution and each question](../../../guide/images/t75-exam-stats.webp)
 
-- How many handed in, how many are graded, still answering, and not handed in
+- How many have submitted, how many are graded, still answering, and not submitted
 - **Mean, median, highest, lowest, standard deviation**
 - **Score distribution**: how many in each 10-point band
 - **By item**: how many got each question right and its average score
 
 The top right has refresh, projector and download. Below are three more tools:
 
-### Item analysis
+### Item quality check
 
-![Item analysis: questions that may need a second look](../../../guide/images/t76-exam-item-analysis.webp)
+![Item quality check: questions that may need a second look](../../../guide/images/t76-exam-item-analysis.webp)
 
 Each question is checked against how the class answered, for example "A wrong option is almost never chosen" (picked by under 5%, so it's effectively one option short; try something more tempting). It's a guide only, available once the exam has ended. **Misconceptions** you tagged on options are counted here too.
 
@@ -201,9 +201,9 @@ If a question turns out to have the wrong key after the exam, correct it here:
 
 | Correction | Effect |
 | --- | --- |
-| **Change key** | Replace the correct option or answer and re-score |
+| **Change the key** | Replace the correct option or answer and re-score |
 | **Accept more** | Count other answers as correct as well |
-| **Full credit** | Everyone who handed in and got this question gets full marks, blank answers included |
+| **Full credit** | Everyone who submitted and got this question gets full marks, blank answers included |
 
 1. Choose the question and the kind of correction
 2. Tap "**Preview**" to see whose scores would change (how many go up, how many go down). The preview writes nothing
@@ -219,6 +219,6 @@ If results were already released, students whose scores change are notified and 
 
 After the exam ends, the top of the editor also has:
 
-- **Open again**: open answering again. To run a whole new round, first "**Clear records**"; the exam goes back to ready to play, and the old records can still be seen on the review page
+- **Open again**: open answering again. To run a whole new round, first "**Clear records**"; the exam goes back to ready to open, and the old records can still be seen on the review page
 - **Review**: each round's distribution of scores and each student's answers, handy for going over it in class
 - **Export results**, **Export scores**: download the answers in detail, or the scores

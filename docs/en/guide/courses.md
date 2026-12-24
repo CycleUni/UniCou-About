@@ -11,7 +11,7 @@ When the teacher imports the class roster by student ID or email, just **sign in
 If the course doesn't show up after you sign in, check that:
 
 1. The email you signed in with is the one on the roster (a school email and a personal email are two different accounts)
-2. The invitation is less than 14 days old
+2. You're signing in within 90 days of being added. The invitation is extended automatically while the course is in use; if it has expired, ask your teacher to renew it on the roster, or use the join code
 3. The teacher hasn't set the course to "Hidden from students"
 
 ---
@@ -52,9 +52,9 @@ Inside a course, these tabs run along the top:
 | --- | --- |
 | **Live** | The question, peer review, class feedback and Q&A the teacher is running |
 | **Attendance** | Check in, and "My attendance" |
-| **Assignments** | Assignment details, hand-in and grades |
-| **Exam** | Exams, and your score and explanations afterwards |
-| **Notices** | Announcements and attachments from the teacher |
+| **Assignments** | Assignment details, submission and grades |
+| **Exams** | Exams, and your score and explanations afterwards |
+| **Announcements** | Announcements and attachments from the teacher |
 | **Discussion** | The class discussion board, and messaging the teacher (when allowed) |
 | **Records** | Your attendance rate, answer rate, correct rate and per-chapter statistics |
 
@@ -66,4 +66,4 @@ Courses the teacher has hidden don't appear in the list. After the semester ends
 
 ## Dropping a course
 
-Students can't leave a course themselves. Ask your teacher to remove you from the roster. That only removes you from this course; your account and your other courses are untouched.
+Open the course's "Settings" (under "Records" on a phone) and tap "**Leave course**". The course is removed from your list. Your answers and attendance stay in the course, and you can rejoin with the join code. Once the teacher has frozen the official roster you can't leave by yourself; ask your teacher.

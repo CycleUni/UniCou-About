@@ -29,7 +29,7 @@ const members = [
   <VPTeamPageTitle>
     <template #title>CycleUni 團隊</template>
     <template #lead>
-      UniCou 由 CycleUni 團隊開發與營運。我們是一群大學生，想讓每一堂課的互動都留下紀錄，而不是散落在好幾個工具裡。
+      UniCou 是 CycleUni 的產品，目前由一位大學生開發與營運，想讓每一堂課的互動都留下紀錄，不再散落在好幾個工具裡。
     </template>
   </VPTeamPageTitle>
   <VPTeamMembers :members="members" />
