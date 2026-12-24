@@ -87,6 +87,10 @@ const guideItems = [
       { text: '公告與討論', link: '/guide/teacher/communication' },
       { text: '成績、預警與匯出', link: '/guide/teacher/grades' }
     ]
+  },
+  {
+    text: '進階',
+    items: [{ text: '連接 AI 工具（MCP）', link: '/guide/mcp' }]
   }
 ]
 
@@ -117,6 +121,10 @@ const guideItemsEn = [
       { text: 'Announcements & Discussions', link: '/en/guide/teacher/communication' },
       { text: 'Grades, Alerts & Exports', link: '/en/guide/teacher/grades' }
     ]
+  },
+  {
+    text: 'Advanced',
+    items: [{ text: 'Connecting AI Apps (MCP)', link: '/en/guide/mcp' }]
   }
 ]
 
