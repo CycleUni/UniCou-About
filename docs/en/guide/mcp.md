@@ -117,8 +117,8 @@ You can ask, for example:
 | **Courses, questions and statistics** (required) | The courses you teach, your timetable, questions with their answers, assignments, announcements, class statistics and item analysis. No data about individual students |
 | **Student roster, grades and answers** | Student names, student numbers, attendance, grades, answers, submissions and early warnings |
 | **Create question and assignment drafts** | Drafts only. Students see nothing until you review and open them in UniCou |
-| **Edit questions, exams, assignments and courses** | Create exams, and change, delete and schedule questions, assignments, folders and course settings |
-| **Running a class and attendance** | Open and close questions and exams, set individual exam times, take and schedule attendance, change attendance records, draw students, and run class feedback and the Q&A wall |
+| **Edit questions, exams, assignments and courses** | Create exams and courses; change, delete and schedule questions, assignments and folders; publish assignments; and change, hide or archive courses |
+| **Running a class and attendance** | Open and close questions and exams, reveal answers and exam grades, set individual exam times, take and schedule attendance, change attendance records, draw students, and run class feedback and the Q&A wall |
 | **Change grades** | Grade, release assignment scores, correct answer keys, change how grades are computed and early warnings, and read answers and submissions |
 | **Change the roster, groups and assistants** | Add or remove students, assistants and co-teachers, and change groups and the join code |
 | **Discussions, messages and existing announcements** | Read discussions and messages from students, reply in your name, and edit or delete announcements and posts |
@@ -164,7 +164,7 @@ As in the admin console, most changes are possible only **within 15 minutes of s
 
 ## What the AI app changed, and how to undo it
 
-**Before it acts**: for anything that affects other people or cannot be undone, the AI app first lists what it is about to do and waits for you to agree.
+**Before it acts**: for anything that affects other people or cannot be undone, UniCou makes the AI app list what it is about to do first; only a second call does it. Whether it stops to ask you is up to the AI app, because UniCou does not see your conversation. Keep the AI app's own "ask before running" setting on, and do not choose "always allow" for UniCou.
 
 **Afterwards**: the page concerned shows a notice at the top saying it was changed through an AI app (MCP), with the time of the last change and the number of items. Open it to see each item before and after. There you can:
 
@@ -208,6 +208,9 @@ Administrator permissions ask you to sign in a second time. Use the same account
 
 **"Accept the UniCou terms first"**
 Sign in to [UniCou](https://unicou.app/), accept the terms, then connect again from the AI app.
+
+**The AI app warns about too many tools, or gets slow**
+Some AI apps can use only so many tools at once (128 in VS Code, for example). Connect again and tick only the permissions you need.
 
 **The AI app says it has no permission, or cannot find a feature**
 That permission was not ticked. Remove the connection, connect again and tick what you need. An app you connected before a feature came out also has to be connected again.
