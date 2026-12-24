@@ -94,7 +94,7 @@ You can ask, for example:
 
 | Permission | What it covers |
 | --- | --- |
-| **Courses, questions and statistics** (required) | The courses you teach, questions with their answers, assignments, announcements, class statistics and item analysis. No data about individual students |
+| **Courses, questions and statistics** (required) | The courses you teach, your timetable, questions with their answers, assignments, announcements, class statistics and item analysis. No data about individual students |
 | **Student roster, grades and answers** | Student names, student numbers, attendance, grades, answers, submissions and early warnings |
 | **Create question and assignment drafts** | Drafts only. Students see nothing until you review and open them in UniCou |
 | **Publish announcements** | Publishes in your name and notifies the whole class at once |
