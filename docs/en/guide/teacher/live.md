@@ -1,12 +1,12 @@
 # Live Class
 
-The "**Live**" tab is your console in class: start attendance, play questions, watch live statistics, project results, and run Q&A, class feedback, draws and quick questions, all from one page.
+The "**Live**" tab is your console in class: start attendance, open questions, watch live statistics, project results, and run Q&A, class feedback, draws and quick questions, all from one page.
 
 ---
 
 ## The Live tab
 
-![Live tab: attendance, class feedback, Q&A and questions ready to play](../../../guide/images/t30-live-tab.webp)
+![Live tab: attendance, class feedback, Q&A and questions ready to open](../../../guide/images/t30-live-tab.webp)
 
 From top to bottom:
 
@@ -16,17 +16,17 @@ From top to bottom:
 | **Phone remote** | With the projector open on the classroom computer, switch questions and open or close answering from your phone |
 | **Class feedback**, **30s pulse** | Students report anonymously whether they follow and whether you're too fast or slow |
 | **Q&A** | Turn the anonymous Q&A on or off |
-| **No question is live** | Becomes the console for a question once you play it; the dice icon on the right is **Draw** |
+| **No question is live** | Becomes the console for a question once you open it; the dice icon on the right is **Draw** |
 | **Quick** | Start straight away without writing a question; explain it out loud |
-| **Ready to play** | Saved questions from the bank; tap ▶ on the right to play |
+| **Ready to open** | Saved questions from the bank; tap ▶ on the right to open one for responses |
 
 ---
 
-## Playing a question
+## Opening a question
 
 <TryDemo path="/courses/01a28bda-6bdf-7366-b486-75cb911f5b38/live">
 
-![Playing: countdown, number answered and votes](../../../guide/images/t31-live-console-start.webp)
+![Answering: countdown, number answered and votes](../../../guide/images/t31-live-console-start.webp)
 
 </TryDemo>
 
@@ -36,7 +36,7 @@ Tap **▶** next to a question and it appears on every student's phone at once (
 - **Answered N / class size**
 - **Votes and percentages** for each option, and the **answer list** on the right (who answered what, and when), all updating live
 
-Buttons while it's playing:
+Buttons while students are answering:
 
 | Button | What it does |
 | --- | --- |
@@ -44,7 +44,7 @@ Buttons while it's playing:
 | **+30 s**, **+60 s** | Add time when people are still writing |
 | **Draw** | Pick someone from the whole class, a group, those who answered, or those who chose a particular option |
 | **Projector** | Project the results full screen |
-| **Reveal answer** | Show the correct answer and the class's choices on students' phones |
+| **Reveal correct answer** | Show the correct answer and the class's choices on students' phones |
 | **Allow changing answers** | Let students change their answers before it ends |
 | **Names on projector** | Show who answered on the projector (named questions only) |
 
@@ -56,7 +56,7 @@ Until you reveal the answer, only you see how the class answered; students don't
 
 ![After reveal: the correct option is marked, wrong answers crossed](../../../guide/images/t33-live-revealed.webp)
 
-After "**Reveal answer**", the correct option is marked "Correct answer", wrong answers in the list are crossed out, and the number and share who got it right appear below.
+After "**Reveal correct answer**", the correct option is marked "Correct answer", wrong answers in the list are crossed out, and the number and share who got it right appear below.
 
 ![Projector mode: large white-on-black vote chart](../../../guide/images/t34-projector.webp)
 
@@ -66,9 +66,9 @@ After "**Reveal answer**", the correct option is marked "Correct answer", wrong 
 
 Below the console for single and multiple choice are a few more tools:
 
-- **Ask for a one-line reason**: students write why they chose their answer
+- **Ask for a one-line reason**: students write why they chose their answer. You see the reasons, without names, once answering stops
 - **Ask how sure**: students mark whether they're sure, unsure or guessing; afterwards you can see the "Class calibration"
-- **Discuss, then vote again**: when few got it right, let students discuss for 1–3 minutes and vote again, then compare the two rounds side by side
+- **Start discussion, then hold a second vote**: when few got it right, let students discuss for 1–3 minutes and vote again, then compare the two rounds side by side
 - **Link a follow-up question**: connect this question to others on the same concept
 
 ### After answering ends
@@ -83,7 +83,7 @@ After you tap "Stop" and confirm (straight afterwards you can still tap "**Undo 
 | **Review** | The review page: distribution chart and the class's answers, ready to project |
 | **Export results** | Export everyone's answers to this question as CSV or Excel |
 | **Done** | Put this question away and go back to the list |
-| **Clear records** | Delete this question's answers so students can answer afresh |
+| **Clear records** | Clear this question so students can answer afresh; the earlier records stay on the review page |
 
 ---
 
@@ -91,7 +91,7 @@ After you tap "Stop" and confirm (straight afterwards you can still tap "**Undo 
 
 ![Open-answer console: word cloud and answer list](../../../guide/images/t37-live-text-console.webp)
 
-When you play an open-answer question, the console turns the answers into a live **word cloud** (Chinese is split into words) and lists each answer on the right. "**Group answers**" gathers answers that say similar things.
+When you open an open-answer question, the console turns the answers into a live **word cloud** (Chinese is split into words) and lists each answer on the right. "**Group answers**" gathers answers that use similar words.
 
 ![Word cloud in projector mode](../../../guide/images/t40-projector-wordcloud.webp)
 
@@ -116,9 +116,9 @@ Projector mode switches between "**Answer cards**" and "**Word cloud**". Named q
 
 ## Class feedback
 
-![Class feedback: shares and trend for Got it, Lost, Too fast, Too slow](../../../guide/images/t41-live-qa-feedback.webp)
+![Class feedback: shares and trend for Got it, I do not understand, Too fast, Too slow](../../../guide/images/t41-live-qa-feedback.webp)
 
-With "**Class feedback**" on, students get four buttons at the bottom of their screen, "Got it", "Lost", "Too fast" and "Too slow", which they can tap at any time. The console shows the count and share for each, and the small bars below show minute-by-minute changes, so you can see which part lost people. Feedback is always anonymous.
+With "**Class feedback**" on, students get four buttons at the bottom of their screen, "Got it", "I do not understand", "Too fast" and "Too slow", which they can tap at any time. The console shows the count and share for each, and the small bars below show minute-by-minute changes, so you can see which part lost people. Feedback is always anonymous.
 
 To ask everyone at once, tap "**30s pulse**": a 30-second anonymous check (understanding and pace) pops up on every phone, ends by itself and shows the result.
 
@@ -140,13 +140,13 @@ With "**Q&A**" on, students can ask questions anonymously at any time and like e
 
 ![Draw: whole class or groups, how many](../../../guide/images/t44-draw-dialog.webp)
 
-Tap the dice icon (or "**Draw**" while a question is playing):
+Tap the dice icon (or "**Draw**" while a question is open):
 
 1. Choose who to draw from: **Whole class** or **Groups**
 2. Set how many to draw
 3. Tap "**Draw**"; the result is revealed with a card flip
 
-From a question's console you can also draw from "those who answered" or "those who chose a particular option", and ask them to explain their choice.
+From a question's console you can also draw from "Respondents" or "Students who selected a specific option", and ask them to explain their choice.
 
 ---
 
@@ -161,22 +161,16 @@ For a question on the spur of the moment, tap "**Quick**" and choose **single ch
 ## Phone remote
 
 <div class="phone-shots">
-<figure><img src="../../../guide/images/t47-remote-phone.webp" alt="Projector remote: connected, questions to play, open answering, stop, reveal, next"><figcaption>The projector remote on your phone</figcaption></figure>
+<figure><img src="../../../guide/images/t47-remote-phone.webp" alt="Projector remote: connected, questions ready to open, open, stop, reveal, next"><figcaption>The projector remote on your phone</figcaption></figure>
 </div>
 
 With your account's projector view open on the classroom computer, tap "**Phone remote**" in the Live tab on your phone and walk around the room:
 
 1. The top shows "**Projector connected**", with the current question's status and how many have answered
-2. Tap a question under "**Questions to play**" to project it. This **doesn't open answering yet**; the projector shows "Next question is ready"
-3. Tap "**Open answering**" to start, and students see the question right away. Then use "**Stop answering**", "**Reveal answer**" and "**Next question**"
+2. Tap a question under "**Questions ready to open**" to project it. This **doesn't open it for answers yet**; the projector shows "The next question is ready"
+3. Tap "**Open for responses**" to start, and students see the question right away. Then use "**Stop**", "**Reveal**" and "**Next**"
 
 If your phone can't find a projector screen, it asks you to open the projector on the classroom computer first. Exams and peer reviews are run from the console on the computer.
-
----
-
-## Asking from your slides
-
-On the web version on a computer, upload your slides as a PDF (up to 20 MB and 50 pages) and ask a question right on whichever page you're projecting. The PDF is turned into images in your browser; the file itself is never uploaded.
 
 ---
 
@@ -184,7 +178,7 @@ On the web version on a computer, upload your slides as a PDF (up to 20 MB and 5
 
 1. Before class, open the course's "Live" tab on the computer and connect the projector
 2. "**Start attendance**", turn on "Require a code" and "Project code"
-3. Mix questions into your explanation: play → look at the spread → discuss or draw someone if needed → reveal → project the review
+3. Mix questions into your explanation: open → look at the spread → discuss or draw someone if needed → reveal → project the review
 4. Keep "Class feedback" and "Q&A" on throughout; before a break, check the Q&A and answer the most-liked questions
 5. Before the end, ask an open-answer question for a one-line takeaway and finish with the word cloud
 

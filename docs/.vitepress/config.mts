@@ -68,7 +68,7 @@ const guideItems = [
       { text: '加入課程', link: '/guide/courses' },
       { text: '點名簽到', link: '/guide/attendance' },
       { text: '課堂即時作答', link: '/guide/live' },
-      { text: '測驗、作業與紀錄', link: '/guide/exams-homework' },
+      { text: '考試、作業與紀錄', link: '/guide/exams-homework' },
       { text: '課表與好友', link: '/guide/timetable' }
     ]
   },

@@ -1,6 +1,6 @@
 # Question Bank
 
-The questions you play in class, exams and peer reviews are all created on the "**Questions**" tab. Write them ahead of time, keep them in the bank, and play them from the "Live" tab with one tap in class.
+The questions, exams and peer reviews you use in class are all created on the "**Questions**" tab. Write them ahead of time, keep them in the bank, and open them from the "Live" tab in class.
 
 ---
 
@@ -29,9 +29,9 @@ The toolbar at the top:
 2. Choose the kind in the top row: **Question**, **Question set**, **Exam** or **Peer review**
 3. For a single question, choose its type (see the table below)
 4. Type the question. Maths and chemistry notation work, for example `\( x^2 \)`, `$$ \frac{a}{b} $$`, `\ce{H2O}`; you can add a question image
-5. Type the options and tap the circle to the left of an option to **mark it correct** (you can leave the key out, for a poll). Each option can have an image too
+5. Type the options and tick the box next to an option to **mark it correct** (you can leave the key out, for a poll). Each option can have an image too
 6. Further down, set how it's answered (see the next section) and pick a **chapter**
-7. Tap "**Save**"; if you're not finished, tap "**Save draft**". Drafts don't appear in the "Live" tab's list of questions to play
+7. Tap "**Save**"; if you're not finished, tap "**Save draft**". Drafts don't appear in the "Live" tab's list of questions ready to open
 
 ### Question types
 
@@ -53,12 +53,12 @@ A **question set** is several questions answered in one go (not scored, can be a
 
 | Setting | Notes |
 | --- | --- |
-| **Misconception for a wrong option** | Note what a student choosing this answer probably misunderstood; item analysis counts them. Only teachers and TAs see it |
+| **Tag the misconception behind wrong options** | Note what a student choosing this answer probably misunderstood; the item quality check counts them. Only teachers and TAs see it |
 | **Offer "Other"** | On single choice, students can pick "Other" and write their own (up to 200 characters). "Other" never counts as correct |
-| **Answer as groups** | One answer per group, using the groups as they are when the question is played; group members see the group's answer |
-| **Anonymous answers** | Neither teachers nor TAs can see who answered; **once played, it can't be made named again** |
+| **Answer as groups** | One answer per group, using the groups as they are when the question is opened; group members see the group's answer |
+| **Anonymous answers** | Neither teachers nor TAs can see who answered; **once opened, it can't be made named again** |
 | **Allow changing answers** | Students can submit again before it closes; the new answer replaces the old one |
-| **Time limit** | The default countdown, which you can extend while it's playing |
+| **Time limit** | The default countdown, which you can extend while students are answering |
 
 ### Numeric questions
 
@@ -69,7 +69,7 @@ In a numeric question, put variables in the text with `{{name}}`, for example "A
 ![Hotspot question: upload a positioning map, then mark the correct area on it](../../../guide/images/t23-question-hotspot.webp)
 
 1. Choose "**Hotspot**", type the question and upload a picture with "**Question image**", for example a positioning map, a map, a chart or a diagram
-2. **Tap the picture to add a correct area**: pick a **circle** or **rectangle** and a size (**S / M / L**), then tap the spot. You can add several areas; a tap inside any of them is correct. "**Remove last**" deletes the area you added last
+2. **Tap the picture to add a correct area**: pick a **circle** or **rectangle** and a size (**Small / Medium / Large**), then tap the spot. You can add several areas; a tap inside any of them is correct. "**Remove the last one**" deletes the area you added last
 3. Optionally set a **tolerance** (0%, 2% or 5% of the picture's width), so taps just outside an area still count
 
 In class, a hotspot question can have no areas at all and work as a "where do you think it is?" poll. A hotspot question in an exam needs at least one area.
@@ -78,7 +78,7 @@ In class, a hotspot question can have no areas at all and work as a "where do yo
 
 ![Ordering question: enter the steps in the correct order](../../../guide/images/t24-question-ordering.webp)
 
-Enter 4–6 steps **in the correct order**; students see the cards shuffled. If two or more neighbouring steps can go either way, mark them "**Order doesn't matter**" (one group only, and not all the steps).
+Enter 4–6 steps **in the correct order**; students see the cards shuffled. If two or more neighbouring steps can go either way, mark them "**Interchangeable**" (one group only, and not all the steps).
 
 Ordering questions are **for checking understanding in class and are never scored**, so they can't go in an exam. When answering ends, the console shows the neighbouring steps most often swapped and how often each step was put in the right place (see [Live class](/en/guide/teacher/live#hotspot-ordering-and-image-results)).
 
@@ -86,20 +86,20 @@ Ordering questions are **for checking understanding in class and are never score
 
 ![Image question: students upload one picture, with an optional note](../../../guide/images/t25-question-image.webp)
 
-Students answer with one picture and an optional note. It suits handwritten working, drawings or "take a photo of an example you saw". Image questions have no answer key; the answers appear as thumbnails in the console.
+Students answer with one picture and an optional note. It suits handwritten working, drawings or "take a photo of an example you saw". Image questions have no answer key; the answers appear as thumbnails in the console. Pictures are kept for one year. To keep them longer, choose "**Keep photos another year**" under "⋯" on the question, up to two years. Only the pictures are deleted then; text and scores stay.
 
 ---
 
 ## After saving
 
-![After saving: Play and Schedule play](../../../guide/images/t22-question-saved.webp)
+![After saving: Open for responses and Schedule opening](../../../guide/images/t22-question-saved.webp)
 
 Once saved, the top of the editor shows:
 
-- **Play**: start answering now (in class you usually play from the "Live" tab; see [Live class](/en/guide/teacher/live))
-- **Schedule play**: set start and end times and the question opens and closes by itself, for preparation before class or practice afterwards
+- **Open for responses**: start answering now (in class you usually open questions from the "Live" tab; see [Live class](/en/guide/teacher/live))
+- **Schedule opening**: set start and end times and the question opens and closes by itself, for preparation before class or practice afterwards
 
-To let students answer again after a question has ended, tap "**Clear records**" in the live console and play it again.
+To let students answer again after a question has ended, tap "**Clear records**" in the live console and open it again.
 
 ---
 
@@ -115,11 +115,11 @@ If you already have a question bank, importing is quicker than typing:
 4. Each row is checked and previewed, and **nothing is imported unless every row is valid**; sending the same file again doesn't create duplicates
 
 ::: tip Import rules
-- Up to 200 questions per file, files up to 1 MB; save CSV files as UTF-8
+- Up to 200 questions per file. Excel and CSV files can be up to 1 MB, QTI files up to 20 MB; save CSV files as UTF-8
 - Chapters that don't exist yet are created
 - The correct answer can be an option number (1, 2…) or a letter (A, B…). When the options are themselves numbers, use letters to avoid confusion
 - Excel turns entries like `1/2` or `3-4` into dates. The template's columns are already set to text; in your own file, set the columns to "Text" first
-- QTI 3.0 / 2.x banks can bring in single choice, multiple choice, true/false, fill-in and short answer; other types are listed in the preview
+- QTI 3.0, 2.x and 1.2 banks can bring in single choice, multiple choice, true/false, fill-in and short answer; other types are listed in the preview
 :::
 
 ---

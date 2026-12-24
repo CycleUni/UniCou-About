@@ -86,8 +86,8 @@ Each group has buttons to manage members, rename it or break it up. Students wit
 
 Groups are used for **group answers** (one answer per group), **drawing a group** and **peer review**. Students see their group and its members under "My group" at the top right of the course.
 
-::: warning Changing groups after playing
-Group answers use the groups as they were **when the question was played**. Changing groups afterwards doesn't affect that question.
+::: warning Changing groups after opening a question
+Group answers use the groups as they were **when the question was opened**. Changing groups afterwards doesn't affect that question.
 :::
 
 ---
@@ -99,7 +99,7 @@ Group answers use the groups as they were **when the question was played**. Chan
 Switch to "**Teachers & TAs**" and tap "**Manage teachers and TAs**":
 
 - **Co-teacher**: enter the email of their teacher account. Co-teachers have the same permissions as you, except deleting the course or removing other teachers
-- **TA**: enter their email. TAs can manage the roster, attendance, questions, playing, grading and exports
+- **TA**: enter their email. TAs can manage the roster, attendance, questions, opening them, grading and exports
 
 ![Add a teacher or TA: choose TA or teacher, then enter an email and name](../../../guide/images/t19-roster-ta-add.webp)
 
@@ -118,5 +118,5 @@ You can add someone who doesn't have a UniCou account yet: UniCou creates a **TA
 "**Invite students**" at the top right gathers the join code, the invite link and "Add or import students". You can show the join code full screen in class.
 
 ::: info Limits
-A course can have up to 1,000 students.
+A course can have up to 1,000 students, and up to 20 teachers and TAs in all (including invitations not yet accepted).
 :::

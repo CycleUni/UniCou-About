@@ -16,7 +16,7 @@ Not at the moment. It's free for teachers and students.
 
 ### 3. Which platforms does it run on?
 
-iOS, Android and the web. All three share one account and one set of data, so you can check in on your phone and project from a computer.
+Currently the web ([unicou.app](https://unicou.app/)), in the browser on a computer or phone, so you can check in on your phone and project from a computer. The iOS and Android apps are being prepared for release.
 
 ---
 
@@ -24,23 +24,23 @@ iOS, Android and the web. All three share one account and one set of data, so yo
 
 ### 4. How do I sign up?
 
-There's no separate sign-up. Your account is created the first time you sign in with Google or Apple; afterwards you can link school SSO under "Account". See [Getting Started](/en/guide/getting-started).
+UniCou uses a CycleUni account. It's created the first time you sign in with Apple or Google; to use an email and password instead, tap "Create a CycleUni account" on the sign-in screen. Afterwards you can add other ways to sign in, such as a passkey, in the CycleUni account centre. See [Getting Started](/en/guide/getting-started).
 
-### 5. Why is there no "Forgot password"?
+### 5. What if I forget my password?
 
-UniCou doesn't send any email yet, so there's no reset link to send. Google and Apple manage their own passwords, so reset those with them. If you've forgotten your school SSO password, sign in with a linked Google or Apple account, or contact us on [GitHub](https://github.com/CycleUni) for help.
+On the sign-in screen choose "Sign in with your CycleUni account", then "Forgot password", and enter the email you signed up with. We send you a reset link. If you sign in with Google or Apple, you don't need a CycleUni password; to reset a Google or Apple password, go to that service.
 
 ### 6. I signed in with the wrong email and can't see my course
 
-Your teacher added you with one particular email. Sign out and sign in again with **the email on the roster**. If you already have two accounts, go to "Account" → "Sign-in methods" to merge the other one into this one.
+Your teacher added you with one particular email. Sign out and sign in again with **the email on the roster**. To keep using the account you're in, ask your teacher to add you with this email instead, or ask for the join code and join yourself. There's currently no way to merge two accounts yourself.
 
-### 7. Why am I sometimes asked to "confirm it's you"?
+### 7. Why am I sometimes asked to "confirm your identity"?
 
 Deleting your account, signing out of all devices, deleting a course and similar actions require a sign-in within the last 15 minutes. If it's been longer, verify once more with your sign-in method and the action continues on its own.
 
 ### 8. Why am I asked to verify I'm human when signing in?
 
-To stop automated password guessing, signing in with school SSO (email and password) goes through Cloudflare Turnstile. Most of the time it passes silently in the background; a checkbox appears only when it can't tell.
+To stop automated password guessing, signing in, signing up or resetting a password by email goes through Cloudflare Turnstile. Most of the time it passes silently in the background; a checkbox appears only when it can't tell.
 
 ---
 
@@ -72,7 +72,7 @@ Yes. Nobody can see who gave an anonymous answer: not the teacher, not the TAs a
 
 ### 14. What if my connection drops in class?
 
-The app reconnects on its own and returns to the current question. Answers you've sent are already on the server and won't be lost; an answer you couldn't send while offline needs to be sent again once you're back online.
+UniCou reconnects on its own and returns to the current question. Answers you've sent are already on the server and won't be lost; an answer you submit while offline is saved on your device and sent automatically once you're back online. If it arrives after answering has ended, it may not count.
 
 ---
 
@@ -80,11 +80,11 @@ The app reconnects on its own and returns to the current question. Answers you'v
 
 ### 15. How do I start teaching a course?
 
-Go to "Account" → "Profile", tap "Become a teacher", choose your school and send a teacher application; once it's approved you can create courses. See the [Teacher guide](/en/guide/teachers#becoming-a-teacher).
+Go to "Account" → "Profile", tap "Become a teacher", choose your school and send it; you can then create courses. See the [Teacher guide](/en/guide/teachers#becoming-a-teacher).
 
-### 16. Do my students need to sign up first?
+### 16. Do my students need an account first?
 
-No. Once you import the roster, students who sign in with the email on it join the course automatically. Invitations are valid for 14 days.
+No. Once you import the roster, students who sign in with the email on it join the course automatically. Importing a roster doesn't send any email, so let your students know. Invitations are valid for 90 days and are extended automatically while the course is in use.
 
 ### 17. Can I export to Excel?
 

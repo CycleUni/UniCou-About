@@ -28,7 +28,7 @@ Peer review is always scored **individually**.
 
 ## Running it in class
 
-Play the peer review from the "Live" tab and the peer review console appears:
+Open the peer review from the "Live" tab and the peer review console appears:
 
 ![Peer review console: presenting groups, results and controls](../../../guide/images/t85-peer-console.webp)
 
@@ -65,7 +65,7 @@ Members of the presenting group can't rate their own group. In within-group mode
 
 ![Peer review on the projector: presenting group and number of raters](../../../guide/images/t87-peer-projector.webp)
 
-The projector shows "**Presenting: Group 1**" and how many have rated. **Rankings and scores aren't shown while rating is in progress**; they appear after the review ends, so they don't sway the groups still to come.
+The projector shows "**Presenting: Group 1**" and how many have rated. **Rankings and scores aren't shown while rating is in progress**; they appear on the projector after you tap "Stop", so they don't sway the groups still to come.
 
 Space, the arrow keys, PageDown and PageUp move between screens; **F** for full screen, **Esc** to leave.
 
@@ -79,7 +79,7 @@ Space, the arrow keys, PageDown and PageUp move between screens; **F** for full 
 
 Students see the open groups on their phone, **drag to score** each criterion, add an optional comment, and tap "**Submit rating**". Every criterion needs a score before it can be sent. When no group is open, students see "Waiting for the teacher to open a group".
 
-Only teachers can see peer review results.
+Students can't see the results on their own phones; only teachers and TAs can. To show the class the ranking, use the projector once the review has ended.
 
 ---
 

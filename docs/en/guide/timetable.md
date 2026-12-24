@@ -15,13 +15,13 @@ The courses you join go straight into your weekly timetable. Once you add friend
 - Each course has its own spine colour, matching the course list and Home
 - You can add your own classes from outside UniCou (the **+** at the top right)
 - **Calendar subscription**: under "Account" → "Calendar subscription", get the subscription address and paste it into Google, Apple or Outlook Calendar; your timetable and assignment deadlines then show up there
-- **Class reminders**: the phone apps can remind you before class (the web version can't)
+- **Class reminders**: set in the phone app; the web version doesn't support them. The iOS and Android apps are being prepared for release
 
 ---
 
 ## Username and personal link
 
-Set a unique **username** under "Account" → "Profile" and you get a personal link, `/@username`, to share with classmates.
+Set a unique **username** under "Account" → "Profile" and you get a personal link, `/@username`, to share with classmates. You can set it only once in UniCou; to change it later, go to the CycleUni account centre.
 
 ---
 
@@ -40,8 +40,8 @@ Once they accept, you're friends. The "Friends" page shows requests you've recei
 
 | Setting | Options |
 | --- | --- |
-| **Who can see my timetable** | Only me / Friends / Everyone |
-| **Accept invitations sent by username** | On or off. When off, people can only add you in person with your friend pass |
+| **Who can see my timetable** | Only me / Friends / Public |
+| **Accept requests by link** | On or off. When on, anyone with your link can send you a request; when off, people can only add you by scanning your friend pass in person |
 
 ::: tip
 With your timetable set to "Only me", even friends can't see it.
