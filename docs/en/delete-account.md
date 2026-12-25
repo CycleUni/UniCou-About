@@ -2,7 +2,7 @@
 
 This page explains how to delete your account, what is deleted and what is kept, and how to ask for deletion if you can't sign in.
 
-You sign in to UniCou with a CycleUni account, which UniBooks and other products use too. Deleting it applies to every product; the UniCou part can't be deleted on its own.
+You sign in to UniCou with a CycleUni account. Deleting the CycleUni account also deletes your personal data in UniCou; the UniCou part can't be deleted on its own. UniBooks currently uses a separate account, which is not deleted with it, so please delete that one in UniBooks.
 
 ## How to delete it
 
@@ -14,14 +14,16 @@ Deletion **can't be undone**.
 
 ## What is deleted in UniCou
 
-- Your email, name and sign-in methods (passkeys included)
-- Your friends, your own timetable and your export layouts
-- Push notification tokens and device records; every device is signed out
+- Your email, name, username and sign-in methods (passkeys included)
+- Your student number in every course
+- Your friends, your own timetable, question sets, study plan and export layouts
+- Notifications, push notification tokens and device records; every device is signed out
 - Your email and student number in teachers' roster difference reports
 
 ## What is kept in UniCou
 
-- Answers, attendance and assignment records in courses stay with the teacher for grading, shown as "Deleted user" and no longer linked to you.
+- Answers, grades, attendance, assignments and files, discussions and messages to teachers in courses stay with the teacher for grading, shown as "Deleted user". These records still carry your internal account id and are kept until the teacher deletes the course; a name you wrote yourself in the content is not removed.
+- If a class list kept by a teacher contains your student number and name, it is deleted after the period in the [Privacy Policy](/en/privacy).
 - Courses you are the primary teacher of are archived and become read-only; students can still see their grades. If another teacher should carry on, hand the course over before you delete your account.
 - Audit records are kept for the period in the [Privacy Policy](/en/privacy).
 
