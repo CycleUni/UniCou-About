@@ -12,3 +12,7 @@ npm run deploy        # 建置並 wrangler deploy
 ```
 
 上線前：網域是 unicou.app（`docs/.vitepress/config.mts` 的 `APP_ORIGIN` 與 `docs/index.md` 首頁按鈕連結已指向它）；上線時在 `wrangler.jsonc` 加上 `routes`。
+
+## 給 AI 工具讀的 Markdown
+
+建置時 `docs/.vitepress/agent-md.mjs` 在每一頁旁邊產生同名的 `.md`（例如 `/about/guide/live.md`），並產生目錄 `/about/llms.txt`、`/about/en/llms.txt`（格式依 llmstxt.org）。內容直接從建置好的網頁轉換，不用另外維護；目錄的分組取自側邊欄。這個檔案和 HomePage 的 `scripts/agent-md.mjs` 是同一份，改了要一起改。

@@ -7,3 +7,15 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Strict-Transport-Security: max-age=31536000
   Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# The Markdown versions of the pages and their index, for AI agents (docs/.vitepress/agent-md.mjs). UTF-8 by name, or a
+# browser that opens one guesses the Chinese wrong. noindex: a search should land on the page, not on its copy.
+/about/*.md
+  ! Content-Type
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+
+/about/*llms.txt
+  ! Content-Type
+  Content-Type: text/plain; charset=utf-8
+  X-Robots-Tag: noindex

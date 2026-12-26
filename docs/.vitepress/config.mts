@@ -1,4 +1,5 @@
-import { defineConfig } from 'vitepress'
+import { defineConfig, type HeadConfig } from 'vitepress'
+import { buildAgentMarkdown } from './agent-md.mjs'
 
 // Served under the app's own origin, like UniBooks-About: a Workers Route
 // sends <domain>/about* to this Worker (wrangler.jsonc). `base` prefixes every
@@ -58,6 +59,16 @@ const EMBED_SCRIPT = `try {
 function pageUrl(relativePath: string): string {
   const path = relativePath.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '')
   return `${SITE_ORIGIN}/${path}`
+}
+
+// For AI agents: this page in Markdown, and the index of them all (buildEnd below writes both).
+function agentLinks(relativePath: string): HeadConfig[] {
+  if (relativePath === '404.md') return []
+  const index = relativePath.startsWith('en/') ? '/about/en/llms.txt' : '/about/llms.txt'
+  return [
+    ['link', { rel: 'alternate', type: 'text/markdown', href: `${SITE_ORIGIN}/${relativePath}` }],
+    ['link', { rel: 'describedby', type: 'text/plain', href: index }]
+  ]
 }
 
 const guideItems = [
@@ -153,6 +164,10 @@ function sidebarFor<T>(items: T, prefix: string): Record<string, T> {
   return Object.fromEntries(aboutPages.map((page) => [`${prefix}/${page}`, items]))
 }
 
+// The sidebar's groups, as the index for AI agents lists them.
+const indexGroups = (groups: { text: string; items: { link: string }[] }[]) =>
+  groups.map(({ text, items }) => ({ title: text, pages: items.map(({ link }) => link.replace(/^\/(en\/)?/, '')) }))
+
 export default defineConfig({
   title: 'UniCou 說明中心',
   titleTemplate: ':title | UniCou 說明中心',
@@ -227,8 +242,62 @@ export default defineConfig({
     }
     return [
       ['link', { rel: 'canonical', href: url }],
+      ...agentLinks(pageData.relativePath),
       ['script', { type: 'application/ld+json' }, JSON.stringify(ldJson).replace(/</g, '\\u003c')]
     ]
+  },
+
+  // After the pages are written: a .md beside every .html and an llms.txt per language, for AI agents (agent-md.mjs). A page
+  // that is in no sidebar group is listed under 其他 / More. A page that cannot be turned into Markdown fails the build.
+  buildEnd({ outDir }) {
+    buildAgentMarkdown({
+      dir: outDir,
+      site: `${SITE_ORIGIN}/`,
+      languages: [
+        {
+          prefix: '',
+          lang: 'zh-Hant-TW',
+          title: 'UniCou 說明中心',
+          summary: 'UniCou 使用指南、常見問題、服務條款與隱私權聲明',
+          notes: [`這份目錄給 AI 工具讀。每一頁都有 Markdown 版，文字與網頁相同；網址去掉結尾的 \`.md\` 就是網頁。English: [llms.txt](${SITE_ORIGIN}/en/llms.txt)`],
+          home: '首頁',
+          more: '其他',
+          groups: indexGroups([...guideItems, { text: '關於', items: aboutItems }]),
+          descriptions: { terms: 'UniCou 服務條款全文' },
+          links: [{
+            title: '相關網站',
+            items: [
+              { text: 'UniCou', href: 'https://unicou.app/', note: '平台本身' },
+              { text: 'UniCou 示範版', href: 'https://unicou.app/demo/?lang=zh', note: '不用登入' },
+              { text: 'CycleUni 官網', href: 'https://cycleuni.com/llms.txt', note: 'CycleUni 與所有產品的介紹' },
+              { text: 'CycleUni 帳號', href: 'https://cycleuni.com/about/llms.txt', note: '帳號的服務條款與隱私權聲明' },
+              { text: 'UniBooks 說明中心', href: 'https://unibooks.app/about/llms.txt', note: '二手教科書搜尋與媒合平台' }
+            ]
+          }]
+        },
+        {
+          prefix: 'en/',
+          lang: 'en',
+          title: 'UniCou Help Center',
+          summary: 'UniCou user guide, FAQ, terms of service and privacy policy',
+          notes: [`This index is for AI tools. Every page has a Markdown version with the same words; leave off the \`.md\` at the end of the address for the web page. 繁體中文: [llms.txt](${SITE_ORIGIN}/llms.txt)`],
+          home: 'Home',
+          more: 'More',
+          groups: indexGroups([...guideItemsEn, { text: 'About', items: aboutItemsEn }]),
+          descriptions: { terms: 'The full UniCou terms of service' },
+          links: [{
+            title: 'Related sites',
+            items: [
+              { text: 'UniCou', href: 'https://unicou.app/', note: 'the platform itself' },
+              { text: 'UniCou demo', href: 'https://unicou.app/demo/?lang=en', note: 'no sign-in needed' },
+              { text: 'CycleUni', href: 'https://cycleuni.com/en/llms.txt', note: 'about CycleUni and all its products' },
+              { text: 'CycleUni account', href: 'https://cycleuni.com/about/en/llms.txt', note: 'terms and privacy policy of the account' },
+              { text: 'UniBooks help centre', href: 'https://unibooks.app/about/en/llms.txt', note: 'second-hand textbook search and matching' }
+            ]
+          }]
+        }
+      ]
+    })
   },
 
   themeConfig: {

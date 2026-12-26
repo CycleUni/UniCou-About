@@ -3,7 +3,8 @@
 // (https://unicou.app/demo/, built and served by CycleUni/UniCou) at
 // the page the screenshot shows. Nothing loads until the reader presses the button, and
 // only one demo runs per page: opening another closes the first, so the
-// Flutter engine is downloaded and started once.
+// Flutter engine is downloaded and started once. data-href puts the demo's
+// address in the page's Markdown version (../../agent-md.mjs).
 import { computed } from 'vue'
 import { useData } from 'vitepress'
 
@@ -37,7 +38,7 @@ const active = sharedRef(null)
   <figure class="try-demo">
     <div v-if="!open" class="try-demo__shot">
       <slot />
-      <button type="button" class="try-demo__button" @click="active = id">▶ {{ t.try }}</button>
+      <button type="button" class="try-demo__button" :data-href="src" @click="active = id">▶ {{ t.try }}</button>
     </div>
     <template v-else>
       <iframe class="try-demo__frame" :src="src" :title="t.try" allow="clipboard-write" />
