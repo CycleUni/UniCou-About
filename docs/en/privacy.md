@@ -1,6 +1,6 @@
 # Privacy Policy
 
-> Last updated: December 25, 2026
+> Last updated: December 26, 2026
 
 UniCou (the "Platform") values your privacy. This policy explains what data we collect, why, how we use and protect it, and the rights you have. It follows Taiwan's Personal Data Protection Act (the "PDPA") and related regulations.
 
@@ -93,13 +93,14 @@ UniCou itself uses no bot protection; the CycleUni Account sign-in pages use Clo
 ### 2.6 Data you leave in other features
 
 - **What you write**: course discussions, class Q&A, messages to teachers, and your replies to assignment feedback
-- **Question sets, review and study plan**: your own question sets and practice results, review progress, exam dates and reminder time. You can share a question set by link: people who have the link and are signed in see the questions and your display name, and can save a copy of their own. You can turn the link off at any time; copies already saved are not taken back
+- **Question sets, review and study plan**: your own question sets (which can include pictures) and practice results, when a set was last used, review progress, exam dates and reminder time. You can share a question set by link: people who have the link and are signed in see the questions, the pictures and your display name, and can save a copy of their own. You can turn the link off at any time; copies already saved are not taken back
 - **Calendar subscription** (if you turn it on): a calendar service that has the subscription address can read your timetable and, if you choose, assignment due dates. You can turn it off or reset the address at any time
 - **Reports and blocks**: whom you blocked; whom or what you reported, the reason, your note and the reported content
 - **Exam answer monitoring** (only when the teacher turns it on for that exam):
   - The device identifier and number of devices that opened the paper, and the type of device and browser
   - When and for how long you left the answer screen
-  - The times and number of copy, cut, paste, leaving full screen, the window losing focus, split screen, screenshots and screen recording (what can be recorded depends on the device). What is on the clipboard or the screen is never recorded
+  - The times and number of copy, cut, paste, leaving full screen, the window losing focus, split screen, screenshots and screen recording, and how long the window was out of focus, the paper was not in full screen, or a file or camera picker was open (what can be recorded depends on the device). Whether pasted text was copied from the same paper is compared on your device, and only the result is sent. What is on the clipboard or the screen is never recorded
+  - Whether monitoring data is missing, and for how long. In an exam that lets you change answers after handing in, recording continues while you can still change them, and is marked as after hand-in
   - When the exam requires Safe Exam Browser or a similar exam browser: how you entered, blocked attempts and browser information
 
   It is kept for the teacher to review next to the exam statistics, and nothing is ever acted on automatically
@@ -199,6 +200,7 @@ UniCou currently has no setting that lets an individual student opt out. If you 
 | Assignment files students hand in | 365 days after the due date (or after the assignment was created, if it has none); a teacher can extend this once, to at most 730 days. Grades and feedback are not affected |
 | Photos in answers | 365 days after the activity ends; a teacher can extend this, to at most 730 days |
 | GPS attendance locations (students and teachers) | 30 days after the attendance session ends |
+| A student's own question sets and their pictures | When nobody has used a set for 365 days we notify you; if nobody uses it in the 30 days after the notice, the set is deleted, and its pictures are deleted in a later cleanup. Opening it once keeps it. This applies only to accounts whose role is student |
 | Exam monitoring records | Until the exam or the course is deleted |
 | Guest answers | Guests who never answered: 72 hours; those who answered: until the activity or the course is deleted |
 | Class lists kept by a teacher | Deleted when the term ends, when the course is archived or deleted, or after 210 days; teachers can delete them at any time |
@@ -235,7 +237,7 @@ You can delete your account at any time in the CycleUni account centre ("Sign-in
 
 For the steps, and how to ask by email if you can't sign in, see [Delete Your Account](/en/delete-account).
 
-If you signed in with Google, you can also revoke UniCou's access at [myaccount.google.com/permissions](https://myaccount.google.com/permissions).
+If you signed in with Google, you can also revoke access at [myaccount.google.com/permissions](https://myaccount.google.com/permissions). UniCou signs you in with your CycleUni Account, so the name in the list may be CycleUni; for earlier sign-ins it may be UniCou.
 
 ---
 
