@@ -1,6 +1,6 @@
 # Terms of Service
 
-> Last updated: December 25, 2026
+> Last updated: December 26, 2026
 
 Welcome to UniCou (the "Platform"). Please read these Terms of Service (the "Terms") before using it. By signing in or using the Platform in any way, you confirm that you have read, understood and agree to these Terms and the [Privacy Policy](/en/privacy). If you do not agree, please do not use the Platform.
 
@@ -10,7 +10,7 @@ This English version is provided for convenience. If it differs from the [Tradit
 
 ## 1. The service
 
-1.1 The Platform is a **classroom interaction platform** offering course management, rosters, attendance, question authoring, live answering and projected results, grade statistics and exports, announcements, assignments, timetables and friends. It currently runs on the web; the iOS and Android apps are being prepared for release, and these Terms will apply to them as well.
+1.1 The Platform is a **classroom interaction platform** offering course management, rosters, attendance, question authoring, live answering and projected results, grade statistics and exports, announcements, assignments, timetables and friends. It runs on the web, and as iOS and Android apps once they are listed in the respective stores; these Terms apply to all of them.
 
 1.2 The Platform provides tools and **does not take part** in teaching or assessment. Course content, attendance rules, questions, correct answers and grades are decided by, and are the responsibility of, the course teacher. Objections to grades or attendance should be raised with that teacher or their school.
 
