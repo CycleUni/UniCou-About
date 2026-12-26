@@ -19,6 +19,11 @@
   "routes": [
     // No slash before the "*": a route is matched with the query, so "/about"
     // and "/about/*" both miss /about?x=1 and the app's Worker answers it with the app.
-    { "pattern": "unicou.app/about*", "zone_name": "unicou.app" }
+    { "pattern": "unicou.app/about*", "zone_name": "unicou.app" },
+    // Previews only ("enabled": false keeps the live site off this name): each
+    // pull request is at <branch>.about-preview.unicou.app/about/. Cloudflare creates
+    // the wildcard DNS record and certificate. _headers keeps these addresses out of
+    // search results, _redirects sends their root to /about/.
+    { "pattern": "about-preview.unicou.app", "custom_domain": true, "previews_enabled": true, "enabled": false }
   ]
 }

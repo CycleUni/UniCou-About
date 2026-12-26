@@ -19,3 +19,8 @@
   ! Content-Type
   Content-Type: text/plain; charset=utf-8
   X-Robots-Tag: noindex
+
+# Pull-request previews (<branch>.about-preview.unicou.app, wrangler.jsonc) stay out of search results.
+# The host needs one more label than about-preview.unicou.app, so this never matches unicou.app/about.
+https://:branch.about-preview.unicou.app/*
+  X-Robots-Tag: noindex
