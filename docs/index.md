@@ -51,7 +51,7 @@ features:
     link: /guide/timetable
   - icon: 🔐
     title: CycleUni 帳號登入
-    details: 用 Apple、Google、Email 與密碼或通行密鑰登入，和 UniBooks 共用同一個 CycleUni 帳號；敏感操作前會再確認一次身分。
+    details: 用 Apple、Google、Email 與密碼或通行密鑰登入；敏感操作前會再確認一次身分。
     link: /guide/getting-started
 ---
 
