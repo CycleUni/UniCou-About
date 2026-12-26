@@ -50,7 +50,7 @@ features:
     link: /en/guide/timetable
   - icon: 🔐
     title: Sign in with a CycleUni account
-    details: Use Apple, Google, an email and password or a passkey. UniBooks and UniCou share the same CycleUni account. Sensitive actions ask you to confirm your identity first.
+    details: Use Apple, Google, an email and password or a passkey. Sensitive actions ask you to confirm your identity first.
     link: /en/guide/getting-started
 ---
 

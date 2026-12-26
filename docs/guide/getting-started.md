@@ -23,7 +23,7 @@ UniCou 目前提供**網頁版**（[unicou.app](https://unicou.app/)），電腦
 <figure><img src="./images/s00b-login-cycleuni.webp" alt="CycleUni 帳號登入頁：Email、密碼、Google、Apple、通行密鑰"><figcaption>按「CycleUni 帳號登入」後的登入頁</figcaption></figure>
 </div>
 
-UniCou 使用 **CycleUni 帳號**登入，這是 UniBooks 與 UniCou 共用的帳號。
+UniCou 使用 **CycleUni 帳號**登入。UniBooks 目前使用另外的帳號。
 
 1. 打開 UniCou，選一種登入方式：**透過 Apple 登入**、**使用 Google 帳號登入**，或 **CycleUni 帳號登入**
 2. 選「CycleUni 帳號登入」會開啟 CycleUni 的登入頁，可以用 Email 與密碼、Google、Apple 或**通行密鑰**登入；忘記密碼請按「忘記密碼」
