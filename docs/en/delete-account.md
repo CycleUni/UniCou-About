@@ -14,7 +14,7 @@ Deletion **can't be undone**.
 
 ## What is deleted in UniCou
 
-- Your email, name, username and sign-in methods (passkeys included)
+- Your email, name, username, picture and sign-in methods (passkeys included)
 - Your student number in every course
 - Your friends, your own timetable, question sets, study plan and export layouts
 - Notifications, push notification tokens and device records; every device is signed out

@@ -42,7 +42,7 @@ The sanction and audit records we keep are **still personal data**, not anonymou
 
 ### 2.1 Account data
 
-- Email address, display name, username, language preference, notification settings
+- Email address, display name, username, picture, language preference, notification settings
 - School and role (student, TA, teacher)
 - Student number: entered by you, or taken from a roster your teacher imports or enrolment data your school provides
 - Friends, personal timetable and who can see it (if you use friends and timetables)
@@ -51,7 +51,7 @@ The sanction and audit records we keep are **still personal data**, not anonymou
 
 ### 2.2 Sign-in data
 
-You sign in to UniCou with a CycleUni Account. Passwords, passkeys and the sign-in methods below are handled and kept by the CycleUni Account; see the [CycleUni Account Privacy Policy](https://cycleuni.com/about/en/privacy). When you sign in, UniCou receives from the CycleUni Account and stores your account id, email, display name, username and language preference; when you sign in with a school account, also the school and your status there (for example student or staff).
+You sign in to UniCou with a CycleUni Account. Passwords, passkeys and the sign-in methods below are handled and kept by the CycleUni Account; see the [CycleUni Account Privacy Policy](https://cycleuni.com/about/en/privacy). When you sign in, UniCou receives from the CycleUni Account and stores your account id, email, display name, username, the address of your picture and who may see it, and language preference; when you sign in with a school account, also the school and your status there (for example student or staff).
 
 | Sign-in method | What the CycleUni Account receives |
 | --- | --- |
@@ -86,6 +86,7 @@ Each check-in also records a device identifier of this app or browser (generated
 - **Traffic statistics in the web app and the help centre**: Cloudflare Web Analytics, see section 5A
 - **Error reports**: server errors are reported to Sentry by user ID only, without your email or name
 - **Data stored on your device**: sign-in credentials (cookies in the web app), the device identifier, answer drafts, answers not sent yet and some course content, to keep you signed in and to cope with a lost connection
+- **Pictures**: your device loads an account picture directly from the host that keeps it, usually Google, or UniBooks for accounts brought over from UniBooks. When a picture is shown, that host receives the IP address and device or browser information of the person viewing it
 - **Help centre fonts**: on wide screens this help centre loads its fonts from Google Fonts, so Google may receive your IP address and browser type
 
 UniCou itself uses no bot protection; the CycleUni Account sign-in pages use Cloudflare Turnstile, see the [CycleUni Account Privacy Policy](https://cycleuni.com/about/en/privacy).
@@ -129,7 +130,7 @@ Google user data is used **only** for sign-in and your account profile. It is ne
 | **Course teachers and TAs** | Their students' names, email addresses, student numbers, answers, attendance (including location and distance for GPS attendance), assignments, grades, exam monitoring records, early warnings, discussions and messages to teachers. Teachers can export rosters and grades, and look after the files they download. When a teacher adds a student by email and that person already has an account, the teacher sees their display name |
 | **Classmates in the same course** | Your name and what you write in discussions and groups; photos in answers your group shares. Teachers can choose to show the names of those who answered on the projector, and a random draw shows the name drawn. Classmates cannot see your email, student number or grades |
 | **Who gave an anonymous answer** | **Nobody can see it.** Teachers, TAs and platform administrators have no way to look it up, and exports do not list it. Inside the database an answer still carries the account id, to prevent answering twice, so an anonymous answer is still personal data in our system |
-| **Friends and other users** | Your timetable, as your "Who can see my timetable" setting (Only me / Friends / Public) allows. If you have a username, anyone who knows it can see your display name, even without signing in |
+| **Friends and other users** | Your timetable, as your "Who can see my timetable" setting (Only me / Friends / Public) allows. If you have a username, anyone who knows it can see your display name, even without signing in. Your picture is shown in friends lists and on your profile page, as your setting in the CycleUni account centre allows; when it is public, anyone who knows your username can see it, even without signing in. Class rosters and discussions do not show pictures |
 | **AI apps** | The data that you, or your teachers, TAs or platform administrators, connect and tick, see section 5B |
 | **Platform and school administrators** | Users' names, roles and schools, teacher applications (including the applicant's email), reported content and audit records; only administrators with the highest rights can choose to show email addresses in the user list, and that is recorded. School administrators see only their own school's data. Administrators have no automatic access to any course |
 
@@ -227,7 +228,7 @@ When a teacher deletes a whole course, the next clean-up permanently deletes all
 
 You can delete your account at any time in the CycleUni account centre ("Sign-in & security" in UniCou links to it). Deleting your CycleUni Account also removes your personal data in UniCou. UniBooks currently uses a separate account, which is not deleted with it; please delete that one in UniBooks. In UniCou, after deletion:
 
-- Your email, name, username, student number in every course, friends, custom timetable, question sets, study plan, notifications and push tokens are cleared immediately
+- Your email, name, username, picture, student number in every course, friends, custom timetable, question sets, study plan, notifications and push tokens are cleared immediately
 - Every device is signed out
 - Your answers, grades, attendance, submitted files, discussions and messages to teachers in courses stay with the teacher as the basis for grades, shown as "Deleted user". These records still carry your internal account id and are kept as section 6 says; a name you wrote yourself in an answer, message or file is not removed
 - If a class list kept by a teacher, or an export file already made, contains your student number and name, it is deleted as section 6 says
