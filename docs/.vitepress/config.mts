@@ -140,6 +140,7 @@ const guideItemsEn = [
 ]
 
 const aboutItems = [
+  { text: 'UniCou 介紹', link: '/welcome' },
   { text: '關於我們', link: '/us' },
   { text: '團隊成員', link: '/team' },
   { text: '常見問題', link: '/faq' },
@@ -149,6 +150,7 @@ const aboutItems = [
 ]
 
 const aboutItemsEn = [
+  { text: 'What UniCou Does', link: '/en/welcome' },
   { text: 'About Us', link: '/en/us' },
   { text: 'The Team', link: '/en/team' },
   { text: 'FAQ', link: '/en/faq' },
@@ -159,7 +161,7 @@ const aboutItemsEn = [
 
 // The pages beside the guides sit at the top of each language, so each one
 // needs its own sidebar key.
-const aboutPages = ['us', 'team', 'faq', 'terms', 'privacy', 'delete-account']
+const aboutPages = ['welcome', 'us', 'team', 'faq', 'terms', 'privacy', 'delete-account']
 function sidebarFor<T>(items: T, prefix: string): Record<string, T> {
   return Object.fromEntries(aboutPages.map((page) => [`${prefix}/${page}`, items]))
 }
