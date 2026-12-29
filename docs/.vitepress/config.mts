@@ -16,8 +16,7 @@ const SITE_ORIGIN = `${APP_ORIGIN}/about`
 // the old value.
 const EMBED_SCRIPT = `try {
   const query = new URLSearchParams(location.search)
-  if (query.has('embed')) sessionStorage.setItem('uc-embed', '1')
-  if (sessionStorage.getItem('uc-embed')) {
+  if (query.has('embed')) {
     document.documentElement.classList.add('embed')
     // A link to another page is a real navigation, not the router's in-page
     // swap, so the app sees it and opens it in a page (or browser) of its own.
@@ -192,9 +191,10 @@ export default defineConfig({
     ['link', { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700&display=swap', media: '(min-width: 901px)' }],
     // Embed mode: the app opens a page with ?embed in its own web view, whose
     // title bar and back button stand in for the site's navigation and pager,
-    // and which opens every link elsewhere. The flag
-    // is kept for the tab (sessionStorage), so links followed inside the web
-    // view stay embedded; it runs before first paint so the nav never flashes.
+    // and which opens every link elsewhere, adding ?embed itself. Only the
+    // address decides: the web app's iframe shares its sessionStorage with the
+    // tab, so a remembered flag would take the navigation off the site opened
+    // there later. It runs before first paint so the nav never flashes.
     ['script', {}, EMBED_SCRIPT]
   ],
 
