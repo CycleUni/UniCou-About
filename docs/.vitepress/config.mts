@@ -303,8 +303,9 @@ export default defineConfig({
   },
 
   themeConfig: {
-    logo: { light: '/mark.svg', dark: '/mark-dark.svg', alt: '' },
-    siteTitle: 'UniCou',
+    // The mark and the drawn word in one picture, as in the app (UniCou site/shared/logo.svg).
+    logo: { light: '/logo.svg', dark: '/logo-dark.svg', alt: 'UniCou' },
+    siteTitle: false,
     socialLinks: [{ icon: 'github', link: 'https://github.com/CycleUni' }],
     outline: { level: [2, 3] },
     search: {

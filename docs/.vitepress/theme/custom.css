@@ -255,7 +255,6 @@ body {
 .VPHero .name,
 .VPHero .text,
 .VPFeature .title,
-.VPNavBarTitle .title,
 .VPTeamPageTitle .title,
 .VPTeamPageSection .title,
 .VPTeamMembersItem .name,
@@ -264,13 +263,8 @@ body {
   font-weight: 700;
 }
 
-.VPNavBarTitle .title {
-  font-size: 18px;
-  letter-spacing: 0.01em;
-}
-
 .VPNavBarTitle .logo {
-  height: 26px;
+  height: 25px;
 }
 
 /* ==========================================================================
@@ -355,6 +349,21 @@ textarea {
 
 .VPHero .name .clip {
   color: var(--ink);
+}
+
+/* The brand's drawn word in place of set type, on the name's own line. The text
+   stays for screen readers, and is what print and forced colours show. */
+@media screen and (forced-colors: none) {
+  .VPHero .name.clip {
+    width: 3.3em;
+    white-space: nowrap;
+    background: var(--ink);
+    -webkit-background-clip: border-box;
+    background-clip: border-box;
+    -webkit-text-fill-color: transparent;
+    -webkit-mask: url('/wordmark.svg') center / 100% auto no-repeat;
+    mask: url('/wordmark.svg') center / 100% auto no-repeat;
+  }
 }
 
 .VPHero .text {
