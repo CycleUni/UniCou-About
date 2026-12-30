@@ -1,6 +1,6 @@
 # Privacy Policy
 
-> Last updated: December 26, 2026
+> Last updated: December 30, 2026
 
 UniCou (the "Platform") values your privacy. This policy explains what data we collect, why, how we use and protect it, and the rights you have. It follows Taiwan's Personal Data Protection Act (the "PDPA") and related regulations.
 
@@ -82,7 +82,7 @@ Each check-in also records a device identifier of this app or browser (generated
 - **IP address, device and browser type**: for sign-in security, rate limiting and audit records
 - **Server logs**: the function used, the result, the time and your user ID, held by Cloudflare
 - **Daily active user statistics**: user ID, school and role, held by Cloudflare
-- **Web app usage analytics** (Google Analytics and Microsoft Clarity): the pages viewed (IDs, course join codes and usernames in the address are replaced with placeholders), the names of actions such as signing in or answering, whether you are signed in and your role (student, teacher and so on), and the browser information and cookies these two services collect themselves. We never send your user ID, email or name, and advertising signals are off. Microsoft Clarity can record the screen; we set it to pause recording on every page that has content
+- **Usage analytics in the web app and the mobile apps** (Google Analytics; the mobile apps use Google Analytics for Firebase): the pages viewed (IDs, course join codes and usernames in the address are replaced with placeholders), the names of actions such as signing in or answering, whether you are signed in and your role (student, teacher and so on). Google also collects on its own: in the web app, browser information and cookies; in the mobile apps, device and app information, an installation identifier generated at random, time spent, and the receipt and opening of push notifications (with the kind of notification, not its content). On Android, Google's code may read the Android ID. We never send your user ID, email or name, never read the advertising ID, never use this for personalized ads, and never record your screen
 - **Traffic statistics in the web app and the help centre**: Cloudflare Web Analytics, see section 5A
 - **Error reports**: server errors are reported to Sentry by user ID only, without your email or name
 - **Data stored on your device**: sign-in credentials (cookies in the web app), the device identifier, answer drafts, answers not sent yet and some course content, to keep you signed in and to cope with a lost connection
@@ -144,7 +144,7 @@ We **do not sell, rent or transfer** your personal data. We share it only:
    - **Neon**: the database, which holds text data such as accounts, courses, answers, grades, attendance and audit records
    - **Cloudflare**: hosting, file storage, classes in progress, server logs and usage statistics, and traffic statistics in the web app and the help centre
    - **Google Firebase Cloud Messaging**: push notifications; on iOS they also pass through Apple's push service
-   - **Google Analytics and Microsoft Clarity**: web app analytics
+   - **Google Analytics**: usage analytics in the web app and the mobile apps
    - **Sentry**: error monitoring
    - **Google Fonts**: help centre fonts
    - **CycleUni Account**: sign-in, invitations by teachers and account email. For the service providers it uses, see the [CycleUni Account Privacy Policy](https://cycleuni.com/about/en/privacy)
