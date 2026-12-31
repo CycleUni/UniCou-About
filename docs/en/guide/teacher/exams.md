@@ -110,6 +110,8 @@ When students open the exam they see "**Open in SEB**", "**Download the settings
 They make cheating harder and leave a record, but they can't guarantee nobody cheats. High-stakes exams still need someone in the room.
 :::
 
+For what each level and option does and cannot do, see [Exam Monitoring & Security](/en/guide/teacher/exam-security).
+
 ---
 
 ## Individual time (extensions and make-ups)

@@ -89,9 +89,11 @@ const guideItems = [
       { text: '建立課程', link: '/guide/teacher/course' },
       { text: '名單與分組', link: '/guide/teacher/roster' },
       { text: '題庫與出題', link: '/guide/teacher/questions' },
+      { text: '匯入題目的檔案格式', link: '/guide/teacher/question-import' },
       { text: '上課互動', link: '/guide/teacher/live' },
       { text: '點名', link: '/guide/teacher/attendance' },
       { text: '考卷與批改', link: '/guide/teacher/exams' },
+      { text: '作答監控與考試防護', link: '/guide/teacher/exam-security' },
       { text: '作業', link: '/guide/teacher/assignments' },
       { text: '同儕互評', link: '/guide/teacher/peer' },
       { text: '公告與討論', link: '/guide/teacher/communication' },
@@ -123,9 +125,11 @@ const guideItemsEn = [
       { text: 'Creating a Course', link: '/en/guide/teacher/course' },
       { text: 'Roster & Groups', link: '/en/guide/teacher/roster' },
       { text: 'Question Bank', link: '/en/guide/teacher/questions' },
+      { text: 'Import File Formats', link: '/en/guide/teacher/question-import' },
       { text: 'Live Class', link: '/en/guide/teacher/live' },
       { text: 'Attendance', link: '/en/guide/teacher/attendance' },
       { text: 'Exams & Grading', link: '/en/guide/teacher/exams' },
+      { text: 'Exam Monitoring & Security', link: '/en/guide/teacher/exam-security' },
       { text: 'Assignments', link: '/en/guide/teacher/assignments' },
       { text: 'Peer Review', link: '/en/guide/teacher/peer' },
       { text: 'Announcements & Discussions', link: '/en/guide/teacher/communication' },
@@ -143,8 +147,11 @@ const aboutItems = [
   { text: '關於我們', link: '/us' },
   { text: '團隊成員', link: '/team' },
   { text: '常見問題', link: '/faq' },
+  { text: '教師常見問題', link: '/faq-teachers' },
+  { text: '學生常見問題', link: '/faq-students' },
   { text: '服務條款', link: '/terms' },
   { text: '隱私權聲明', link: '/privacy' },
+  { text: '學生資料處理方式', link: '/student-data' },
   { text: '刪除帳號', link: '/delete-account' }
 ]
 
@@ -153,14 +160,17 @@ const aboutItemsEn = [
   { text: 'About Us', link: '/en/us' },
   { text: 'The Team', link: '/en/team' },
   { text: 'FAQ', link: '/en/faq' },
+  { text: 'Teacher FAQ', link: '/en/faq-teachers' },
+  { text: 'Student FAQ', link: '/en/faq-students' },
   { text: 'Terms of Service', link: '/en/terms' },
   { text: 'Privacy Policy', link: '/en/privacy' },
+  { text: 'How Student Data Is Handled', link: '/en/student-data' },
   { text: 'Delete Your Account', link: '/en/delete-account' }
 ]
 
 // The pages beside the guides sit at the top of each language, so each one
 // needs its own sidebar key.
-const aboutPages = ['welcome', 'us', 'team', 'faq', 'terms', 'privacy', 'delete-account']
+const aboutPages = ['welcome', 'us', 'team', 'faq', 'faq-teachers', 'faq-students', 'terms', 'privacy', 'student-data', 'delete-account']
 function sidebarFor<T>(items: T, prefix: string): Record<string, T> {
   return Object.fromEntries(aboutPages.map((page) => [`${prefix}/${page}`, items]))
 }

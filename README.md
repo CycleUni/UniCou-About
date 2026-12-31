@@ -13,6 +13,18 @@ npm run deploy        # 建置並 wrangler deploy
 
 上線前：網域是 unicou.app（`docs/.vitepress/config.mts` 的 `APP_ORIGIN` 與 `docs/index.md` 首頁按鈕連結已指向它）；上線時在 `wrangler.jsonc` 加上 `routes`。
 
+## App 內嵌的頁面
+
+App 直接顯示下列頁面（網址加 `?embed`），改文字只要改這裡，不必更新 App。**檔名與標題後面的 `{#…}` 錨點不要改**，App 會連到它們；要改名時先更新 App，並在 `_redirects` 留下轉址。
+
+| 頁面 | App 裡的位置 |
+| --- | --- |
+| `us`、`terms`、`privacy` | 帳號頁、登入頁 |
+| `faq-teachers`、`faq-students` | 帳號頁的常見問題 |
+| `student-data` | 課程設定的「不使用第三方 AI 模型」 |
+| `guide/teacher/question-import` | 匯入題目的「格式說明」 |
+| `guide/teacher/exam-security` | 考試設定與考試防護的「了解更多」 |
+
 ## PR 預覽
 
 每個 PR 建置完成後，Cloudflare 會在 PR 留言貼出預覽網址 `https://<分支名>.about-preview.unicou.app`（分支名裡的 `/` 會變成 `-`），打開後會轉到 `/about/`。`about-preview.unicou.app` 在 `wrangler.jsonc` 設成只給預覽用，DNS 與憑證由 Cloudflare 建立。預覽網址是公開的，`_headers` 讓這些網址帶 `noindex`，不會進搜尋結果。改 `routes` 要合併到 `main` 並部署後才生效。
