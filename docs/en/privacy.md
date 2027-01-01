@@ -1,6 +1,6 @@
 # Privacy Policy
 
-> Last updated: December 30, 2026
+> Last updated: January 1, 2027
 
 UniCou (the "Platform") values your privacy. This policy explains what data we collect, why, how we use and protect it, and the rights you have. It follows Taiwan's Personal Data Protection Act (the "PDPA") and related regulations.
 
@@ -100,9 +100,12 @@ UniCou itself uses no bot protection; the CycleUni Account sign-in pages use Clo
 - **Exam answer monitoring** (only when the teacher turns it on for that exam):
   - The device identifier and number of devices that opened the paper, and the type of device and browser
   - When and for how long you left the answer screen
-  - The times and number of copy, cut, paste, leaving full screen, the window losing focus, split screen, screenshots and screen recording, and how long the window was out of focus, the paper was not in full screen, or a file or camera picker was open (what can be recorded depends on the device). Whether pasted text was copied from the same paper is compared on your device, and only the result is sent. What is on the clipboard or the screen is never recorded
+  - The times and number of copy, cut, paste, dropped text, printing, leaving full screen, the window losing focus, split screen, screenshots and screen recording, and how long the window was out of focus, the paper was not in full screen, or a file or camera picker was open (what can be recorded depends on the device). Whether pasted or dropped text came from the same paper is compared on your device, and only the result is sent. What is on the clipboard, what you drop and what is on the screen are never recorded
+  - Whether several screens are in use (only where the browser provides this); never what is on the other screens
+  - Roughly how long you spend on each question and how often you change your answer
   - Whether monitoring data is missing, and for how long. In an exam that lets you change answers after handing in, recording continues while you can still change them, and is marked as after hand-in
   - When the exam requires Safe Exam Browser or a similar exam browser: how you entered, blocked attempts and browser information
+  - That the teacher lifted the exam page's limits for you (such as hiding the questions), and when; the reason is not recorded
 
   It is kept for the teacher to review next to the exam statistics, and nothing is ever acted on automatically
 
