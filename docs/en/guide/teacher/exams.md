@@ -74,7 +74,8 @@ With exam monitoring on, students are told what's recorded before they start. Un
 - How often and for how long students leave the exam screen (switching to another tab or app)
 - The same exam open on **more than one device**
 - The type of device (platform and browser only, for example Web · Linux · Chrome)
-- Copying and pasting on the web, and split screen, screenshots and screen recording in the apps
+- Roughly how long is spent on each question and how often it is changed
+- Copying and pasting, dropped text, printing and the use of several screens on the web, and split screen, screenshots and screen recording in the apps
 
 Leaving the exam screen for **more than 5 seconds** counts as "Suspicious". **These records are for your information only. UniCou never submits an exam or takes off points automatically**; what to do about them is your call.
 
@@ -85,7 +86,7 @@ The cards at the top show **Students, Not started, Opened the paper, Suspicious 
 - **Class**: each student's status, device type, times left, suspicious count and total time away. Sort by any column; tap "**Suspicious only**" to filter
 - **Alerts**: every event in time order, for example "林語彤 opened the exam on a second device"
 
-With exam monitoring on, the Android app's exam screen can't be screenshotted or recorded, and the iOS app records screenshots and recordings.
+With exam monitoring on, by default the questions are also hidden while the window is not in use and the student number is shown as a watermark; printing on the web gives a blank page. For these settings, and how to lift them for one student, see [Exam Monitoring & Security](/en/guide/teacher/exam-security#cover). The Android app's exam screen can't be screenshotted or recorded, and the iOS app records screenshots and recordings.
 
 ---
 
@@ -96,7 +97,7 @@ For high-stakes exams you can require **Safe Exam Browser (SEB)** or **Windows T
 | Level | Notes |
 | --- | --- |
 | **Off** | No limits on where students answer |
-| **Standard** | UniCou's own exam monitoring, on the web, Android and iOS; students install nothing else |
+| **Standard** | UniCou's own exam monitoring, hidden questions and watermark, on the web and in the apps; students install nothing else |
 | **Full** | Students must use Safe Exam Browser or Windows Take a Test; connections without a matching key are blocked and recorded |
 | **Strict** | Full, plus no quitting, back, forward or reload, and full screen required. Safe Exam Browser only |
 
