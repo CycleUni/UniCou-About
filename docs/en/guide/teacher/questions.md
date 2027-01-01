@@ -122,6 +122,8 @@ If you already have a question bank, importing is quicker than typing:
 - QTI 3.0, 2.x and 1.2 banks can bring in single choice, multiple choice, true/false, fill-in and short answer; other types are listed in the preview
 :::
 
+For every column and file type, see [File Formats for Importing Questions](/en/guide/teacher/question-import).
+
 ---
 
 ## Copying questions from another course

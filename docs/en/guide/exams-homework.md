@@ -13,7 +13,7 @@ How students take exams, submit assignments, and find their own grades and recor
 </div>
 
 1. When the teacher opens an exam, go to the course's "**Exams**" tab and open it
-2. If the teacher turned on **exam monitoring**, you first see what's recorded: when and how often you leave the exam screen, whether the exam is open on more than one device, the type of device, and so on. These records are for the teacher's information only; nothing is submitted or marked down automatically. Tap "I understand, start"
+2. If the teacher turned on **exam monitoring**, you first see what's recorded: when and how often you leave the exam screen, whether the exam is open on more than one device, the type of device, and so on. These records are for the teacher's information only; nothing is submitted or marked down automatically. Depending on the teacher's settings, the questions may be hidden while you are in another window (they come back when you return to the exam, and the time keeps running), and your student number may be shown over the paper. If you use a screen reader, magnifier or similar tool, tell your teacher before the exam: they can lift these limits for you. Tap "I understand, start"
 3. Answer the questions. The top shows the **time left** and your **progress**; the order of questions and options may differ from student to student
 4. Your answers are saved on your device as you go, so a brief loss of connection doesn't lose them
 5. When you're finished, tap "**Submit**". You're told how many questions are still unanswered before you confirm. **You can't change anything after submitting**
